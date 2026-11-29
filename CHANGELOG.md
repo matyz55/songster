@@ -1228,3 +1228,7 @@ Wersja próbna wyglądu 6.0:
 ## 5.61.0 – 28.11.2026 (`b087321`)
 
 - „Tak to leciało!”: filmy znikają z YouTube coraz szybciej, więc codzienne wyszukiwania idą teraz na zapasowe filmy dla piosenek, które mają tylko jeden – dziś 65 piosenek dostało co najmniej drugi zwykły film do wyboru. Piosenek z jednym filmem zostało 378 (było 442). Katalog – 1148 piosenek.
+
+## 5.61.1 – 29.11.2026 (`a635f09`)
+
+- „Tak to leciało!”: kolejne 93 piosenki dostały zapasowy zwykły film do wyboru; z jednym filmem zostało 285 piosenek (było 378). Katalog – 1148 piosenek, wersję bez wokalu ma 753.
