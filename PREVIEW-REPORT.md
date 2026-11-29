@@ -1,6 +1,6 @@
 # Piosenki bez fragmentu w iTunes
 
-Sprawdzono dotąd 6303 z 7094 piosenek (ostatnio 2026-11-28, w tym uruchomieniu: 150).
+Sprawdzono dotąd 6453 z 7094 piosenek (ostatnio 2026-11-29, w tym uruchomieniu: 150).
 Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – można je usunąć z bazy albo poprawić podpowiedzi dla wyszukiwarki (pola q / ia / m / al w songs.js).
 
 | Piosenka | Rok | Sprawdzono |
@@ -547,3 +547,23 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | Die Antwoord & G.O.D. – I FINK YOU FREEKY | 2016 | 2026-11-28 |
 | Metallica – Hardwired | 2016 | 2026-11-28 |
 | Shaggy – I'm Not Rich | 2016 | 2026-11-28 |
+| ZAYN & Taylor Swift – I Don’t Wanna Live Forever (Fifty Shades Darker) | 2016 | 2026-11-29 |
+| Mio Honda – Step! | 2016 | 2026-11-29 |
+| The Caretaker – It's just a burning memory | 2016 | 2026-11-29 |
+| Bazzi – Mine | 2017 | 2026-11-29 |
+| Calvin Harris & Pharrell Williams – Feels | 2017 | 2026-11-29 |
+| Linkin Park & Kiiara – Heavy | 2017 | 2026-11-29 |
+| Akira Kushida – Ultimate Battle | 2017 | 2026-11-29 |
+| Olly Alexander (Years & Years) – If You're Over Me | 2018 | 2026-11-29 |
+| Lady Gaga & Bradley Cooper – I'll Never Love Again | 2018 | 2026-11-29 |
+| Loona – Bailando 2018 - Summer Hit Mix '98 | 2018 | 2026-11-29 |
+| 2K & Szpaku – MINIMINI | 2018 | 2026-11-29 |
+| XXXTENTACION – Moonlight | 2018 | 2026-11-29 |
+| Yugo Kanno – Il vento d'oro | 2018 | 2026-11-29 |
+| The Prince Karma & DNF – Later Bitches - DNF Remix | 2019 | 2026-11-29 |
+| Will Ferrell & My Marianne – Double Trouble | 2020 | 2026-11-29 |
+| Don Toliver – After Party | 2020 | 2026-11-29 |
+| Lena Raine – Pigstep | 2020 | 2026-11-29 |
+| Mick Gordon – The Only Thing They Fear Is You | 2020 | 2026-11-29 |
+| PlayaPhonk – Phonky Town | 2020 | 2026-11-29 |
+| Elton John & Dua Lipa – Cold Heart | 2021 | 2026-11-29 |
