@@ -1,6 +1,6 @@
 # Piosenki bez fragmentu w iTunes
 
-Sprawdzono dotąd 6453 z 7094 piosenek (ostatnio 2026-11-29, w tym uruchomieniu: 150).
+Sprawdzono dotąd 6603 z 7094 piosenek (ostatnio 2026-11-30, w tym uruchomieniu: 150).
 Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – można je usunąć z bazy albo poprawić podpowiedzi dla wyszukiwarki (pola q / ia / m / al w songs.js).
 
 | Piosenka | Rok | Sprawdzono |
@@ -567,3 +567,9 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | Mick Gordon – The Only Thing They Fear Is You | 2020 | 2026-11-29 |
 | PlayaPhonk – Phonky Town | 2020 | 2026-11-29 |
 | Elton John & Dua Lipa – Cold Heart | 2021 | 2026-11-29 |
+| James Blunt – Melody | 2018 | 2026-11-30 |
+| Khalid & Normani – Love Lies | 2018 | 2026-11-30 |
+| Marshmello & Anne-Marie – Friends | 2018 | 2026-11-30 |
+| XXXTENTACION – Sad! | 2018 | 2026-11-30 |
+| Bandolier Kings – Zoom Club | 2019 | 2026-11-30 |
+| Roddy Ricch – The Box | 2019 | 2026-11-30 |
