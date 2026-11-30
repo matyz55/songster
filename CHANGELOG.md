@@ -1232,3 +1232,7 @@ Wersja próbna wyglądu 6.0:
 ## 5.61.1 – 29.11.2026 (`a635f09`)
 
 - „Tak to leciało!”: kolejne 93 piosenki dostały zapasowy zwykły film do wyboru; z jednym filmem zostało 285 piosenek (było 378). Katalog – 1148 piosenek, wersję bez wokalu ma 753.
+
+## 5.61.2 – 30.11.2026 (`f53b35e`)
+
+- „Tak to leciało!”: kolejne 93 piosenki dostały zapasowy zwykły film do wyboru; z jednym filmem zostało 192 piosenki (było 285). Katalog – 1148 piosenek, wersję bez wokalu ma 753.
