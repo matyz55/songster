@@ -1,6 +1,6 @@
 # Piosenki bez fragmentu w iTunes
 
-Sprawdzono dotąd 6603 z 7094 piosenek (ostatnio 2026-11-30, w tym uruchomieniu: 150).
+Sprawdzono dotąd 6753 z 7094 piosenek (ostatnio 2026-12-01, w tym uruchomieniu: 150).
 Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – można je usunąć z bazy albo poprawić podpowiedzi dla wyszukiwarki (pola q / ia / m / al w songs.js).
 
 | Piosenka | Rok | Sprawdzono |
@@ -573,3 +573,16 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | XXXTENTACION – Sad! | 2018 | 2026-11-30 |
 | Bandolier Kings – Zoom Club | 2019 | 2026-11-30 |
 | Roddy Ricch – The Box | 2019 | 2026-11-30 |
+| Frank Sinatra & Carson Parks – Something Stupid feat. Antonia | 2020 | 2026-12-01 |
+| Keith L. Anderson – We All Must Change | 2020 | 2026-12-01 |
+| Robin Schulz – All We Got | 2020 | 2026-12-01 |
+| Vinai – I Was Made | 2020 | 2026-12-01 |
+| Yusuf / Cat Stevens – Lady D'Arbanville | 2020 | 2026-12-01 |
+| Daria – Paranoia | 2021 | 2026-12-01 |
+| Farruko – Pepas | 2021 | 2026-12-01 |
+| GAYLE – abcdefu | 2021 | 2026-12-01 |
+| Måneskin – I WANNA BE YOUR SLAVE | 2021 | 2026-12-01 |
+| Riton & Nightcrawlers – Friday (Dopamine Re-Edit) | 2021 | 2026-12-01 |
+| Yusuf / Cat Stevens – Morning Has Broken | 2021 | 2026-12-01 |
+| Måneskin – MAMMAMIA | 2021 | 2026-12-01 |
+| Scarlet Pleasure – What A Life | 2021 | 2026-12-01 |
