@@ -1240,3 +1240,7 @@ Wersja próbna wyglądu 6.0:
 ## 5.61.3 – 01.12.2026 (`7cc2dba`)
 
 - „Tak to leciało!”: kolejne 94 piosenki dostały zapasowy zwykły film do wyboru; z jednym filmem zostało 98 piosenek (było 192). Katalog – 1148 piosenek, wersję bez wokalu ma 753.
+
+## 5.61.4 – 02.12.2026 (`ebd9c1d`)
+
+- „Tak to leciało!”: kolejne 34 piosenki dostały zapasowy zwykły film do wyboru; z jednym filmem zostało 64 piosenki (było 98) – dla nich YouTube nie ma na razie innych pasujących filmów. Katalog – 1148 piosenek, wersję bez wokalu ma 753.
