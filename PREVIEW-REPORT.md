@@ -1,6 +1,6 @@
 # Piosenki bez fragmentu w iTunes
 
-Sprawdzono dotąd 6753 z 7094 piosenek (ostatnio 2026-12-01, w tym uruchomieniu: 150).
+Sprawdzono dotąd 6903 z 7094 piosenek (ostatnio 2026-12-03, w tym uruchomieniu: 150).
 Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – można je usunąć z bazy albo poprawić podpowiedzi dla wyszukiwarki (pola q / ia / m / al w songs.js).
 
 | Piosenka | Rok | Sprawdzono |
@@ -586,3 +586,18 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | Yusuf / Cat Stevens – Morning Has Broken | 2021 | 2026-12-01 |
 | Måneskin – MAMMAMIA | 2021 | 2026-12-01 |
 | Scarlet Pleasure – What A Life | 2021 | 2026-12-01 |
+| Gawryle – Harnaś ice tea | 2021 | 2026-12-03 |
+| INTERWORLD – METAMORPHOSIS | 2021 | 2026-12-03 |
+| DVRST – Close Eyes | 2021 | 2026-12-03 |
+| Hensonn – Sahara | 2021 | 2026-12-03 |
+| Bad Bunny – Tití Me Preguntó | 2022 | 2026-12-03 |
+| Bad Bunny & Chencho Corleone – Me Porto Bonito | 2022 | 2026-12-03 |
+| Daria & Kush Kush – Never Ending Story | 2022 | 2026-12-03 |
+| Fontaines D.C. – I Love You | 2022 | 2026-12-03 |
+| ROSALÍA – DESPECHÁ | 2022 | 2026-12-03 |
+| 4*TOWN & Jordan Fisher – Nobody Like U | 2022 | 2026-12-03 |
+| Kordhell – Murder in My Mind | 2022 | 2026-12-03 |
+| Ghostface Playa – Why Not | 2022 | 2026-12-03 |
+| Måneskin & Tom Morello – Gossip | 2023 | 2026-12-03 |
+| PinkPantheress & Ice Spice – Boy's a liar Pt. 2 | 2023 | 2026-12-03 |
+| Taylor Swift – Is It Over Now? | 2023 | 2026-12-03 |
