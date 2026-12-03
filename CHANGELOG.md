@@ -1244,3 +1244,7 @@ Wersja próbna wyglądu 6.0:
 ## 5.61.4 – 02.12.2026 (`ebd9c1d`)
 
 - „Tak to leciało!”: kolejne 34 piosenki dostały zapasowy zwykły film do wyboru; z jednym filmem zostało 64 piosenki (było 98) – dla nich YouTube nie ma na razie innych pasujących filmów. Katalog – 1148 piosenek, wersję bez wokalu ma 753.
+
+## 5.61.5 – 03.12.2026 (`175190a`)
+
+- „Tak to leciało!”: z „Balu wszystkich świętych” (Budka Suflera) zniknął jeden film (niedostępny na YouTube) – piosenka ma nadal kilka innych. Katalog – 1148 piosenek.
