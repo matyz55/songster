@@ -1,6 +1,6 @@
 # Piosenki bez fragmentu w iTunes
 
-Sprawdzono dotąd 6903 z 7094 piosenek (ostatnio 2026-12-03, w tym uruchomieniu: 150).
+Sprawdzono dotąd 7053 z 7094 piosenek (ostatnio 2026-12-04, w tym uruchomieniu: 150).
 Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – można je usunąć z bazy albo poprawić podpowiedzi dla wyszukiwarki (pola q / ia / m / al w songs.js).
 
 | Piosenka | Rok | Sprawdzono |
@@ -601,3 +601,11 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | Måneskin & Tom Morello – Gossip | 2023 | 2026-12-03 |
 | PinkPantheress & Ice Spice – Boy's a liar Pt. 2 | 2023 | 2026-12-03 |
 | Taylor Swift – Is It Over Now? | 2023 | 2026-12-03 |
+| Lauv – Steal The Show | 2023 | 2026-12-04 |
+| Catz 'n Dogz & Aaron Veal – Jump, Bounce | 2024 | 2026-12-04 |
+| Linkin Park – The Emptiness Machine | 2024 | 2026-12-04 |
+| Bad Bunny – DtMF | 2025 | 2026-12-04 |
+| Damiano David – Next Summer | 2025 | 2026-12-04 |
+| HUNTR/X & EJAE – Golden | 2025 | 2026-12-04 |
+| Khaid – Kamikaze | 2025 | 2026-12-04 |
+| PinkPantheress & Zara Larsson – Stateside + Zara Larsson | 2025 | 2026-12-04 |
