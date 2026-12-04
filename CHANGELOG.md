@@ -1248,3 +1248,7 @@ Wersja próbna wyglądu 6.0:
 ## 5.61.5 – 03.12.2026 (`175190a`)
 
 - „Tak to leciało!”: z „Balu wszystkich świętych” (Budka Suflera) zniknął jeden film (niedostępny na YouTube) – piosenka ma nadal kilka innych. Katalog – 1148 piosenek.
+
+## 5.61.6 – 04.12.2026 (`0aedcef`)
+
+- „Tak to leciało!”: z „Californication” (Red Hot Chili Peppers) zniknął jeden film niedostępny na YouTube – piosenka ma nadal kilka innych. Katalog – 1148 piosenek.
