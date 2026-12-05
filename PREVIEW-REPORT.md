@@ -1,20 +1,23 @@
 # Piosenki bez fragmentu w iTunes
 
-Sprawdzono dotąd 7053 z 7094 piosenek (ostatnio 2026-12-04, w tym uruchomieniu: 150).
+Sprawdzono dotąd 7094 z 7094 piosenek (ostatnio 2026-12-05, w tym uruchomieniu: 150).
 Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – można je usunąć z bazy albo poprawić podpowiedzi dla wyszukiwarki (pola q / ia / m / al w songs.js).
 
 | Piosenka | Rok | Sprawdzono |
 |---|---|---|
-| Fryderyk Chopin – Marche funèbre (Sonata Op. 35) | 1837 | 2026-10-17 |
-| Hanna Rek – Hanna Rek | 1961 | 2026-10-15 |
-| Niebiesko-Czarni – Niedziela będzie dla nas | 1965 | 2026-10-17 |
-| Jeremi Przybora – Nad Prosną | 1966 | 2026-10-17 |
-| Ewa Demarczyk – Wiersze wojenne | 1967 | 2026-10-17 |
-| Krzysztof Komeda & Mia Farrow – Lullaby From Rosemary's Baby, Part 1 | 1968 | 2026-10-17 |
-| Leszek Herdegen – W stepie szerokim | 1969 | 2026-10-17 |
-| Anna German & Marta Majek – Człowieczy Los | 1970 | 2026-10-17 |
-| Edmund Fetting – Ballada o pancernych | 1970 | 2026-10-17 |
-| Edmund Fetting – Przed nami Odra | 1970 | 2026-10-17 |
+| Fryderyk Chopin – Marche funèbre (Sonata Op. 35) | 1837 | 2026-12-05 |
+| Hanna Rek – Hanna Rek | 1961 | 2026-12-05 |
+| Niebiesko-Czarni – Niedziela będzie dla nas | 1965 | 2026-12-05 |
+| Jeremi Przybora – Nad Prosną | 1966 | 2026-12-05 |
+| Ewa Demarczyk – Wiersze wojenne | 1967 | 2026-12-05 |
+| Krzysztof Komeda & Mia Farrow – Lullaby From Rosemary's Baby, Part 1 | 1968 | 2026-12-05 |
+| Alibabki – Kwiat jednej nocy | 1969 | 2026-12-05 |
+| Leszek Herdegen – W stepie szerokim | 1969 | 2026-12-05 |
+| Tadeusz Woźniak – Hej, Hanno | 1969 | 2026-12-05 |
+| Anna German & Marta Majek – Człowieczy Los | 1970 | 2026-12-05 |
+| Edmund Fetting – Ballada o pancernych | 1970 | 2026-12-05 |
+| Edmund Fetting – Przed nami Odra | 1970 | 2026-12-05 |
+| Klan – Epidemia euforii | 1971 | 2026-12-05 |
 | Magda Umer – Koncert jesienny na dwa świerszcze i wiatr w kominie | 1972 | 2026-10-17 |
 | 2 plus 1 – Gwiazda dnia | 1973 | 2026-10-17 |
 | Maryla Rodowicz – Małgośka | 1973 | 2026-10-17 |
@@ -609,3 +612,5 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | HUNTR/X & EJAE – Golden | 2025 | 2026-12-04 |
 | Khaid – Kamikaze | 2025 | 2026-12-04 |
 | PinkPantheress & Zara Larsson – Stateside + Zara Larsson | 2025 | 2026-12-04 |
+| Playboi Carti – Evil J0rdan | 2025 | 2026-12-05 |
+| Madonna – Danceteria | 2026 | 2026-12-05 |
