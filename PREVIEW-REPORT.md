@@ -1,6 +1,6 @@
 # Piosenki bez fragmentu w iTunes
 
-Sprawdzono dotąd 7094 z 7094 piosenek (ostatnio 2026-12-06, w tym uruchomieniu: 150).
+Sprawdzono dotąd 7094 z 7094 piosenek (ostatnio 2026-12-07, w tym uruchomieniu: 150).
 Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – można je usunąć z bazy albo poprawić podpowiedzi dla wyszukiwarki (pola q / ia / m / al w songs.js).
 
 | Piosenka | Rok | Sprawdzono |
@@ -43,30 +43,30 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | Kombi – Taniec w słońcu / Królowie życia | 1981 | 2026-12-06 |
 | Kombi – Victoria-Hotel / Open Air Remembrance | 1981 | 2026-12-06 |
 | Krystyna Prońko – Psalm stojących w kolejce | 1981 | 2026-12-06 |
-| Mech – Królewski Poker / TV Super Star | 1981 | 2026-10-18 |
-| 2 plus 1 – Iść W Stronę Słońca | 1981 | 2026-10-18 |
-| 2 plus 1 – Kalkuta nocą | 1982 | 2026-10-18 |
-| Budka Suflera – Nie wierz nigdy kobiecie | 1982 | 2026-10-18 |
-| Elżbieta Mielczarek – Poczekalnia PKP | 1982 | 2026-10-18 |
-| Lombard – Nasz ostatni taniec | 1982 | 2026-10-18 |
-| Mech – Kaskader / Tir | 1982 | 2026-10-18 |
-| TSA – 51 | 1982 | 2026-10-18 |
-| Urszula – Luz-blues, w niebie same dziury / Bogowie i demony | 1982 | 2026-10-18 |
-| Wanda i Banda – Hi-Fi / Nie będę Julią | 1983 | 2026-10-18 |
-| Budka Suflera – Jolka Jolka pamiętasz | 1982 | 2026-10-18 |
-| Kombi – Linia życia/Komputerowe serce | 1983 | 2026-10-19 |
-| Lombard – Diamentowa Kula | 1983 | 2026-10-19 |
-| Budka Suflera – Czas ołowiu | 1984 | 2026-10-19 |
-| Wanda i Banda – Nie będę Julią / Chcę zapomnieć | 1983 | 2026-10-19 |
-| 2 plus 1 – Chińskie latawce | 1985 | 2026-10-19 |
-| 2 plus 1 – Video | 1985 | 2026-10-19 |
-| Izrael – Rastaman nie kłamie | 1985 | 2026-10-19 |
-| Kat – Ostatni tabor / Noce Szatana | 1985 | 2026-10-19 |
-| Siekiera – Jest bezpiecznie / Misiowie puszyści | 1985 | 2026-10-19 |
-| Voo Voo – Faza III/FazaIV | 1985 | 2026-10-19 |
-| Voo Voo – Wizyta I / Faza II | 1985 | 2026-10-19 |
-| Wanda i Banda – Podróżni bez biletu (Mamy czas) / Kochaj mnie miły | 1985 | 2026-10-19 |
-| Irena Santor – Już nie ma dzikich plaż | 1985 | 2026-10-19 |
+| Mech – Królewski Poker / TV Super Star | 1981 | 2026-12-07 |
+| 2 plus 1 – Iść W Stronę Słońca | 1981 | 2026-12-07 |
+| 2 plus 1 – Kalkuta nocą | 1982 | 2026-12-07 |
+| Budka Suflera – Nie wierz nigdy kobiecie | 1982 | 2026-12-07 |
+| Elżbieta Mielczarek – Poczekalnia PKP | 1982 | 2026-12-07 |
+| Lombard – Nasz ostatni taniec | 1982 | 2026-12-07 |
+| Mech – Kaskader / Tir | 1982 | 2026-12-07 |
+| TSA – 51 | 1982 | 2026-12-07 |
+| Urszula – Luz-blues, w niebie same dziury / Bogowie i demony | 1982 | 2026-12-07 |
+| Wanda i Banda – Hi-Fi / Nie będę Julią | 1983 | 2026-12-07 |
+| Budka Suflera – Jolka Jolka pamiętasz | 1982 | 2026-12-07 |
+| Kombi – Linia życia/Komputerowe serce | 1983 | 2026-12-07 |
+| Lombard – Diamentowa Kula | 1983 | 2026-12-07 |
+| Budka Suflera – Czas ołowiu | 1984 | 2026-12-07 |
+| Wanda i Banda – Nie będę Julią / Chcę zapomnieć | 1983 | 2026-12-07 |
+| 2 plus 1 – Chińskie latawce | 1985 | 2026-12-07 |
+| 2 plus 1 – Video | 1985 | 2026-12-07 |
+| Izrael – Rastaman nie kłamie | 1985 | 2026-12-07 |
+| Kat – Ostatni tabor / Noce Szatana | 1985 | 2026-12-07 |
+| Siekiera – Jest bezpiecznie / Misiowie puszyści | 1985 | 2026-12-07 |
+| Voo Voo – Faza III/FazaIV | 1985 | 2026-12-07 |
+| Voo Voo – Wizyta I / Faza II | 1985 | 2026-12-07 |
+| Wanda i Banda – Podróżni bez biletu (Mamy czas) / Kochaj mnie miły | 1985 | 2026-12-07 |
+| Irena Santor – Już nie ma dzikich plaż | 1985 | 2026-12-07 |
 | Edyta Geppert – Jaka Róża Taki Cierń | 1986 | 2026-10-19 |
 | Izrael – Nie poddawaj | 1986 | 2026-10-19 |
 | Kat – Metal and Hell / Oracle | 1986 | 2026-10-19 |
