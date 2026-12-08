@@ -86,10 +86,15 @@ const wantedFirst = (s) => (WANTED.has(`${s.a}|${s.t}`) ? 1000 : 0);
 // piosenki zagraniczne (wybór „angielskie” albo „mieszane” w grze): tylko bardzo popularne – popularność w Spotify
 // co najmniej FOREIGN_P (ok. 640 piosenek z bazy gry); do katalogu trafiają tylko z tekstem po angielsku (EN_MIN)
 const FOREIGN_P = 80;
-const FOREIGN = SONGS.filter((s) => s.c !== 'PL' && (s.p || 0) >= FOREIGN_P && !(s.g || []).includes('klasyczna'));
+// przeboje z list przebojów dodane bez popularności w Spotify (src „…; lista: …”, wersja 6.1) – zawsze w kandydatach,
+// polskie i zagraniczne; numery jeden w Polsce (n:) najpierw
+const CHART = SONGS.filter((s) => /(^|; )lista: /.test(s.src || '') && !(s.g || []).includes('klasyczna'));
+const chartBonus = (s) => (/(^|; )lista: /.test(s.src || '') ? 100 + ((s.f || []).some((f) => f.startsWith('n:')) ? 50 : 0) : 0);
+const FOREIGN = [...new Set([...SONGS.filter((s) => s.c !== 'PL' && (s.p || 0) >= FOREIGN_P && !(s.g || []).includes('klasyczna')),
+  ...CHART.filter((s) => s.c !== 'PL')])];
 const candidates = [...new Set([...SONGS.filter((s) => s.c === 'PL' && WANTED.has(`${s.a}|${s.t}`)),
-  ...SONGS.filter((s) => s.c === 'PL').sort((a, b) => score0(b) - score0(a)).slice(0, TOP || Infinity), ...FOREIGN])]
-  .sort((a, b) => wantedFirst(b) + score0(b) - wantedFirst(a) - score0(a));
+  ...SONGS.filter((s) => s.c === 'PL').sort((a, b) => score0(b) - score0(a)).slice(0, TOP || Infinity), ...CHART.filter((s) => s.c === 'PL'), ...FOREIGN])]
+  .sort((a, b) => wantedFirst(b) + score0(b) + chartBonus(b) - wantedFirst(a) - score0(a) - chartBonus(a));
 // kategorie gry (lyrics-cats.js) – piosenki z kategorii, które w katalogu mają mało piosenek, wyszukujemy najpierw,
 // żeby plansze były różnorodne (kategoria potrzebuje co najmniej 2 piosenek, a lepiej kilku na kolejne gry)
 const catCtx = { window: {}, T: (x) => x };
@@ -330,7 +335,7 @@ async function artistSearches(lr, yt, limit) {
   }
   const missing = (list) => list.filter((s) => !hasVideo(yt[key(s)]));
   const order = [...groups].filter(([a, list]) => missing(list).length && (!done[a] || Date.now() - Date.parse(done[a].at) >= RETRY_DAYS * 864e5))
-    .sort((x, y) => missing(y[1]).reduce((n, s) => n + 10 + (s.p || 0), 0) - missing(x[1]).reduce((n, s) => n + 10 + (s.p || 0), 0));
+    .sort((x, y) => missing(y[1]).reduce((n, s) => n + 10 + (s.p || 0) + chartBonus(s), 0) - missing(x[1]).reduce((n, s) => n + 10 + (s.p || 0) + chartBonus(s), 0));
   let found = 0;
   let searches = 0;
   for (const [artist, list] of order) {
@@ -411,7 +416,7 @@ async function stepYoutube({ karOnly = false, altsOnly = false } = {}) {
   // 3) wyszukiwarka YouTube – najpopularniejsze piosenki bez filmu, potem te z jednym filmem (zapasowe filmy na wypadek
   // blokady osadzania); najpierw nagranie „… – Topic” (wersja z płyty), potem oficjalne kanały, potem pozostałe
   const have = catalogCounts(lr, yt);
-  const score = (s) => wantedFirst(s) + (s.p || 0) + (tagged(s) ? 40 : 0) + thinBonus(s, have);
+  const score = (s) => wantedFirst(s) + (s.p || 0) + (tagged(s) ? 40 : 0) + thinBonus(s, have) + chartBonus(s);
   const queue = [...(altsOnly ? [] : candidates.filter((s) => langOk(s, lr[key(s)]) && !hasVideo(yt[key(s)]) && retryDue(yt[key(s)])).sort((a, b) => score(b) - score(a))),
     // piosenki, których wszystkie filmy nie działają u graczy (bad-videos.json), potem te z jednym działającym filmem
     ...candidates.filter((s) => lr[key(s)] && hasVideo(yt[key(s)]) && usableIds(yt[key(s)]).length < 2 && altsDue(yt[key(s)]))
@@ -478,6 +483,9 @@ async function stepYoutube({ karOnly = false, altsOnly = false } = {}) {
   if (karSearches) console.log(`Wersje bez wokalu: wyszukiwania ${karSearches}, znalezione dla ${karFound} piosenek`);
   const found = Object.values(yt).filter(hasVideo).length;
   console.log(`YouTube: wyszukiwania ${searchCalls}, filmy dla ${found} piosenek (z Wikidata: ${[...wd.keys()].filter((k) => hasVideo(yt[k])).length})`);
+  // przeboje z list (6.2): ile z tekstem w swoim języku czeka jeszcze na pierwsze wyszukiwanie filmu
+  const chartLeft = CHART.filter((s) => langOk(s, lr[key(s)]) && !hasVideo(yt[key(s)]) && retryDue(yt[key(s)]) && !(yt[key(s)] && yt[key(s)].none)).length;
+  console.log(`Przeboje z list (6.2): z tekstem ${CHART.filter((s) => langOk(s, lr[key(s)])).length}, z filmem ${CHART.filter((s) => langOk(s, lr[key(s)]) && hasVideo(yt[key(s)])).length}, czeka na wyszukanie ${chartLeft}`);
 }
 
 // filmy, które nie odtwarzają się w osadzonym odtwarzaczu na urządzeniach graczy (raport ze sprawdzarki w grze:
@@ -528,7 +536,8 @@ function stepBuild() {
     + '// Teksty nie są tu zapisane – gra pobiera je z lrclib.net w trakcie rozgrywki.\n'
     + `window.LYRICS_SONGS = ${JSON.stringify(out, null, 0).replace(/\],"/g, '],\n"')};\n`;
   writeFileSync(new URL('lyrics-catalog.js', dir), js);
-  console.log(`lyrics-catalog.js: ${Object.keys(out).length} piosenek, z wersją bez wokalu: ${Object.values(out).filter((a) => a.some((x) => x[4])).length}`);
+  console.log(`lyrics-catalog.js: ${Object.keys(out).length} piosenek, z wersją bez wokalu: ${Object.values(out).filter((a) => a.some((x) => x[4])).length}`
+    + `, przeboje z list (6.2): ${CHART.filter((s) => out[key(s)]).length}`);
   const have = catalogCounts(lr, yt);
   console.log(`kategorie z co najmniej 2 piosenkami: ${CATS.filter((c) => (have.get(c.name) || 0) >= 2).length} z ${CATS.length}`
     + ` (mało piosenek: ${CATS.filter((c) => (have.get(c.name) || 0) < THIN).map((c) => c.name).join(', ')})`);

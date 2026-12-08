@@ -1277,8 +1277,17 @@ Wersja próbna wyglądu 6.0:
   - „Pojedynek na żywo” działa jako pojedynek 1 na 1 na odległość – czas reakcji liczy się na urządzeniu gracza.
 - Uwaga: w „Tak to leciało!” i „Sztafecie” muzyka z YouTube gra przez internet tylko u gospodarza (informacja jest na kafelkach trybów).
 
-## 6.1.0 – 08.12.2026
+## 6.1.0 – 08.12.2026 (`4256146`)
 
 - Gra jednoosobowa: po zakończeniu gry nowy przycisk **„🔁 Jeszcze raz – ten sam tryb i ustawienia”** – od razu zaczyna kolejną grę bez przechodzenia przez ustawienia (działa też w wyzwaniu dnia i w etapie kariery). Dotychczasowy przycisk to teraz „⚙️ Zmień ustawienia”.
 - „Tak to leciało!”: w trakcie piosenki przycisk **„⏩ Przewiń do zagadki”** – piosenka przeskakuje na dwa wersy przed przerwą (bez słuchania całego początku). Działa też w „Sztafecie” przed każdą przerwą.
 - Poprawiony kraj: Martin Garrix to Holandia (było: USA).
+
+## 6.2.0 – 08.12.2026
+
+- **790 nowych piosenek** (224 polskie, 566 zagranicznych) – głównie przeboje z lat 2020–2026, także te z tego roku. W bazie jest teraz 7884 piosenek.
+- Skąd piosenki: numery jeden w Polsce, OLiS (ZPAV), POPlista RMF FM, Gorąca 20 Radia Eska, Lista Piosenek Radia 357, Billboard (listy roczne 2020–2025 i notowania z 2026 roku), brytyjska lista Official Charts, Eurowizja 2026 i Opole 2026. Rok wydania – według Deezer i MusicBrainz (zasady i ręczne decyzje w VERIFICATION.md).
+- Nowe piosenki w zestawach „Eurowizja” (27 z 2026 roku) i „Opole” (19 z 2026 roku), a także ciekawostki „Nr 1 w Polsce” (37 nowych piosenek) i miejsce na rocznej liście Billboardu (114).
+- Ciekawostki dopisane do piosenek, które już były w grze: „Nr 1 w Polsce” (49 piosenek, m.in. „Blinding Lights”, „Flowers”, „APT.”, piosenki sanah i Dawida Podsiadły), Opole 2026 („Pray” – Alicja) i Eurowizja 2026 („Eclipse” – Delta Goodrem).
+- W „Tak to leciało!” nowe piosenki też mogą się pojawić, gdy mają tekst z czasami wersów i film na YouTube – będą dochodzić stopniowo (wyszukiwanie filmów ma dzienny limit).
+- Poprawka: „Erotyczne Pif-Paf” (Figo i Samogony) jest teraz w polskich piosenkach (wcześniej nie miało kategorii, więc nie trafiało do wyboru „polskie”).

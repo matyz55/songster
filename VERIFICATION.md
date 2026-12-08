@@ -6292,3 +6292,31 @@ Piosenki wytypowane automatycznie (Wikidata: rok po śmierci wykonawcy, przed po
 | Slimane | Mon amour | 2024 | 2023 | https://en.wikipedia.org/wiki/Mon_amour_(Slimane_song) | released on 8 November 2023 by Noé Music |
 | Laura Thorn | La poupée monte le son | 2025 | 2024 | https://en.wikipedia.org/wiki/La_poupée_monte_le_son | the song was released on 20 December 2024 |
 | Teddy Swims | Bad Dreams | 2025 | 2024 | https://en.wikipedia.org/wiki/Bad_Dreams_(Teddy_Swims_song) | It was released on September 13, 2024, through Warner Records as the first single from his second studio album. |
+
+## Uzupełnienie 6.2 (grudzień 2026) – przeboje z lat 2020–2026
+
+Nowe piosenki mają w polu `src` źródło roku i listę przebojów, z której pochodzą (np. „Deezer + MusicBrainz; lista: Billboard Year-End”).
+
+**Wybór piosenek** – piosenki obecne na listach (ocena ≥ 35 pkt; każda lista dodaje punkty):
+
+- numery jeden w Polsce 2020–2026 (polska i angielska Wikipedia), Eurowizja 2026 i Opole 2026 (Wikipedia) – po 100 pkt;
+- OLiS / ZPAV (single w streamie, airplay – widoczne na stronie pierwsze 12 miejsc bieżącego notowania), Gorąca 20 Radia Eska – po 40 pkt;
+- Billboard Year-End Hot 100 2020–2025 i UK Official Charts – listy roczne 2020, 2022–2025 (lista roczna 2021 niedostępna – strona przekierowuje na inny rok): 60 pkt za miejsca 1–25, 40 za 26–50, 15 za dalsze;
+- Billboard Hot 100 i UK Official Charts – notowania tygodniowe 2026 (co drugi tydzień, pierwsze 40 miejsc): 6 pkt za notowanie (najwyżej 60), +20 za miejsce w pierwszej dziesiątce, +20 za obecność na obu listach;
+- POPlista RMF FM (15 pkt za notowanie, najwyżej 70; +20 za pierwszą piątkę) i Lista Piosenek Radia 357 (co czwarte notowanie 2021–2026; 10 pkt za notowanie, najwyżej 50; +15 za pierwszą piątkę).
+
+**Rok** – najwcześniejsze wydanie nagrania według [Deezer](https://developers.deezer.com/api) (data wydania utworu – tylko wydania tego samego wykonawcy, bez wersji koncertowych, karaoke i remiksów) i [MusicBrainz](https://musicbrainz.org/) (*first-release-date*):
+
+1. oba źródła zgodne – ten rok; różnica 1 rok – rok wcześniejszy (drugi w nawiasie w `src`);
+2. tylko jedno źródło – rok przyjęty, jeśli jest najwyżej 2 lata przed pierwszym notowaniem;
+3. większa różnica albo rok późniejszy niż pierwsze notowanie – sprawdzone ręcznie (poniżej).
+
+Ręcznie ustalone lata: Brenda Lee – Rockin' Around The Christmas Tree (1958), Bobby Helms – Jingle Bell Rock (1957), JP Saxe & Julia Michaels – If the World Was Ending (2019), Elton John & Britney Spears – Hold Me Closer (2022), Purple Disco Machine & Ásdís – Beat Of Your Heart (2024), Riverside – Friend or Foe? (2023), Riverside – Story of My Dream (2021), Queen – Face It Alone (2022), Masked Wolf – Astronaut In The Ocean (2019), Krzysztof Zalewski – Wszystko będzie dobrze (2020), Grzegorz Hyży – Król Nocy (2020), Wiktor Dyduła – Dobrze wiesz, że tęsknię (2021), Morgan Wallen – Chasin' You (2018), Nicki Minaj & Ice Spice – Barbie World (2023), Natalia Przybysz – Zew (2022), Billy Idol – Bitter Taste (2021), Beata Kozidrak – Gambit (2021). Rok pierwszego notowania (wydanie w Deezer rok później): Arek Kłusowski – Idealny syn (2021), Margaret – Bynajmniej (2023), Mosimann & Joe Cleere – Underneath The Blue (2024), WOLSKA & Piotrek Lewandowski – Dziewczyna z sąsiedztwa (2022).
+
+**Kraj** – wykonawca już w bazie, MusicBrainz, [Wikidata](https://www.wikidata.org/) (obywatelstwo / kraj pochodzenia albo opis, np. „polska piosenkarka”, „British DJ”); bez źródła: polskie tytuły z polskich list – kategoria „polskie” bez flagi, piosenki z list brytyjskich – „zagraniczne” bez flagi. Martin Garrix poprawiony na Holandię (MusicBrainz; wcześniej w bazie: USA).
+
+**Pisownia** – z Deezer; wykonawca już obecny w bazie – pisownia z bazy; nazwy i tytuły zapisane w Deezer WIELKIMI LITERAMI – pisownia z listy przebojów albo z MusicBrainz, gdy to ta sama nazwa.
+
+**Fragment muzyki** – każda nowa piosenka ma fragment w Deezer. Fragmenty iTunes (z nich korzysta gra) sprawdza codziennie GitHub Actions (`tools/check-previews.mjs`, najpierw piosenki jeszcze niesprawdzane); przy dodawaniu iTunes po ok. 20 zapytaniach zaczął odrzucać połączenia – pominięta 1 piosenka bez fragmentu (Gordo & Reinier Zonneveld – Loco Loco).
+
+**Pominięte:** remiksy i przeróbki (JJ – Still (FORTELLA remix), sanah – Invisible Dress (remix), Imany – Wonderful Life (Stream Jockey Rework), Shaun Baker – Run Away (Klaas mix), bryska – Lato (Mandee Remix)), stare utwory, które wróciły na listy (Three Lions, Wodecki – Nad wszystko uśmiech Twój), niepewny rok (Doechii – Anxiety, Mark Knopfler – Home Boy), rok wydania późniejszy niż notowanie (Patrycja Markowska – Niepoprawna, Zakopower – Chwila, Enej – Ostatni raz), nieustalony kraj wykonawcy przy angielskim tytule na polskiej liście (Audiosoulz – Never Say Goodbye, Missing; Yearboox – Graceland; ALONR – Back To Yours; Shanguy – Back To Life; Foothills – For Good), błędne dopasowanie w Deezer (¥$ – Carnival), piosenki już obecne w bazie, a także piosenki bez nagrania w Deezer (m.in. premiery z Opola 2026: Sargis Davtyan, Doda, Kamil Bednarek, Anna Maria Jopek, Krzysztof Iwaneczko; Kaśka Sochacka – Pokoje, Quebonafide – Nie ucieknę, Roksana Węgiel – Korona, Mikolas Josef, Céline Dion – L'hymne à l'amour (Paryż 2024), Przyjaciele Pewnej Ryby).
