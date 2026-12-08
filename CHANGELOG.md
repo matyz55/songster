@@ -1257,7 +1257,7 @@ Wersja próbna wyglądu 6.0:
 
 - Poprawiony rok: „What You Do” (Margaret) to singiel z 2017 roku (w grze był błędnie 1991 – dopasowało się inne nagranie o tym samym tytule).
 
-## 6.0.0 – 08.12.2026 (`…`)
+## 6.0.0 – 08.12.2026 (`1ae9580`)
 
 - Nowość: **gra przez internet** – gracze nie muszą być obok siebie. Gospodarz zakłada prywatny pokój, a znajomi dołączają przez link albo kod. Każdy gra na swoim urządzeniu i widzi całą planszę.
 - Muzyka rusza naraz u wszystkich (także w Mikserze). Gra czeka, aż fragment wczyta się u każdego gracza.
