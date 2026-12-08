@@ -535,7 +535,7 @@ window.SONGS = [
   {a: "Majka Jeżowska", t: "Wszystkie Dzieci Nasze Są", y: 1991, c: "PL", cc: "PL", src: "Discogs", g: ["pop"], p: 0, tg: ["opole"], f: ["o:LXII"]},
   {a: "Marek Grechuta", t: "Gdzieś w nas", y: 1972, c: "PL", cc: "PL", src: "Wikipedia: https://www.discogs.com/release/1180730-Marek-Grechuta-Droga-Za-Widnokres (poprzednio 1991)", g: ["pop", "folk i country", "rock"], p: 19},
   {a: "Marek Grechuta", t: "Wędrówka", y: 1972, c: "PL", cc: "PL", src: "Wikipedia: https://www.discogs.com/release/1180730-Marek-Grechuta-Droga-Za-Widnokres (poprzednio 1991)", g: ["jazz", "pop", "rock"], p: 20},
-  {a: "Margaret", t: "What You Do", y: 1991, c: "PL", cc: "PL", src: "Discogs", g: ["pop", "soul i funk"], w: 1, tg: ["opole"], f: ["o:LIV"]},
+  {a: "Margaret", t: "What You Do", y: 2017, c: "PL", cc: "PL", src: "Wikipedia (singiel, 12.05.2017)", g: ["pop", "soul i funk"], w: 1, tg: ["opole"], f: ["o:LIV"]},
   {a: "Maryla Rodowicz", t: "To już było", y: 1991, c: "PL", cc: "PL", src: "Discogs + Wikipedia", g: ["pop", "rock"], w: 1, tg: ["opole"], f: ["o:LIV"]},
   {a: "Proletaryat", t: "Pokój Z Kulą W Głowie", y: 1991, c: "PL", cc: "PL", src: "Discogs", g: ["punk i nowa fala", "rock", "metal"], p: 32},
   {a: "Renata Przemyk", t: "Babę Zesłał Bóg", y: 1991, c: "PL", cc: "PL", src: "Discogs – „Renata Przemyk - Ya Hozna” (1991), utwór „Babę Zesłał Bóg” na trackliście; 2003 to składanka „The Best Of”", g: ["blues", "jazz", "pop"], p: 43},

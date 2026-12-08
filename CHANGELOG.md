@@ -1252,3 +1252,7 @@ Wersja próbna wyglądu 6.0:
 ## 5.61.6 – 04.12.2026 (`0aedcef`)
 
 - „Tak to leciało!”: z „Californication” (Red Hot Chili Peppers) zniknął jeden film niedostępny na YouTube – piosenka ma nadal kilka innych. Katalog – 1148 piosenek.
+
+## 5.61.7 – 08.12.2026
+
+- Poprawiony rok: „What You Do” (Margaret) to singiel z 2017 roku (w grze był błędnie 1991 – dopasowało się inne nagranie o tym samym tytule).
