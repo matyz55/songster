@@ -1,6 +1,6 @@
 # Piosenki bez fragmentu w iTunes
 
-Sprawdzono dotąd 7094 z 7094 piosenek (ostatnio 2026-12-07, w tym uruchomieniu: 150).
+Sprawdzono dotąd 7244 z 7884 piosenek (ostatnio 2026-12-08, w tym uruchomieniu: 150).
 Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – można je usunąć z bazy albo poprawić podpowiedzi dla wyszukiwarki (pola q / ia / m / al w songs.js).
 
 | Piosenka | Rok | Sprawdzono |
@@ -327,6 +327,7 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | SB Maffija & Bedoes 2115 – Dla sióstr | 2020 | 2026-10-30 |
 | Słoń & Chris Carson – Clint Eastwood | 2020 | 2026-10-30 |
 | Guzior & Oskar83 – Fala | 2020 | 2026-10-30 |
+| Beata Kozidrak – Bliżej | 2020 | 2026-12-08 |
 | Ewa Bem – Powrotna bossa nova | 2021 | 2026-10-30 |
 | Fisz Emade Tworzywo – Ok Boomer | 2021 | 2026-10-30 |
 | Jacek Bończyk & Zbigniew Krzywański – Tobie wybaczam | 2021 | 2026-10-30 |
@@ -338,6 +339,9 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | Mata & Trooh Hippi – Szafir | 2021 | 2026-10-31 |
 | OKI & Young Igi – Worki W Tłum | 2021 | 2026-10-31 |
 | PRO8L3M – V | 2021 | 2026-10-31 |
+| Dawid Kwiatkowski – Nieważne | 2021 | 2026-12-08 |
+| Doda – Fake Love | 2021 | 2026-12-08 |
+| Beata Kozidrak – Gambit | 2021 | 2026-12-08 |
 | Bryska – Odbicie (Mark Neve Remix) | 2021 | 2026-10-31 |
 | Cleo – Za krokiem krok | 2022 | 2026-10-31 |
 | Kabe – Rarara | 2022 | 2026-10-31 |
@@ -357,6 +361,7 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | Cypis – Putin | 2022 | 2026-11-01 |
 | Brodka – Monika | 2022 | 2026-11-01 |
 | Mrozu & Donguralesko – Poligon | 2022 | 2026-11-01 |
+| Gromee & Antonia – Send Me Your Love | 2022 | 2026-12-08 |
 | L.U.C. – Koniec lata | 2023 | 2026-11-01 |
 | PRO8L3M – Nicea | 2023 | 2026-11-01 |
 | ReTo – Fluid | 2023 | 2026-11-01 |
@@ -374,6 +379,10 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | Taco Hemingway & Daria Zawiałow – Mix Sałat | 2023 | 2026-11-01 |
 | club2020 & PRO8L3M – Tak naprawdę | 2023 | 2026-11-01 |
 | Taco Hemingway & @atutowy – Może To Coś Zmieni? | 2023 | 2026-11-01 |
+| Białas & Sobel – Uzi | 2023 | 2026-12-08 |
+| Zeamsone – 5 influencerek | 2023 | 2026-12-08 |
+| Matylda/Łukasiewicz & Matylda – Matka | 2023 | 2026-12-08 |
+| Matylda/Łukasiewicz & Matylda – Nudny rok | 2023 | 2026-12-08 |
 | KOSKA – I Like the Way You Kiss Me | 2024 | 2026-11-01 |
 | Kubi Producent & bambi – Woda księżycowa | 2024 | 2026-11-01 |
 | Mata – Lloret de Mar | 2024 | 2026-11-02 |
@@ -387,6 +396,9 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | PRO8L3M & Daria Zawiałow – Na ostatnią chwilę | 2024 | 2026-11-02 |
 | Sara James & Berre – BLUE ft. Berre | 2024 | 2026-11-02 |
 | Matylda/Łukasiewicz & Matylda – Trzymaj moją głowę nad wodą | 2024 | 2026-11-02 |
+| Young Multi & Szpaku – Młody Manson | 2024 | 2026-12-08 |
+| bambi – Madonna | 2024 | 2026-12-08 |
+| Kizo & Bletka – Dolce vita | 2024 | 2026-12-08 |
 | Bedoes – Kamień z serca | 2025 | 2026-11-02 |
 | Fagata – Mama mówiła | 2025 | 2026-11-02 |
 | Fagata & Dajczman – Pow Pow | 2025 | 2026-11-02 |
@@ -402,6 +414,10 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | Quebonafide & Sobel – NORADRENALINA | 2025 | 2026-11-03 |
 | Lordofon & Słoń – Samiec beta | 2025 | 2026-11-03 |
 | Daria ze Śląska – Aureola | 2025 | 2026-11-03 |
+| Kizo – Kierownik | 2025 | 2026-12-08 |
+| Bungee – Fiku Miku | 2025 | 2026-12-08 |
+| Sobel – Za kogo mnie masz? | 2025 | 2026-12-08 |
+| pszona – ZŁY | 2025 | 2026-12-08 |
 | Bedoes & Maja Mecan – Ciągle tutaj jestem (diss na raka) | 2026 | 2026-11-03 |
 | Gibbs & Kukon – Ty masz | 2026 | 2026-11-03 |
 | OKI – Więcej nieba | 2026 | 2026-11-03 |
