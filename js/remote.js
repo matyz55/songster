@@ -11,20 +11,28 @@ try {
 // połączenia sieciowe (net.js): telewizor z kodem i telefony graczy – { conn, role: 'tv' | 'player', name }
 const remotes = new Set();
 let roomCode = null; // kod pokoju dla telefonów graczy (gdy utworzony)
+let roomCtl = null; // pokój na serwerze (net.js, wersja 2): rozsyłanie do wszystkich, stan gry do przejęcia, tabela stałego pokoju
 // lobby multiplayera: gracze (na tym urządzeniu i z telefonami) i ich głosy na tryb gry
-const lobby = { active: false, players: [], votes: new Map() };
+const lobby = { active: false, online: false, players: [], votes: new Map() };
 const hasRemotes = () => !!tvChannel || remotes.size > 0;
 function remoteSend(msg) {
   try { if (tvChannel) tvChannel.postMessage(msg); } catch (e) { /* okno TV zamknięte */ }
+  // urządzenia w pokoju na serwerze (wersja 2): jedna wiadomość, serwer rozsyła ją wszystkim
+  const bc = roomCtl && roomCtl.broadcast;
+  let viaRoom = false;
   for (const r of remotes) {
+    if (bc && r.conn.peerId && roomCtl.conns.get(r.conn.peerId) === r.conn) { viaRoom = true; continue; }
     try { if (r.conn.open) r.conn.send(msg); } catch (e) { /* połączenie zerwane */ }
   }
+  if (viaRoom) bc(msg);
 }
 // polecenia z dużego ekranu i z telefonów graczy
 function handleRemote(msg, from) {
   if (!msg) return;
   // druga strona zamknęła połączenie (np. telewizor wyłączył pokój)
   if (msg.__bye && from) { try { from.conn.close(); } catch (e) { /* zerwane */ } return; }
+  // gra przez internet (online.js): zegar, wczytane fragmenty, reakcje, widzowie, podpowiedzi, odpowiedzi w nowych trybach
+  if (typeof onlineMsg === 'function' && onlineMsg(msg, from)) return;
   // głos gracza na tryb gry (wybór trybu w multiplayerze – decyduje gospodarz)
   if (msg.vote && from && from.name && lobby.active) {
     if (msg.vote === '-') lobby.votes.delete(from.name); else lobby.votes.set(from.name, String(msg.vote));
@@ -44,7 +52,9 @@ function handleRemote(msg, from) {
     if (from) from.audioBlocked = !!msg.audioBlocked; else channelBlocked = !!msg.audioBlocked;
     const remote = applyAudioRoute();
     if (msg.audioOk && remote && !audio.paused && state.preview) {
-      sendAudioCmd({ audioCmd: 'play', url: state.preview.url, t: audio.currentTime, until: clipEnd() });
+      const cmd = { audioCmd: 'play', url: state.preview.url, t: audio.currentTime, until: clipEnd() };
+      // przez internet muzyka gra już u innych – dołącza tylko to urządzenie
+      if (lobby.online && from) { try { from.conn.send(cmd); } catch (e) { /* zerwane */ } } else sendAudioCmd(cmd);
     }
     return;
   }
@@ -362,6 +372,7 @@ function tvSync() {
       snap.timelines = [{ name: '', active: true, cards }];
     }
   }
+  if (typeof onlineSnap === 'function') onlineSnap(snap);
   remoteSend(snap);
 }
 function openTvWindow() {
@@ -439,37 +450,49 @@ async function openRoomNow() {
   $('#lobby-status').textContent = T('Tworzenie pokoju…');
   $('#btn-lobby-retry').classList.add('hidden');
   try {
-    const { code, close } = await window.SongsterNet.host('room', (conn) => addRemote(conn, 'player'), store.get('roomCode', ''));
-    roomCode = code;
-    roomClose = close;
-    store.set('roomCode', code);
-    const url = window.SongsterNet.pageUrl('tv.html', { join: code });
-    const svg = await window.SongsterNet.qrSvg(url);
-    $('#room-code').textContent = code;
-    $('#room-link').textContent = url;
-    $('#room-qr').innerHTML = svg;
-    $('#room-box').classList.remove('hidden');
-    $('#btn-room').classList.add('hidden');
-    $('#lobby-code').textContent = code;
-    $('#lobby-link').textContent = url;
-    $('#lobby-qr').innerHTML = svg;
-    $('#lobby-status').textContent = '';
-    renderRemoteList();
-    tvSync();
+    // gra przez internet (online.js): nowy pokój, stały pokój znajomych albo wznowienie z tym samym kodem
+    const opts = typeof onlineHostOpts === 'function' ? onlineHostOpts() : {};
+    const res = await window.SongsterNet.host('room', (conn) => addRemote(conn, 'player'), opts.code != null ? opts.code : store.get('roomCode', ''), opts);
+    if (!opts.fixed) store.set(lobby.online ? 'onlineCode' : 'roomCode', res.code);
+    await roomReady(res);
+    if (typeof onlineRoomOpened === 'function') onlineRoomOpened(res);
     window.track && window.track('pokoj-graczy');
   } catch (e) {
     $('#btn-room').disabled = false;
     $('#btn-room').textContent = T('Utwórz pokój dla graczy');
     $('#lobby-status').textContent = T('Nie udało się utworzyć pokoju (brak połączenia z serwerem pośredniczącym). Gracze mogą grać na tym urządzeniu.');
     $('#btn-lobby-retry').classList.remove('hidden');
+    if (typeof onlineRoomFailed === 'function' && onlineRoomFailed(e)) return;
     if ($('#dlg-connect').open) alert(T('Nie udało się utworzyć pokoju (brak połączenia z serwerem pośredniczącym). Spróbuj ponownie.'));
   }
 }
-// zamknięcie pokoju – telefony graczy dostają „bye” i pokazują ekran rozłączenia
+// pokój otwarty: kod, link i QR w lobby i w oknie łączenia
+async function roomReady(res) {
+  const { code, close } = res;
+  roomCode = code;
+  roomClose = close;
+  roomCtl = res.ws || null;
+  const url = window.SongsterNet.pageUrl('tv.html', { join: code });
+  $('#room-code').textContent = code;
+  $('#room-link').textContent = url;
+  $('#room-box').classList.remove('hidden');
+  $('#btn-room').classList.add('hidden');
+  $('#lobby-code').textContent = code;
+  $('#lobby-link').textContent = url;
+  $('#lobby-status').textContent = '';
+  renderRemoteList();
+  tvSync();
+  try {
+    const svg = await window.SongsterNet.qrSvg(url);
+    $('#room-qr').innerHTML = svg;
+    $('#lobby-qr').innerHTML = svg;
+  } catch (e) { /* bez kodu QR – zostaje link */ }
+}
 function closeRoom() {
   if (roomClose) { try { roomClose(); } catch (e) { /* już zamknięty */ } }
   roomClose = null;
   roomCode = null;
+  roomCtl = null;
   for (const r of [...remotes]) if (r.role === 'player') { remotes.delete(r); try { r.conn.close(); } catch (e) { /* zerwane */ } }
   $('#room-box').classList.add('hidden');
   $('#btn-room').classList.remove('hidden');

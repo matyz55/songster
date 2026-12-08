@@ -76,7 +76,7 @@ function startGame(over = {}) {
   state.expert = isTimeline() && !party ? expertParts() : [];
   state.letterHint = filterState.letterHint;
   const plShare = poolValue() === 'ALL' ? filterState.plShare / 100 : (poolValue() === 'PL' ? 1 : 0);
-  const needed = state.mode === 'royale' || state.mode === 'bomb' || state.mode === 'live' ? 30 : state.mode === 'buzz' ? state.rounds : state.mode === 'bingo' || state.mode === 'climb' ? 20 : state.mode === 'sort5' ? names.length * state.rounds * 5
+  const needed = state.mode === 'royale' || state.mode === 'bomb' || state.mode === 'live' ? 30 : state.mode === 'buzz' ? state.rounds : state.mode === 'rush' || state.mode === 'together' ? state.rounds + 2 : state.mode === 'bingo' || state.mode === 'climb' ? 20 : state.mode === 'sort5' ? names.length * state.rounds * 5
     : (state.hiloMulti ? names.length * state.rounds + 2 : (isTimeline() || state.mode === 'hilo' ? names.length * 3 : names.length * state.rounds));
   let base = songPool();
   // tryby quizowe: podpowiedzi z tej samej puli; „Skąd jest wykonawca?” – tylko piosenki z flagą kraju
@@ -137,6 +137,8 @@ function startGame(over = {}) {
   state.bigMiss = 0;
   if (state.mode === 'bingo') startBingo();
   if (state.mode === 'royale') startRoyale();
+  state.rush = null;
+  if (state.mode === 'together') tgStartGame();
   if (state.mode === 'bomb') startBomb();
   state.secsStart = null;
   state.turn = Math.floor(Math.random() * names.length);
@@ -543,6 +545,8 @@ async function drawSong() {
       if (isQuiz()) prepareQuiz(song);
       if (state.mode === 'royale') state.royale = { answers: {} };
       if (state.mode === 'live') liveStartRound(song);
+      if (state.mode === 'rush') rushStartRound(song);
+      if (state.mode === 'together') tgStartRound(song);
       if (state.mode === 'seconds') startSecsRound();
       if (state.mode === 'bomb') bombRound();
       if (state.mode === 'mashup') { state.mashup = null; state.clipLen = 10; $('#btn-play').disabled = true; mashupPrepare(myDraw).then(() => { $('#btn-play').disabled = !state.mashup; if (!state.mashup) $('#mystery-status').textContent = T('Nie udało się znaleźć drugiej piosenki – spróbuj następnej.'); }); }
@@ -560,6 +564,8 @@ async function drawSong() {
         seconds: T('Licytacja: ile sekund wystarczy, by odgadnąć tytuł? Muzyka zagra po licytacji.'),
         bomb: T('Gorąca bomba: odpowiadaj szybko i podawaj bombę dalej, zanim wybuchnie!'),
         mashup: T('Mikser: dwie piosenki naraz – szukam drugiej…'),
+        rush: T('Szybki quiz: muzyka zagra naraz u wszystkich – odpowiadajcie jak najszybciej.'),
+        together: T('Wspólna oś: muzyka zagra naraz u wszystkich – wskażcie miejsce tej piosenki.'),
       }[state.mode] || T('Posłuchaj i wybierz miejsce na swojej osi czasu.');
       $('#mystery-status').replaceChildren(status);
       // karta specjalna: co ok. piąta karta na osi czasu (jeśli włączone)
@@ -576,7 +582,7 @@ async function drawSong() {
       render();
       // autoodtwarzanie (zawsze w trybie na czas, w innych – opcja w ustawieniach); przeglądarka może je zablokować,
       // wtedy gracz po prostu klika ▶
-      if (state.mode === 'timed' || store.get('autoplay', false)) playClip();
+      if (state.mode === 'timed' || state.mode === 'rush' || state.mode === 'together' || store.get('autoplay', false)) playClip();
       if (!prefetchAfterReveal()) prefetchNext();
       if (isMelody() && state.mode !== 'buzz') $('#guess-song').focus({ preventScroll: true });
       return;

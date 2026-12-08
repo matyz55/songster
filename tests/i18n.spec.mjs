@@ -7,7 +7,7 @@ test('tłumaczenia: wszystkie napisy T() mają wersję angielską', () => {
   const ctx = { window: {} };
   vm.runInNewContext(readFileSync('i18n-en.js', 'utf8'), ctx);
   const dict = ctx.window.I18N_EN;
-  const files = [...readdirSync('js').map((f) => `js/${f}`), 'tv.js', 'net.js'];
+  const files = [...readdirSync('js').map((f) => `js/${f}`), 'tv.js', 'tv-online.js', 'net.js'];
   const missing = [];
   for (const f of files) {
     for (const m of readFileSync(f, 'utf8').matchAll(/\bT\(\s*(['"])((?:\\.|(?!\1).)*)\1/g)) {

@@ -16,6 +16,8 @@ if (UI6) {
       [T('Oś czasu'), T('Na czas'), T('Jaka to melodia'), T('Kariera'), T('Wyzwanie dnia'), T('Impreza')], T('Wybierz tryb'));
     setTile($('#btn-multi'), '👥', T('Gramy razem'), T('2–16 osób przy jednym urządzeniu albo na własnych telefonach.'),
       [T('Oś czasu'), T('Drużyny'), T('Współpraca'), T('Kto pierwszy?'), T('Impreza')], T('Dodaj graczy'));
+    setTile($('#btn-online'), '🌍', T('Przez internet'), T('Gracie na odległość – każdy na swoim urządzeniu, muzyka u wszystkich naraz.'),
+      [T('Link do pokoju'), T('Szybki quiz'), T('Wspólna oś'), T('Pojedynek 1 na 1'), T('Reakcje')], T('Zaproś znajomych'));
     // duży ekran: bez osobnego kafelka – ikona 📺 w górnym pasku (na ekranie startowym z podpisem, gdy jest miejsce)
     $('#btn-tv-home').classList.add('hidden');
     $('#btn-tv').append(el('span', { class: 'ui6-tv-label' }, T('Duży ekran')));

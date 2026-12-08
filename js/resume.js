@@ -40,8 +40,12 @@ function saveGame() {
     lobby: lobby.active ? lobby.players.map((p) => p.name) : null,
     league: lobby.active ? lobby.league : null,
     between: !!(state.party && !state.party.done && state.phase === 'ended'),
+    // gra przez internet (online.js): kod pokoju, gospodarz, gracze z własnymi urządzeniami, stały pokój
+    online: typeof onlineSaveExtra === 'function' ? onlineSaveExtra() : null,
   };
   try { localStorage.setItem(SAVE_KEY, JSON.stringify(data)); } catch (e) { /* brak miejsca – bez zapisu */ }
+  // przez internet ten sam stan trafia na serwer pokoju – gdy gospodarz zniknie, grę przejmie jeden z graczy
+  if (typeof onlineUpload === 'function') onlineUpload(data);
 }
 function clearSavedGame() {
   clearTimeout(saveTimer);
@@ -58,13 +62,19 @@ function loadSavedGame() {
 function resumeGame() {
   const d = loadSavedGame();
   if (!d) { renderResumeBox(); return; }
+  resumeFrom(d);
+}
+// opts.takeover – imię gracza, który przejmuje grę przez internet (stan gry z serwera pokoju, online.js)
+function resumeFrom(d, opts = {}) {
   playCtx = d.ctx === 'multi' ? 'multi' : 'single';
+  if (!opts.takeover && typeof onlineBeforeResume === 'function') onlineBeforeResume(d);
   // ustawienia gry (lista graczy i pola liczbowe) – potrzebne np. do „Jeszcze raz”
   state.mode = d.fields.baseMode || d.fields.mode;
   if (d.lobby) {
     lobby.active = true;
     lobby.players = d.lobby.map((name) => ({ name }));
     lobby.league = d.league || null;
+    if (typeof onlineAfterResume === 'function') onlineAfterResume(d, opts.takeover);
     openRoom();
   }
   openSetup(state.mode);

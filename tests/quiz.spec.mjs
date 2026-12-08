@@ -21,7 +21,8 @@ test('Rok co do roku: dokładnie 3 pkt, do 2 lat 1 pkt, dalej 0', async ({ page 
   expect(await page.evaluate(() => state.players[0].score)).toBe(4);
   await page.click('#actions button.primary');
   await ready(page);
-  await page.evaluate(() => answerQuiz(state.current.y + 3));
+  // 3 lata różnicy; dla nowych piosenek w stronę starszych (przyszły rok gra odrzuca)
+  await page.evaluate(() => answerQuiz(state.current.y + (state.current.y + 3 > new Date().getFullYear() ? -3 : 3)));
   expect(await page.evaluate(() => state.players[0].score)).toBe(4);
   await page.click('#actions button.primary');
   await expect.poll(() => screen(page)).toBe('end');

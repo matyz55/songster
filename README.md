@@ -132,6 +132,27 @@ teraz odpowiada – gospodarz przyjmuje to polecenie tylko od jego telefonu), ba
 z przyciskami „＋ tutaj”, odpowiedź z podpowiedziami, duże przyciski (wyzwanie, kupno karty…) i ogromny
 przycisk w „Kto pierwszy?”.
 
+**Gra przez internet** (🌍 Przez internet na ekranie startowym): gracze nie muszą być obok siebie. Gospodarz wysyła
+link do prywatnego pokoju (`tv.html?join=KOD`, przycisk „📋 Kopiuj link” albo „📤 Udostępnij”); każdy otwiera go na swoim
+telefonie albo komputerze, wpisuje imię i widzi całą planszę. Zalecane do 8 graczy, najwyżej 16; można też dołączyć jako
+**widz** (reakcje emoji i jedna podpowiedź na piosenkę). Najważniejsze:
+- **muzyka naraz u wszystkich** – gospodarz czeka (najwyżej 5 s), aż fragment wczyta się na każdym urządzeniu, i każe
+  zagrać o tej samej chwili (zegary urządzeń są porównywane); efekty „Krzywego zwierciadła” i druga piosenka Mikseru
+  grają u wszystkich. Wyjątek: w „Tak to leciało!” i Sztafecie karaoke film z YouTube gra tylko u gospodarza;
+- **„Kto pierwszy?”, Pojedynek na żywo i nowe tryby** liczą czas reakcji na urządzeniu gracza (od początku fragmentu
+  u niego), więc opóźnienie internetu nie zabiera punktów;
+- **rozłączenie** – miejsce i punkty czekają; tura rozłączonego gracza przepada po 20 s (przy kolejnych jego turach po 5 s);
+  nowe osoby mogą dołączyć w trakcie gry (w trybach, w których to ma sens – pozostałe zagrają od następnej gry);
+- **przejęcie gry** – gdy gospodarz zniknie, po 12 s grę z tym samym wynikiem przejmuje jeden z graczy; dawny gospodarz
+  po „▶ Wznów grę” wraca jako zwykły gracz;
+- **stały pokój znajomych** – ten sam kod i link za każdym razem oraz tabela wyników wszech czasów na serwerze
+  (do usunięcia przez właściciela);
+- tryby tylko przez internet: **Szybki quiz na czas** (wszyscy naraz wpisują tytuł, wykonawcę albo rok – 5 pkt za
+  poprawność, do 5 pkt za szybkość) i **Wspólna oś – wszyscy naraz** (jedna oś, każdy wskazuje miejsce karty; 2 pkt,
+  najszybszy z trafnych 3 pkt); w **Osi czasu – drużyny** członkowie drużyny głosują na swoich urządzeniach, gdzie
+  położyć kartę (gdy zagłosują wszyscy – wygrywa większość, zatwierdza odpowiadający).
+Przejęcie gry i stały pokój wymagają serwera pokoi w wersji 2 (`server/relay/README.md`).
+
 **Gdzie gra muzyka** (ustawienia rozgrywki → Odtwarzanie): na tym urządzeniu, na dużym ekranie (TV) albo – w trybach
 z turami graczy – na telefonie gracza, który ma turę. Urządzenie gospodarza nadal prowadzi grę (odmierza fragmenty
 i kroki), tylko bez dźwięku; wybrane urządzenie samo pobiera fragment i gra go z płynnym wejściem/wyjściem. Przeglądarki

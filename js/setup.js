@@ -20,7 +20,7 @@ function openSetup(mode) {
     const names = store.get('players', [T('Gracz {0}', 1)]);
     renderSetupPlayers([{ name: names[0] || T('Gracz {0}', 1) }]);
   }
-  $('#rounds-label').textContent = mode === 'buzz' ? T('Liczba piosenek') : (cfg.teams ? T('Piosenek na drużynę') : T('Piosenek na gracza'));
+  $('#rounds-label').textContent = ['buzz', 'rush', 'together'].includes(mode) ? T('Liczba piosenek') : (cfg.teams ? T('Piosenek na drużynę') : T('Piosenek na gracza'));
   if (mode === 'duel') renderDuelPick();
   if (mode === 'party') renderPartyPick();
   if (mode === 'tour') renderTourPick();
@@ -148,6 +148,8 @@ function joinFromPhone(name, from) {
       renderSetupPlayers(rows);
     }
   }
+  // gra przez internet: nowa osoba dołącza do trwającej gry (w trybach, które na to pozwalają)
+  if (typeof onlineLateJoin === 'function') onlineLateJoin(name);
   renderRemoteList();
   tvSync();
   fx('place');

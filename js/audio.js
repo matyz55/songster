@@ -88,6 +88,11 @@ const audioOut = () => store.get('audioOut', 'host');
 let channelBlocked = false; // okno dużego ekranu na tym urządzeniu czeka na interakcję, by grać dźwięk
 function audioTargets() {
   const out = audioOut();
+  // gra przez internet: muzyka gra naraz u wszystkich graczy i widzów (i na tym urządzeniu)
+  if (lobby.online && lobby.active) {
+    const rs = [...remotes].filter((r) => (r.role === 'player' || r.role === 'watch') && !r.audioBlocked && r.conn.open !== false);
+    return rs.length ? { remotes: rs, channel: false, online: true } : null;
+  }
   // Mikser: obie piosenki grają razem na tym urządzeniu (druga nie może grać na dużym ekranie)
   if (state.mode === 'mashup') return null;
   if (out === 'tv') {
@@ -125,10 +130,15 @@ function sendAudioCmd(cmd, all) {
 }
 // wyciszenie tego telefonu, gdy muzyka gra na innym urządzeniu (gdy go brak – gramy tutaj)
 function applyAudioRoute() {
-  const remote = !!audioTargets();
-  audio.muted = remote;
+  const targets = audioTargets();
+  const remote = !!targets;
+  // przez internet to urządzenie też gra (gospodarz jest jednym z graczy)
+  audio.muted = remote && !targets.online;
   const note = $('#audio-note');
-  if (note) {
+  if (note && targets && targets.online) {
+    note.textContent = T('🌍 Muzyka gra naraz u wszystkich graczy.');
+    note.classList.remove('hidden');
+  } else if (note) {
     const out = audioOut();
     note.textContent = remote ? (out === 'tv' ? T('🔈 Muzyka gra na dużym ekranie.') : T('🔈 Muzyka gra na telefonie gracza {0}.', answering(activePlayer()) || activePlayer().name))
       : (out !== 'host' ? (blockedTarget() ? T('🔈 Przeglądarka tamtego urządzenia czeka na naciśnięcie przycisku (pilota lub ekranu) – do tego czasu muzyka gra tutaj.')
@@ -166,9 +176,11 @@ audio.addEventListener('play', () => {
   if (state.live && !state.live.t0 && state.phase === 'listen') state.live.t0 = Date.now();
   // muzyka na innym urządzeniu: start od tego samego miejsca, koniec wycinka (until) liczy tamto urządzenie
   // fragment zerowej długości (licytacja sekund przed końcem licytacji, „Pierwsze słowa” na krokach bez dźwięku) – tam nic nie gra
-  if (applyAudioRoute() && state.preview && (state.phase === 'revealed' || state.clipLen > 0)) {
-    sendAudioCmd({ audioCmd: 'play', url: state.preview.url, t: audio.currentTime, until: clipEnd() });
+  // (gra przez internet: polecenie z godziną startu wysłano już przed startem tutaj – audio.dataset.synced)
+  if (applyAudioRoute() && state.preview && (state.phase === 'revealed' || state.clipLen > 0) && !audio.dataset.synced) {
+    sendAudioCmd({ audioCmd: 'play', url: state.preview.url, t: audio.currentTime, until: clipEnd(), fx: typeof onlineFx === 'function' && lobby.online ? onlineFx() : null });
   }
+  delete audio.dataset.synced;
   $('#vinyl').classList.add('spinning'); $('#btn-play').textContent = T('⏸ Pauza');
   tvAudio();
   const tick = () => {

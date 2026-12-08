@@ -1633,11 +1633,12 @@ function liveOptions(song) {
 function liveStartRound(song) {
   state.live = { options: liveOptions(song), answers: {}, shown: Date.now(), t0: null };
 }
-function liveAnswer(i, choice) {
+// ms – czas odpowiedzi zmierzony na urządzeniu gracza (gra przez internet); bez niego – od pierwszego dźwięku tutaj
+function liveAnswer(i, choice, ms) {
   const lv = state.live;
   if (state.mode !== 'live' || !lv || state.phase !== 'listen' || !state.current || !state.players[i] || lv.answers[i] != null || !lv.options[choice]) return;
   // czas od pierwszego dźwięku (albo od pokazania odpowiedzi, gdy muzyka jeszcze nie ruszyła)
-  lv.answers[i] = { choice, ms: Date.now() - (lv.t0 || lv.shown) };
+  lv.answers[i] = { choice, ms: ms != null ? ms : Date.now() - (lv.t0 || lv.shown) };
   if (state.players.every((p, j) => lv.answers[j] != null)) liveReveal();
   else render();
 }

@@ -1,0 +1,96 @@
+/* Songster – gra przez internet: kafelek na ekranie startowym, lobby (zaproszenie, stały pokój, tabela),
+   reakcje emoji, podpowiedzi widzów, komunikaty o czekaniu, przejęcie gry, nowe tryby (quiz na czas, wspólna oś).
+   Wspólne dla index.html i tv.html (te same zmienne kolorów). */
+
+/* ekran startowy 6.0: trzy kafelki (sam / razem / przez internet) */
+html.ui6 #screen-home .ctx-pick.ui6-pick { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+html.ui6 #screen-home .ui6-pick #btn-online { --c: var(--gold); --on-c: #2a1d00; }
+@media (max-aspect-ratio: 4/5) {
+  html.ui6 #screen-home .ctx-pick.ui6-pick { max-height: 46rem; grid-template-columns: minmax(0, 1fr); grid-template-rows: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-aspect-ratio: 4/5) and (max-width: 760px) {
+  html.ui6 #screen-home .ui6-pick .mode.ctx .muted { display: none; }
+}
+
+/* lobby: zaproszenie linkiem, widzowie, stały pokój */
+.online-box { margin-top: 12px; display: grid; gap: 8px; }
+.online-share { display: flex; flex-wrap: wrap; gap: 8px; }
+.online-watchers { margin: 0; color: var(--accent-2); }
+.online-perm { border-top: 1px solid rgba(255,255,255,.08); padding-top: 10px; display: grid; gap: 8px; }
+.online-perm h3 { margin: 0; font-size: 1.05rem; }
+.online-perm p { margin: 0; }
+.online-perm-form { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.online-perm-form input { flex: 1 1 10rem; min-width: 0; }
+.online-perm-form input.online-code-in { flex: 0 0 5.5rem; text-transform: uppercase; }
+.online-perm-btns { display: flex; flex-wrap: wrap; gap: 8px; }
+.online-perm-btns .danger { color: var(--bad); }
+.online-key { padding: .3em .6em; border-radius: 8px; background: var(--panel-2); word-break: break-all; user-select: all; }
+.online-table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.online-table th, .online-table td { padding: .3em .5em; text-align: left; border-bottom: 1px solid rgba(255,255,255,.07); }
+.online-table th { color: var(--muted); font-weight: 600; font-size: .85em; }
+.online-table td:first-child, .online-table th:first-child { width: 2em; color: var(--muted); }
+.online-table tbody tr:first-child td { color: var(--gold); font-weight: 700; }
+.online-end-table { margin-top: 14px; }
+.online-end-table h3 { margin: 0 0 6px; }
+
+/* komunikaty w trakcie gry: czekanie na wczytanie piosenki u wszystkich, rozłączony gracz, podpowiedzi widzów */
+.online-wait { margin: 6px 0 0; color: var(--gold); font-size: .95rem; }
+.online-hints { margin: 8px 0 0; padding: 8px 10px; border-radius: 10px; background: color-mix(in srgb, var(--accent-2) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent-2) 35%, transparent); }
+.online-hints p { margin: 2px 0; }
+.online-hints b { color: var(--accent-2); }
+
+/* reakcje emoji: przycisk 😀 w rogu (rozwija listę) i dymki unoszące się nad ekranem */
+.react-bar { position: fixed; left: 12px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); z-index: 60; display: flex; align-items: center; gap: 6px; }
+.react-bar button { min-width: 44px; min-height: 44px; border-radius: 999px; border: 1px solid rgba(255,255,255,.14);
+  background: color-mix(in srgb, var(--panel) 88%, transparent); color: var(--text); font-size: 1.35rem; line-height: 1; padding: 0 .3em; cursor: pointer; }
+.react-bar .react-list { display: none; gap: 4px; flex-wrap: wrap; max-width: calc(100vw - 80px); padding: 4px; border-radius: 999px;
+  background: color-mix(in srgb, var(--panel) 92%, transparent); box-shadow: 0 6px 20px rgba(0,0,0,.35); }
+.react-bar.open .react-list { display: flex; }
+.react-bar .react-list button { border: 0; background: transparent; min-width: 40px; min-height: 40px; }
+.react-layer { position: fixed; inset: 0; pointer-events: none; z-index: 70; overflow: hidden; }
+.react-pop { position: absolute; bottom: 70px; display: flex; flex-direction: column; align-items: center; animation: react-up 2.6s ease-out forwards; }
+.react-pop .react-e { font-size: 2.6rem; filter: drop-shadow(0 4px 10px rgba(0,0,0,.4)); }
+.react-pop small { font-size: .8rem; padding: 0 .5em; border-radius: 999px; background: rgba(0,0,0,.5); color: #fff; white-space: nowrap; }
+@keyframes react-up { 0% { transform: translateY(0) scale(.6); opacity: 0; } 12% { transform: translateY(-20px) scale(1.1); opacity: 1; }
+  80% { opacity: 1; } 100% { transform: translateY(-46vh) scale(1); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .react-pop { animation: react-fade 2.6s ease-out forwards; } }
+@keyframes react-fade { 0%, 80% { opacity: 1; } 100% { opacity: 0; } }
+
+/* przejęcie gry: zasłona na czas łączenia */
+.online-veil { position: fixed; inset: 0; z-index: 90; display: grid; place-items: center; text-align: center; background: color-mix(in srgb, var(--bg) 94%, transparent); }
+.online-veil .big { font-size: 3rem; }
+
+/* telefon gracza / widza (tv.html): pasek „gospodarz zniknął”, widz z podpowiedzią, tabela stałego pokoju */
+.net-banner { position: fixed; left: 0; right: 0; top: 0; z-index: 80; padding: 10px 14px; text-align: center; font-weight: 600;
+  background: var(--gold); color: #2a1d00; box-shadow: 0 4px 16px rgba(0,0,0,.35); }
+.watch-box { margin: 10px 0; padding: 10px 12px; border-radius: 12px; background: var(--panel-2); display: grid; gap: 8px; }
+.watch-box p { margin: 0; }
+.watch-box .watch-answer { color: var(--gold); }
+.watch-box form { display: flex; gap: 8px; }
+.watch-box input { flex: 1; min-width: 0; }
+.join-watch { margin-top: 8px; }
+.p-table { margin-top: 10px; }
+
+/* Szybki quiz na czas, Pojedynek 1 na 1: pasek czasu, odpowiedzi do wyboru, wyniki rundy */
+.rush-box { display: grid; gap: 10px; margin: 10px 0; }
+.rush-q { margin: 0; font-weight: 700; font-size: 1.1rem; }
+.rush-timer { height: 8px; border-radius: 999px; background: var(--panel-2); overflow: hidden; }
+.rush-timer > span { display: block; height: 100%; background: linear-gradient(90deg, var(--ok), var(--gold), var(--bad)); transform-origin: left; }
+.rush-opts { display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
+.rush-opts button { min-height: 52px; text-align: left; white-space: normal; }
+.rush-opts button.picked { outline: 3px solid var(--accent-2); }
+.rush-year { display: flex; gap: 8px; }
+.rush-year input { flex: 1; min-width: 0; font-size: 1.2rem; }
+.rush-wait { margin: 0; color: var(--muted); }
+.rush-board { display: flex; flex-wrap: wrap; gap: 6px; }
+.rush-board span { padding: .2em .6em; border-radius: 999px; background: var(--panel-2); font-size: .9rem; }
+.rush-board span.done { background: color-mix(in srgb, var(--ok) 25%, var(--panel-2)); }
+
+/* Wspólna oś – wszyscy naraz: miejsca na osi gracza na tym urządzeniu */
+.tg-local { display: grid; gap: 8px; margin: 10px 0; }
+.tg-local h4 { margin: 0; }
+.tg-slots { display: flex; flex-wrap: wrap; gap: 6px; }
+.tg-slots button { min-height: 44px; }
+.tg-slots button.picked { outline: 3px solid var(--accent-2); }
+.tg-done { color: var(--ok); }

@@ -148,6 +148,7 @@
   // ---------- własny serwer pośredniczący (server/relay) ----------
   const relayRoom = (kind, code) => `${RELAY_URL.replace(/\/+$/, '')}/room/${kind}-${code}`;
   // otwarcie WebSocketu i pierwsza wiadomość serwera ({t: 'ok'} albo powód odmowy)
+  // (ws.ok – pierwsza wiadomość: wersja serwera, stały pokój, stan gry do przejęcia)
   function wsOpen(url) {
     return new Promise((resolve, reject) => {
       const ws = new WebSocket(url);
@@ -155,7 +156,7 @@
         let m;
         try { m = JSON.parse(e.data); } catch (err) { return; }
         ws.onmessage = null;
-        if (m.t === 'ok') resolve(ws); else { reject(new Error(m.t || 'relay')); try { ws.close(); } catch (err) { /* zamknięte */ } }
+        if (m.t === 'ok') { ws.ok = m; resolve(ws); } else { reject(new Error(m.t || 'relay')); try { ws.close(); } catch (err) { /* zamknięte */ } }
       };
       ws.onerror = () => reject(new Error('relay'));
       ws.onclose = () => reject(new Error('relay'));
@@ -163,17 +164,28 @@
   }
   // podtrzymanie połączenia: „ping” – serwer odpowiada sam, bez budzenia pokoju
   const keepAlive = (ws) => setInterval(() => { if (ws.readyState === 1) ws.send('ping'); }, 25000);
-  async function wsHost(kind, code, onConn) {
+  // opts (gra przez internet): fresh – nowy pokój (kod stałego pokoju albo trwającej gry jest zajęty),
+  // perm {owner, name} – stały pokój znajomych, takeover – przejęcie trwającej gry, onServer – wiadomości serwera
+  // (tabela stałego pokoju, „lost” – grę przejął ktoś inny)
+  async function wsHost(kind, code, onConn, opts = {}) {
     const conns = new Map();
     let ws = null;
     let ping = null;
     let closed = false;
     const send = (m) => { if (ws && ws.readyState === 1) ws.send(JSON.stringify(m)); };
+    const params = (first) => {
+      const q = { role: 'host' };
+      if (first && opts.fresh) q.fresh = '1';
+      if (first && opts.takeover) q.takeover = '1';
+      if (opts.perm) { q.owner = opts.perm.owner; if (first && opts.perm.create) { q.perm = '1'; q.name = opts.perm.name || ''; } }
+      return '?' + new URLSearchParams(q).toString();
+    };
     const connFor = (id) => {
       let conn = conns.get(id);
       if (!conn) {
         conn = makeConn((msg) => send({ to: id, d: msg }), () => { send({ to: id, close: true }); conns.delete(id); });
         conn.via = 'ws';
+        conn.peerId = id;
         conns.set(id, conn);
         onConn(conn);
       }
@@ -188,9 +200,11 @@
         try { m = JSON.parse(e.data); } catch (err) { return; }
         if (m.t === 'join') { connFor(m.id); return; }
         if (m.t === 'leave') { const c = conns.get(m.id); if (c) { c._close(); conns.delete(m.id); } return; }
-        if (m.from) { const c = connFor(m.from); c.seen = Date.now(); c._data(m.d); }
+        if (m.from) { const c = connFor(m.from); c.seen = Date.now(); c._data(m.d); return; }
+        if (m.t && opts.onServer) opts.onServer(m);
       };
-      // zerwane połączenie gospodarza: serwer rozłączył graczy (połączą się ponownie) – wracamy do tego samego pokoju
+      // zerwane połączenie gospodarza – wracamy do tego samego pokoju (w grze przez internet urządzenia czekają
+      // na serwerze; w zwykłym pokoju serwer je rozłączył i same połączą się ponownie)
       sock.onclose = () => {
         clearInterval(ping);
         for (const c of conns.values()) c._close();
@@ -198,35 +212,54 @@
         if (closed) return;
         setTimeout(function again() {
           if (closed) return;
-          wsOpen(relayRoom(kind, code) + '?role=host').then(attach, () => setTimeout(again, 3000));
+          wsOpen(relayRoom(kind, code) + params(false)).then(attach, (e) => {
+            // grę przejął w tym czasie inny gracz – ten pokój już do nas nie należy
+            if (e.message === 'taken' && ctl.ver >= 2 && opts.onServer) { closed = true; opts.onServer({ t: 'lost' }); return; }
+            setTimeout(again, 3000);
+          });
         }, 1000);
       };
     };
+    let first;
     try {
-      attach(await withTimeout(wsOpen(relayRoom(kind, code) + '?role=host'), 8000, 'relay'));
+      first = await withTimeout(wsOpen(relayRoom(kind, code) + params(true)), 8000, 'relay');
     } catch (e) {
       if (e.message === 'taken') return 'taken';
       throw e;
     }
-    return () => {
+    const ctl = () => {
       closed = true;
+      // koniec gry: serwer zapomina stan (urządzenia nie czekają na przejęcie)
+      if (ctl.ver >= 2) send({ save: null });
       for (const conn of [...conns.values()]) { try { conn.send({ __bye: true }); } catch (e) { /* zerwane */ } conn._close(); }
       conns.clear();
       clearInterval(ping);
-      setTimeout(() => { try { ws.close(); } catch (e) { /* zamknięte */ } }, 300);
+      setTimeout(() => { try { ws.close(1000); } catch (e) { /* zamknięte */ } }, 300);
     };
+    ctl.ok = first.ok;
+    ctl.ver = first.ok.v || 1;
+    ctl.send = send; // polecenia dla serwera (stan gry, kandydaci, wyniki, tabela)
+    // jedna wiadomość do wszystkich urządzeń (serwer rozsyła ją sam – mniej wysyłania z urządzenia gospodarza)
+    ctl.broadcast = ctl.ver >= 2 ? (msg) => send({ all: msg }) : null;
+    ctl.conns = conns;
+    attach(first);
+    return ctl;
   }
-  async function wsConnect(kind, code) {
-    const ws = await withTimeout(wsOpen(`${relayRoom(kind, code)}?role=peer&id=${rand(10)}`), 6000, 'relay');
+  async function wsConnect(kind, code, opts = {}) {
+    const ws = await withTimeout(wsOpen(`${relayRoom(kind, code)}?role=peer&id=${rand(10)}${opts.player ? '&p=1' : ''}`), 6000, 'relay');
     const ping = keepAlive(ws);
     const conn = makeConn((msg) => { if (ws.readyState === 1) ws.send(JSON.stringify({ d: msg })); }, () => {});
     conn.via = 'ws';
+    conn.ver = ws.ok.v || 1;
     ws.onmessage = (e) => {
       let m;
       try { m = JSON.parse(e.data); } catch (err) { return; }
-      if (m.t === 'bye') { conn._close(); return; }
-      if ('d' in m) { if (m.d && m.d.__bye) { conn._close(); return; } conn._data(m.d); }
+      if (m.t === 'bye') { conn.bye = true; conn._close(); return; }
+      // gra przez internet: gospodarz zniknął (hostwait), wrócił albo grę przejął inny gracz (host), to urządzenie ma ją przejąć (promote)
+      if (m.t) { (conn._srvFns || []).forEach((f) => f(m)); return; }
+      if ('d' in m) { if (m.d && m.d.__bye) { conn.bye = true; conn._close(); return; } conn._data(m.d); }
     };
+    conn.onServer = (fn) => { (conn._srvFns || (conn._srvFns = [])).push(fn); };
     ws.onclose = () => { clearInterval(ping); conn._close(); };
     conn.on('close', () => { clearInterval(ping); try { ws.close(); } catch (e) { /* zamknięte */ } });
     return { conn };
@@ -275,18 +308,27 @@
 
   // pokój: to urządzenie czeka na połączenia (onConn dostaje każde nowe – bezpośrednie albo przez MQTT);
   // close() zamyka pokój i rozłącza wszystkich
-  async function host(kind, onConn, preferred) {
+  // opts – jak w wsHost; przy stałym pokoju, przejęciu i wznowieniu gry przez internet (fixed) kod jest stały
+  // i działa tylko własny serwer
+  async function host(kind, onConn, preferred, opts = {}) {
+    const fixed = !!(opts.takeover || opts.perm || opts.fixed);
     for (let attempt = 0; attempt < 5; attempt++) {
-      const code = attempt === 0 && normCode(preferred).length === 4 ? normCode(preferred) : rand(4);
-      const [w, p, m] = await Promise.allSettled([RELAY_URL ? wsHost(kind, code, onConn) : Promise.reject(new Error('off')),
-        peerHost(kind, code, onConn), mqttHost(kind, code, onConn)]);
+      const reuse = attempt === 0 && normCode(preferred).length === 4;
+      const code = reuse ? normCode(preferred) : rand(4);
+      const wOpts = { ...opts, fresh: opts.fresh || !reuse, perm: opts.perm && { ...opts.perm, create: opts.perm.create && attempt === 0 } };
+      const [w, p, m] = await Promise.allSettled([RELAY_URL ? wsHost(kind, code, onConn, wOpts) : Promise.reject(new Error('off')),
+        fixed ? Promise.resolve(false) : peerHost(kind, code, onConn), fixed ? Promise.reject(new Error('off')) : mqttHost(kind, code, onConn)]);
       const wsOk = w.status === 'fulfilled' && typeof w.value === 'function';
       const peerOk = p.status === 'fulfilled' && typeof p.value === 'function';
       const mqttOk = m.status === 'fulfilled';
       const close = () => { if (wsOk) w.value(); if (peerOk) p.value(); if (mqttOk) m.value(); };
-      // kod zajęty – losujemy inny
-      if ((p.status === 'fulfilled' && p.value === 'taken') || (w.status === 'fulfilled' && w.value === 'taken')) { close(); continue; }
-      if (wsOk || peerOk || mqttOk) return { code, server: wsOk, direct: peerOk, relay: mqttOk, close };
+      // kod zajęty – losujemy inny (stałego pokoju i przejmowanej gry nie zmieniamy)
+      if ((p.status === 'fulfilled' && p.value === 'taken') || (w.status === 'fulfilled' && w.value === 'taken')) {
+        close();
+        if (fixed) throw new Error('taken');
+        continue;
+      }
+      if (wsOk || peerOk || mqttOk) return { code, server: wsOk, direct: peerOk, relay: mqttOk, close, ws: wsOk ? w.value : null };
       throw new Error('offline');
     }
     throw new Error('unavailable-id');
@@ -294,12 +336,13 @@
 
   // dołączenie do pokoju: oba kanały naraz – wygrywa ten, który pierwszy się połączy, drugi od razu zamykamy
   // (wcześniej najpierw czekaliśmy na WebRTC – przy zablokowanym WebRTC trwało to kilkanaście sekund)
-  function connect(kind, code) {
+  // opts.player – urządzenie gracza (może przejąć grę przez internet, gdy gospodarz zniknie)
+  function connect(kind, code, opts) {
     code = normCode(code);
     // ?relay=1 – od razu przez serwer pośredniczący (diagnostyka i testy)
     if (/[?&]relay=1/.test(window.location.search)) return mqttConnect(kind, code);
     // najpierw własny serwer pośredniczący (szybki i działa w każdej sieci); gdy go nie ma albo nie odpowiada – jak dawniej
-    if (RELAY_URL) return wsConnect(kind, code).catch(() => race(kind, code));
+    if (RELAY_URL) return wsConnect(kind, code, opts).catch(() => race(kind, code));
     return race(kind, code);
   }
   function race(kind, code) {
@@ -336,7 +379,7 @@
 
   // wersja aplikacji (taka sama jak pamięć podręczna w sw.js) – gdy gospodarz ma nowszą, duży ekran i telefony graczy
   // same się odświeżają (inaczej np. telewizor otwarty przed aktualizacją nie zna nowych ekranów)
-  const version = '52';
+  const version = '53';
   // pobranie świeżych plików (z pominięciem pamięci podręcznej przeglądarki) i przeładowanie strony – raz na wersję
   async function updateTo(ver) {
     const key = 'songster.reloadedFor';
@@ -346,5 +389,5 @@
     window.location.reload();
     return true;
   }
-  window.SongsterNet = { host, connect, qrSvg, pageUrl, normCode, preload, version, updateTo };
+  window.SongsterNet = { host, connect, qrSvg, pageUrl, normCode, preload, version, updateTo, relay: !!RELAY_URL, rand };
 }());

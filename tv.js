@@ -13,6 +13,10 @@ const send = (msg) => { if (sendFn) sendFn(msg); };
 // gracz na tym telefonie (zapamiętany dla kodu pokoju)
 const meKey = 'songster.me.' + (JOIN || '');
 let me = (() => { try { return localStorage.getItem(meKey) || ''; } catch (e) { return ''; } })();
+// powitanie gospodarza: gracz (imię) albo widz gry przez internet (tv-online.js)
+const helloMsg = () => (typeof tvHello === 'function' ? tvHello() : { hello: true, role: 'player', name: me });
+// „Kto pierwszy?” przez internet: czas reakcji od początku fragmentu zmierzony na tym urządzeniu (tv-online.js)
+const buzzRt = () => (typeof tvBuzzRt === 'function' ? tvBuzzRt() : undefined);
 const setMe = (name) => { me = name; try { localStorage.setItem(meKey, name); } catch (e) { /* bez zapisu */ } send({ iam: name }); if (last) render(last); };
 let audioState = { playing: false, progress: 0 };
 let tvCode = ''; // kod tego dużego ekranu (połączenie z telefonem)
@@ -482,7 +486,7 @@ function render(s) {
         h('b', '', PLAYER ? `🔔 ${x.name}` : x.name), PLAYER ? null : h('kbd', '', x.key));
       btn.style.setProperty('--c', x.color);
       btn.disabled = !b.open || x.locked;
-      btn.addEventListener('click', () => send({ buzz: b.items.findIndex((y) => y.name === x.name) }));
+      btn.addEventListener('click', () => send({ buzz: b.items.findIndex((y) => y.name === x.name), rt: buzzRt() }));
       return btn;
     }));
     if (b.answering) buzzers.append(h('div', 'buzz-who', T('🔔 Odpowiada: {0}', b.answering)));
@@ -601,7 +605,7 @@ function renderPlayer(s) {
       buzz = h('button', 'p-buzz' + (it.locked ? ' locked' : ''), it.locked ? T('Już odpowiadałeś') : T('🔔 Znam!'));
       buzz.style.setProperty('--c', it.color);
       buzz.disabled = it.locked;
-      buzz.addEventListener('pointerdown', (e) => { e.preventDefault(); send({ buzz: s.buzzers.items.indexOf(it) }); });
+      buzz.addEventListener('pointerdown', (e) => { e.preventDefault(); send({ buzz: s.buzzers.items.indexOf(it), rt: buzzRt() }); });
     }
   }
   // ▶/⏸ – steruje gracz, który teraz odpowiada
@@ -748,7 +752,7 @@ function liveBox(s) {
   const mine = PLAYER && lv.open && lv.pending.includes(me);
   const opts = mine ? h('div', 'live-opts', lv.options.map((label, k) => {
     const b = h('button', 'big-choice', label);
-    b.addEventListener('click', () => { send({ liveAnswer: k }); b.parentElement.querySelectorAll('button').forEach((x) => { x.disabled = true; }); });
+    b.addEventListener('click', () => { send({ liveAnswer: k, rt: buzzRt() }); b.parentElement.querySelectorAll('button').forEach((x) => { x.disabled = true; }); });
     return b;
   })) : null;
   return h('div', 'live-box', bars, opts);
@@ -989,11 +993,13 @@ function musicCmd(m) {
 function onMessage(m) {
   // sygnał obecności gospodarza – nie jest stanem gry (wcześniej nadpisywał ekran wpisywania imienia)
   if (!m || m.probe) return;
+  // gra przez internet (tv-online.js): zegar, reakcje, widz, wspólny start muzyki
+  if (typeof tvOnlineMsg === 'function' && tvOnlineMsg(m)) return;
   // sygnał obecności gospodarza – odpowiadamy (gospodarz mierzy opóźnienie i wie, że jesteśmy połączeni)
   if (m.ping) { if (PLAYER) send({ pong: m.ping }); return; }
   // gospodarz ma inną wersję gry – odświeżamy tę stronę (raz), żeby znała wszystkie ekrany
   if (m.ver && m.ver !== window.SongsterNet.version) { window.SongsterNet.updateTo(m.ver); }
-  if (m.whoAreYou) { if (PLAYER) send({ hello: true, role: 'player', name: me }); return; }
+  if (m.whoAreYou) { if (PLAYER) send(helloMsg()); return; }
   if (m.audioCmd) { musicCmd(m); return; }
   if (m.joined) { setMe(m.joined); return; }
   if (m.joinError) {
@@ -1118,14 +1124,18 @@ window.addEventListener('resize', () => { if (last) render(last); if (PLAYER) fi
 // połączenie z grą
 if (PLAYER) {
   waitingText.textContent = T('Łączenie z pokojem {0}…', JOIN.toUpperCase());
-  window.SongsterNet.connect('room', JOIN).then(({ conn }) => {
+  window.SongsterNet.connect('room', JOIN, { player: true }).then(({ conn }) => {
     sendFn = (m) => { try { conn.send(m); } catch (e) { /* zerwane */ } };
+    // gra przez internet: gospodarz zniknął / wrócił / to urządzenie przejmuje grę (tv-online.js)
+    if (conn.onServer && typeof tvOnlineServer === 'function') conn.onServer(tvOnlineServer);
     conn.on('data', (m) => {
-      if (m && m.__bye) { conn.close(); return; } // gospodarz zamknął pokój
+      if (m && m.__bye) { conn.bye = true; conn.close(); return; } // gospodarz zamknął pokój
       onMessage(m);
     });
     conn.on('close', () => {
       sendFn = null;
+      // gra przez internet: zerwane połączenie (nie koniec gry) – łączymy się ponownie (miejsce w grze czeka)
+      if (typeof tvOnlineLost === 'function' && tvOnlineLost(conn)) return;
       app.replaceChildren(waiting);
       waiting.querySelectorAll('.picker').forEach((n) => n.remove());
       waitingText.textContent = T('Rozłączono z pokojem (gospodarz zakończył grę albo zerwało się połączenie).');
@@ -1134,7 +1144,7 @@ if (PLAYER) {
       waiting.append(h('div', 'picker', again));
     });
     waitingText.textContent = T('Połączono z pokojem {0}. Czekaj na start gry.', JOIN.toUpperCase());
-    send({ hello: true, role: 'player', name: me });
+    send(helloMsg());
   }).catch(() => {
     waitingText.textContent = T('Nie udało się dołączyć – sprawdź kod pokoju i czy gospodarz ma otwartą grę.');
     const again = h('button', 'primary', T('↻ Spróbuj ponownie'));

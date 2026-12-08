@@ -18,6 +18,8 @@ $('#btn-modes-back').addEventListener('click', () => showScreen(playCtx === 'mul
 /* ---------- multiplayer: lobby (lista graczy, pokój dla telefonów) ---------- */
 const sameName = (a, b) => a.trim().toLowerCase() === b.trim().toLowerCase();
 function openLobby() {
+  // z gry przez internet do zwykłego multiplayera – nowy pokój
+  if (lobby.online) closeLobby();
   playCtx = 'multi';
   lobby.active = true;
   if (!lobby.players.length) {

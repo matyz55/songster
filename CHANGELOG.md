@@ -1256,3 +1256,23 @@ Wersja próbna wyglądu 6.0:
 ## 5.61.7 – 08.12.2026 (`8907162`)
 
 - Poprawiony rok: „What You Do” (Margaret) to singiel z 2017 roku (w grze był błędnie 1991 – dopasowało się inne nagranie o tym samym tytule).
+
+## 6.0.0 – 08.12.2026 (`…`)
+
+- Nowość: **gra przez internet** – gracze nie muszą być obok siebie. Gospodarz zakłada prywatny pokój, a znajomi dołączają przez link albo kod. Każdy gra na swoim urządzeniu i widzi całą planszę.
+- Muzyka rusza naraz u wszystkich (także w Mikserze). Gra czeka, aż fragment wczyta się u każdego gracza.
+- Zalecane do 8 graczy, maksymalnie 16.
+- Można dołączyć jako widz – z reakcjami i podpowiedziami, ale bez punktów.
+- Reakcje emoji widoczne u wszystkich.
+- Można dołączyć w trakcie gry.
+- Rozłączony gracz może wrócić – jego miejsce i punkty czekają. Jego tura przepada po 20 s, przy kolejnych turach po 5 s.
+- Jeśli gospodarz wyjdzie, inny gracz przejmuje grę, a gospodarz może wrócić jako zwykły gracz.
+- Stały pokój znajomych: ten sam kod i link za każdym razem oraz tabela wyników wszech czasów, którą serwer pamięta, dopóki gospodarz nie usunie pokoju.
+- Przejęcie gry i stały pokój działają dopiero po aktualizacji serwera pokoi (wersja 2). Do tego czasu gra o tym informuje, a reszta trybu przez internet działa.
+- Nowe tryby tylko przez internet:
+  - „Szybki quiz na czas” – wszyscy słuchają naraz i wpisują tytuł, wykonawcę albo rok; punkty za trafienie i szybkość.
+  - „Wspólna oś – wszyscy naraz” – jedna oś i jedna karta, wszyscy naraz wskazują miejsce; 2 pkt za trafienie, najszybszy +1.
+- Przez internet działają też wszystkie dotychczasowe tryby, m.in.:
+  - w „Drużynach” członkowie drużyny głosują na miejsce karty (rozstrzyga większość albo kapitan);
+  - „Pojedynek na żywo” działa jako pojedynek 1 na 1 na odległość – czas reakcji liczy się na urządzeniu gracza.
+- Uwaga: w „Tak to leciało!” i „Sztafecie” muzyka z YouTube gra przez internet tylko u gospodarza (informacja jest na kafelkach trybów).
