@@ -1276,3 +1276,9 @@ Wersja próbna wyglądu 6.0:
   - w „Drużynach” członkowie drużyny głosują na miejsce karty (rozstrzyga większość albo kapitan);
   - „Pojedynek na żywo” działa jako pojedynek 1 na 1 na odległość – czas reakcji liczy się na urządzeniu gracza.
 - Uwaga: w „Tak to leciało!” i „Sztafecie” muzyka z YouTube gra przez internet tylko u gospodarza (informacja jest na kafelkach trybów).
+
+## 6.1.0 – 08.12.2026
+
+- Gra jednoosobowa: po zakończeniu gry nowy przycisk **„🔁 Jeszcze raz – ten sam tryb i ustawienia”** – od razu zaczyna kolejną grę bez przechodzenia przez ustawienia (działa też w wyzwaniu dnia i w etapie kariery). Dotychczasowy przycisk to teraz „⚙️ Zmień ustawienia”.
+- „Tak to leciało!”: w trakcie piosenki przycisk **„⏩ Przewiń do zagadki”** – piosenka przeskakuje na dwa wersy przed przerwą (bez słuchania całego początku). Działa też w „Sztafecie” przed każdą przerwą.
+- Poprawiony kraj: Martin Garrix to Holandia (było: USA).

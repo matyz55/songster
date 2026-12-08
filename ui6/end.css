@@ -117,7 +117,8 @@ html.ui6 #played-list li.muted { padding: .3em 0; }
 html.ui6 #screen-end > .actions { flex: none; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--gap); }
 html.ui6 #screen-end > .actions.hidden { display: none; }
 html.ui6 #screen-end > .actions button { min-height: max(var(--tap), 6vmin); font-size: clamp(.95rem, .85rem + .5vmin, 1.35rem); line-height: 1.2; }
-html.ui6 #screen-end > #end-multi { grid-template-columns: auto auto minmax(0, 1fr); }
+html.ui6 #screen-end > :is(#end-multi, #end-actions) { grid-template-columns: auto auto minmax(0, 1fr); }
+html.ui6 #screen-end > #end-actions:has(> #btn-again.hidden) { grid-template-columns: auto minmax(0, 1fr); }
 
 /* ---------- telefony i wąskie okna: jedna zakładka naraz ---------- */
 @media not all and (min-width: 900px) and (min-height: 521px) {
@@ -150,9 +151,9 @@ html.ui6 #screen-end > #end-multi { grid-template-columns: auto auto minmax(0, 1
 @media (max-width: 600px) {
   html.ui6 #screen-end > .actions { gap: 8px; }
   /* trzy przyciski: dwa mniejsze obok siebie (napis może się zawinąć), główny pod nimi na całą szerokość */
-  html.ui6 #screen-end > #end-multi { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 6px; }
-  html.ui6 #screen-end > #end-multi > .primary { grid-column: 1 / -1; }
-  html.ui6 #screen-end > #end-multi > .ghost { white-space: normal; line-height: 1.15; font-size: .88rem; padding: .25em .5em; }
+  html.ui6 #screen-end > :is(#end-multi, #end-actions) { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 6px; }
+  html.ui6 #screen-end > :is(#end-multi, #end-actions) > .primary { grid-column: 1 / -1; }
+  html.ui6 #screen-end > :is(#end-multi, #end-actions) > .ghost { white-space: normal; line-height: 1.15; font-size: .88rem; padding: .25em .5em; }
   html.ui6 #screen-end > .actions button { font-size: .95rem; padding: .3em .7em; }
   html.ui6 #screen-end .end-tab { font-size: .85rem; padding: 0 .3em; }
   html.ui6 #screen-end .end-bar { gap: 6px; }

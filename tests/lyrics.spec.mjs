@@ -824,3 +824,24 @@ test('Tak to leciało!: wybór piosenek – z angielskim tekstem (zagraniczne pr
   // mieszane – w katalogu gry jedne i drugie
   expect(await page.evaluate(() => { store.set('lyLang', 'mix'); const c = lyCatalog(); return [c.length, c.some((it) => it.song.c === 'PL'), c.some((it) => it.song.c !== 'PL')]; })).toEqual([240, true, true]);
 });
+
+test('Tak to leciało!: w trakcie piosenki „Przewiń do zagadki” przeskakuje na dwa wersy przed przerwę', async ({ page }) => {
+  await startLyrics(page);
+  // wolne odtwarzanie – do przerwy daleko
+  await page.evaluate(() => { window.__ytSpeed = 0.5; });
+  await page.locator('.ly-cat:not(.done)').first().click();
+  await page.locator('.ly-song').first().click();
+  await pickFilm(page);
+  const jump = page.getByRole('button', { name: '⏩ Przewiń do zagadki' });
+  await expect(jump).toBeVisible({ timeout: 10000 });
+  const want = await page.evaluate(() => lyJumpAt(state.lyrics.cur));
+  await jump.click();
+  await expect(jump).toHaveCount(0);
+  const t = await page.evaluate(() => lyNow());
+  expect(t).toBeGreaterThanOrEqual(want - 0.1);
+  expect(t).toBeLessThan(want + 2);
+  expect(await page.evaluate(() => state.phase)).toBe('play');
+  // dalej zwykła przerwa przed wersem
+  await page.evaluate(() => { window.__ytSpeed = 40; });
+  await toAnswer(page);
+});

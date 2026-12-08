@@ -836,6 +836,7 @@ body.no-anim *, body.no-anim *::before, body.no-anim *::after { animation: none 
 /* liczba słów do uzupełnienia – po prawej w wierszu z kategorią i rokiem */
 .ly-tag.ly-words-tag { margin-left: auto; background: #07060c; color: var(--text); border: 1px solid #3d3755; }
 /* pasek przewijania pod filmem (po odpowiedzi) */
+#ly-status .ly-jump { min-height: 0; margin: 2px 6px; padding: 4px 12px; }
 .ly-seek { display: flex; align-items: center; gap: 10px; max-width: 640px; margin: -4px auto 10px; }
 .ly-seek input[type=range] { flex: 1; min-width: 0; accent-color: var(--accent); }
 .ly-seek button { min-height: 0; padding: 4px 12px; }

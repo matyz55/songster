@@ -629,7 +629,7 @@ function startDaily() {
   state.baseMode = 'daily';
   Object.assign(state, {
     party: null, coop: false, rounds: DAILY_SONGS, turn: 0, turnsPlayed: 0, history: [], expert: [], specials: [], buzz: null, ref: null,
-    streak: 0, hiloMulti: false, difficulty: 0, startedAt: Date.now(), dailyDay: todayKey(),
+    streak: 0, hiloMulti: false, difficulty: 0, startedAt: Date.now(), dailyDay: todayKey(), careerIdx: null,
   });
   state.players = [{ name, tokens: 0, timeline: [], score: 0, lives: 0, members: [], member: 0 }];
   state.deck = new DailyDeck(dailyDeckFor(state.dailyDay));

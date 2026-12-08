@@ -539,8 +539,16 @@ function updatePoolInfo() {
 }
 
 $('#btn-start').addEventListener('click', () => { primeAudio(); startGame(); });
-// jeden gracz: „Zagraj ponownie” wraca do ustawień tego trybu, „Zmień tryb” – do listy trybów
-$('#btn-again').addEventListener('click', () => openSetup(state.baseMode || state.mode));
+// jeden gracz: „Jeszcze raz” od razu zaczyna kolejną grę w tym samym trybie i z tymi samymi ustawieniami,
+// „Zmień ustawienia” wraca do ustawień tego trybu, „Zmień tryb” – do listy trybów
+$('#btn-again-same').addEventListener('click', () => {
+  primeAudio();
+  if (state.baseMode === 'daily') { startDaily(); return; }
+  if (state.careerIdx != null) { startCareer(state.careerIdx); return; }
+  state.mode = state.baseMode || state.mode;
+  startGame();
+});
+$('#btn-again').addEventListener('click', () => (state.baseMode === 'daily' ? showModes() : openSetup(state.baseMode || state.mode)));
 $('#btn-home').addEventListener('click', () => showModes());
 // multiplayer: od razu kolejna gra w tym samym trybie i z tymi samymi ustawieniami (z nowymi graczami z lobby)
 $('#btn-end-same').addEventListener('click', () => {

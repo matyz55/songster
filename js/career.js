@@ -83,6 +83,7 @@ function startCareer(i) {
   if (guess) guess.checked = true;
   state.mode = st.mode;
   state.career = st;
+  state.careerIdx = i;
   const name = (store.get('players', [T('Gracz {0}', 1)])[0]) || T('Gracz {0}', 1);
   startGame({ career: st.id, rounds: st.rounds, timeLimit: st.timeLimit, rows: [{ name }] });
 }

@@ -842,6 +842,7 @@ function lyOnTick() {
     else if (Date.now() - cur.durOffAt > LY_DUR_WAIT) { cur.durOffAt = null; lyVideoFailed(T('Film ma inną długość niż nagranie z tekstem.'), 'dl'); return; }
   }
   const t = lyNow();
+  if (state.phase === 'play' && !!$('#ly-status .ly-jump') !== lyCanJump()) lyStatusPaint();
   if (state.phase === 'play' && cur.gap && cur.started && t >= cur.gap.pauseAt) {
     lyYT.pauseVideo();
     state.phase = 'answer';
@@ -1244,14 +1245,43 @@ function lyRender() {
   const seek = state.phase === 'result' && !(ly.mini && ly.mini.relay);
   $('#ly-seek').classList.toggle('hidden', !seek);
   $('#ly-seek-play').textContent = lyYT && lyYT.getPlayerState && lyYT.getPlayerState() === 1 ? '⏸' : '▶';
-  $('#ly-status').textContent = cur && cur.pick && !cur.stall && state.phase === 'loading' ? ''
-    : cur && state.phase === 'play' && cur.videoId && !cur.started && !cur.pick && store.get('lyTapPlay', false) ? T('▶ Dotknij odtwarzania na filmie.')
-    : state.phase === 'loading' ? T('Wczytywanie piosenki…')
-    : state.phase === 'play' && !(cur && cur.lines) ? T('Wczytywanie tekstu…') : '';
+  lyStatusPaint();
   lyRenderLyrics(lyNow());
   lyRenderSync();
   lyRenderAnswer();
   tvSync();
+}
+// napis pod filmem (wczytywanie, dotknij odtwarzania) i przycisk „Przewiń do zagadki”
+function lyStatusPaint() {
+  const cur = state.lyrics && state.lyrics.cur;
+  const text = cur && cur.pick && !cur.stall && state.phase === 'loading' ? ''
+    : cur && state.phase === 'play' && cur.videoId && !cur.started && !cur.pick && store.get('lyTapPlay', false) ? T('▶ Dotknij odtwarzania na filmie.')
+    : state.phase === 'loading' ? T('Wczytywanie piosenki…')
+    : state.phase === 'play' && !(cur && cur.lines) ? T('Wczytywanie tekstu…') : '';
+  $('#ly-status').replaceChildren(...(text ? [text] : []),
+    ...(lyCanJump() ? [el('button', { type: 'button', class: 'ghost small ly-jump', onclick: lyJumpToGap }, T('⏩ Przewiń do zagadki'))] : []));
+}
+// przewinięcie do zagadki: piosenka przeskakuje na dwa wersy przed przerwą – bez słuchania całego początku
+// (przycisk jest tylko wtedy, gdy do tego miejsca zostało jeszcze kilka sekund; raz na przerwę)
+const LY_JUMP_MIN = 4;
+function lyJumpAt(cur) {
+  if (!cur || !cur.gap || !cur.lines) return null;
+  const back = cur.lines[Math.max(0, cur.gap.line - 2)];
+  return Math.max(0, Math.min(back.t - 1, cur.gap.pauseAt - 3));
+}
+function lyCanJump() {
+  const cur = state.lyrics && state.lyrics.cur;
+  if (state.phase !== 'play' || !cur || !cur.started || !cur.videoId || cur.pick || cur.jumped === cur.gap) return false;
+  const at = lyJumpAt(cur);
+  return at != null && lyNow() < at - LY_JUMP_MIN;
+}
+function lyJumpToGap() {
+  if (!lyCanJump()) return;
+  const cur = state.lyrics.cur;
+  cur.jumped = cur.gap;
+  try { lyYT.seekTo(lyJumpAt(cur) + lyOffset(), true); lyYT.playVideo(); lyNoCaptions(); } catch (e) { /* odtwarzacz niedostępny */ }
+  lyStatusPaint();
+  lyRenderLyrics(lyNow());
 }
 // „5 słów”, „2 słowa”, „1 słowo”
 function lyWordsLabel(n) {

@@ -361,3 +361,19 @@ test('oś czasu: główna akcja zawsze pierwsza (po lewej), „Kup kartę” zaw
   await expect.poll(() => page.evaluate(() => state.phase)).toBe('revealed');
   expect(await ends()).toEqual([expect.stringContaining('Następna piosenka'), expect.stringContaining('Kup losową kartę')]);
 });
+
+test('po grze solo „Jeszcze raz” od razu zaczyna grę w tym samym trybie i z tymi samymi ustawieniami', async ({ page }) => {
+  await page.goto('/');
+  await start(page, 'melody', (p) => p.fill('#rounds', '7'));
+  await page.evaluate(() => endGame());
+  await expect(page.locator('#end-actions')).toBeVisible();
+  await expect(page.locator('#btn-again')).toBeVisible();
+  await page.click('#btn-again-same');
+  await ready(page);
+  expect(await page.evaluate(() => [state.mode, state.phase === 'ended', state.rounds])).toEqual(['melody', false, 7]);
+  // „Zmień ustawienia” – ekran ustawień tego trybu
+  await page.evaluate(() => endGame());
+  await page.click('#btn-again');
+  await expect.poll(() => screen(page)).toBe('setup');
+  expect(await page.evaluate(() => state.mode)).toBe('melody');
+});

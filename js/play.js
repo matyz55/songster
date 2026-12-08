@@ -25,7 +25,7 @@ function startGame(over = {}) {
   if (state.coop) state.mode = 'solo';
   const teams = !!MODES[state.mode].teams;
   // Kariera: etap gra zawsze jeden gracz (bez ekranu ustawień)
-  if (!over.career) state.career = null;
+  if (!over.career) { state.career = null; state.careerIdx = null; }
   const setupRows = party ? state.party.rows : (over.rows || coopRows || readSetupRows());
   if (setupRows.length < minPlayersFor(party ? 'party' : state.mode)) {
     alert(T('W tym trybie potrzeba co najmniej {0} – dodaj kolejnego gracza albo dołącz go przez telefon.', minPlayersFor(state.mode)));
@@ -385,6 +385,7 @@ function updateEndButtons() {
   $('#end-party').classList.toggle('hidden', !between);
   $('#end-multi').classList.toggle('hidden', between || playCtx !== 'multi');
   $('#end-actions').classList.toggle('hidden', between || playCtx === 'multi');
+  $('#btn-again').classList.toggle('hidden', state.baseMode === 'daily');
   if (state.party && state.party.done) state.mode = 'party';
 }
 

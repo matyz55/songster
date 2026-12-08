@@ -241,6 +241,8 @@ window.I18N_EN = {
  "Piosenki z tej gry": "Songs from this game",
  "Zmień tryb": "Change mode",
  "Zagraj ponownie": "Play again",
+ "⚙️ Zmień ustawienia": "⚙️ Change settings",
+ "⏩ Przewiń do zagadki": "⏩ Skip to the puzzle",
  "Moje statystyki": "My stats",
  "Statystyki zapisują się tylko na tym urządzeniu (w przeglądarce).": "Stats are stored only on this device (in the browser).",
  "Wyczyść statystyki": "Clear stats",
