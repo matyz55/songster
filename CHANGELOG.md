@@ -1283,7 +1283,7 @@ Wersja próbna wyglądu 6.0:
 - „Tak to leciało!”: w trakcie piosenki przycisk **„⏩ Przewiń do zagadki”** – piosenka przeskakuje na dwa wersy przed przerwą (bez słuchania całego początku). Działa też w „Sztafecie” przed każdą przerwą.
 - Poprawiony kraj: Martin Garrix to Holandia (było: USA).
 
-## 6.2.0 – 08.12.2026
+## 6.2.0 – 08.12.2026 (`d770728`)
 
 - **790 nowych piosenek** (224 polskie, 566 zagranicznych) – głównie przeboje z lat 2020–2026, także te z tego roku. W bazie jest teraz 7884 piosenek.
 - Skąd piosenki: numery jeden w Polsce, OLiS (ZPAV), POPlista RMF FM, Gorąca 20 Radia Eska, Lista Piosenek Radia 357, Billboard (listy roczne 2020–2025 i notowania z 2026 roku), brytyjska lista Official Charts, Eurowizja 2026 i Opole 2026. Rok wydania – według Deezer i MusicBrainz (zasady i ręczne decyzje w VERIFICATION.md).
@@ -1291,3 +1291,8 @@ Wersja próbna wyglądu 6.0:
 - Ciekawostki dopisane do piosenek, które już były w grze: „Nr 1 w Polsce” (49 piosenek, m.in. „Blinding Lights”, „Flowers”, „APT.”, piosenki sanah i Dawida Podsiadły), Opole 2026 („Pray” – Alicja) i Eurowizja 2026 („Eclipse” – Delta Goodrem).
 - W „Tak to leciało!” nowe piosenki też mogą się pojawić, gdy mają tekst z czasami wersów i film na YouTube – będą dochodzić stopniowo (wyszukiwanie filmów ma dzienny limit).
 - Poprawka: „Erotyczne Pif-Paf” (Figo i Samogony) jest teraz w polskich piosenkach (wcześniej nie miało kategorii, więc nie trafiało do wyboru „polskie”).
+
+## 6.2.1 – 08.12.2026
+
+- „Tak to leciało!”: 276 nowych piosenek z tekstem i filmem, w tym 254 przeboje dodane w wersji 6.2.0 (66 polskich, 188 zagranicznych). W trybie jest teraz 1424 piosenek.
+- Kolejne 442 przeboje z wersji 6.2.0 mają już tekst z czasami wersów, ale czekają jeszcze na wyszukanie filmu (wyszukiwanie ma dzienny limit).
