@@ -1,6 +1,6 @@
 # Piosenki bez fragmentu w iTunes
 
-Sprawdzono dotąd 7244 z 7884 piosenek (ostatnio 2026-12-08, w tym uruchomieniu: 150).
+Sprawdzono dotąd 7394 z 7884 piosenek (ostatnio 2026-12-09, w tym uruchomieniu: 150).
 Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – można je usunąć z bazy albo poprawić podpowiedzi dla wyszukiwarki (pola q / ia / m / al w songs.js).
 
 | Piosenka | Rok | Sprawdzono |
@@ -418,10 +418,26 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | Bungee – Fiku Miku | 2025 | 2026-12-08 |
 | Sobel – Za kogo mnie masz? | 2025 | 2026-12-08 |
 | pszona – ZŁY | 2025 | 2026-12-08 |
+| Kuba i Kuba & EMO – Więcej nas | 2025 | 2026-12-09 |
 | Bedoes & Maja Mecan – Ciągle tutaj jestem (diss na raka) | 2026 | 2026-11-03 |
 | Gibbs & Kukon – Ty masz | 2026 | 2026-11-03 |
 | OKI – Więcej nieba | 2026 | 2026-11-03 |
 | Otsochodzi – Nienawidzę Warszawy | 2026 | 2026-11-03 |
+| Hellfield & Sentino – BlackBerry | 2026 | 2026-12-09 |
+| Tax Free & Malik Montana – After | 2026 | 2026-12-09 |
+| Sentino & BNP – Frisbee | 2026 | 2026-12-09 |
+| White 2115 & VVSimon – California Love | 2026 | 2026-12-09 |
+| Kubi Producent & Sapi Tha King – Koszt bycia Boss | 2026 | 2026-12-09 |
+| MJ Deli – Deli Supreme | 2026 | 2026-12-09 |
+| Tax Free & Malik Montana – Saudi | 2026 | 2026-12-09 |
+| Avi & Favst – Red Bull 64 Bars | 2026 | 2026-12-09 |
+| White 2115 – Red Flag | 2026 | 2026-12-09 |
+| Malik Montana – Abi Mosa | 2026 | 2026-12-09 |
+| Fisz Emade Tworzywo – Sześć minut mądrości | 2026 | 2026-12-09 |
+| SVM!R & OKI – GATSBY | 2026 | 2026-12-09 |
+| Kizo & Avi – HOTEL PARADISE | 2026 | 2026-12-09 |
+| Miü & Ania Dąbrowska – patrz mi w oczy | 2026 | 2026-12-09 |
+| Matylda/Łukasiewicz & Matylda – Myszka | 2026 | 2026-12-09 |
 | Antonio Vivaldi – Winter (The Four Seasons) | 1725 | 2026-11-03 |
 | Wolfgang Amadeus Mozart – Lacrimosa | 1791 | 2026-11-03 |
 | Ludwig van Beethoven – Symphony No. 5 | 1808 | 2026-11-03 |
@@ -581,11 +597,18 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | XXXTENTACION – Moonlight | 2018 | 2026-11-29 |
 | Yugo Kanno – Il vento d'oro | 2018 | 2026-11-29 |
 | The Prince Karma & DNF – Later Bitches - DNF Remix | 2019 | 2026-11-29 |
+| S1mba & DTG – Rover | 2019 | 2026-12-09 |
+| Dan + Shay & Justin Bieber – 10,000 Hours | 2019 | 2026-12-09 |
+| Roddy Ricch & Mustard – High Fashion | 2019 | 2026-12-09 |
 | Will Ferrell & My Marianne – Double Trouble | 2020 | 2026-11-29 |
 | Don Toliver – After Party | 2020 | 2026-11-29 |
 | Lena Raine – Pigstep | 2020 | 2026-11-29 |
 | Mick Gordon – The Only Thing They Fear Is You | 2020 | 2026-11-29 |
 | PlayaPhonk – Phonky Town | 2020 | 2026-11-29 |
+| Pop Smoke & Lil Baby – For The Night | 2020 | 2026-12-09 |
+| Drake – Toosie Slide | 2020 | 2026-12-09 |
+| Yves V & Ilkay Sencan – Not So Bad | 2020 | 2026-12-09 |
+| LUM!X & D.T.E – The Passenger (LaLaLa) | 2020 | 2026-12-09 |
 | Elton John & Dua Lipa – Cold Heart | 2021 | 2026-11-29 |
 | James Blunt – Melody | 2018 | 2026-11-30 |
 | Khalid & Normani – Love Lies | 2018 | 2026-11-30 |
