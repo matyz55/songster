@@ -1297,7 +1297,7 @@ Wersja próbna wyglądu 6.0:
 - „Tak to leciało!”: 276 nowych piosenek z tekstem i filmem, w tym 254 przeboje dodane w wersji 6.2.0 (66 polskich, 188 zagranicznych). W trybie jest teraz 1424 piosenek.
 - Kolejne 442 przeboje z wersji 6.2.0 mają już tekst z czasami wersów, ale czekają jeszcze na wyszukanie filmu (wyszukiwanie ma dzienny limit).
 
-## 6.2.2 – 09.12.2026
+## 6.2.2 – 09.12.2026 (`ee37089`)
 
 - „Tak to leciało!”: 100 nowych piosenek z tekstem i filmem, w tym 97 przebojów dodanych w wersji 6.2.0 (26 polskich, 71 zagranicznych). W trybie jest teraz 1524 piosenek.
 - Na wyszukanie filmu czeka jeszcze 341 przebojów z wersji 6.2.0.
