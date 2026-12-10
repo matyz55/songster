@@ -1,6 +1,6 @@
 # Piosenki bez fragmentu w iTunes
 
-Sprawdzono dotąd 7394 z 7884 piosenek (ostatnio 2026-12-09, w tym uruchomieniu: 150).
+Sprawdzono dotąd 7544 z 7884 piosenek (ostatnio 2026-12-10, w tym uruchomieniu: 150).
 Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – można je usunąć z bazy albo poprawić podpowiedzi dla wyszukiwarki (pola q / ia / m / al w songs.js).
 
 | Piosenka | Rok | Sprawdzono |
@@ -609,6 +609,10 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | Drake – Toosie Slide | 2020 | 2026-12-09 |
 | Yves V & Ilkay Sencan – Not So Bad | 2020 | 2026-12-09 |
 | LUM!X & D.T.E – The Passenger (LaLaLa) | 2020 | 2026-12-09 |
+| Machine Gun Kelly & blackbear – my ex's best friend | 2020 | 2026-12-10 |
+| Bad Bunny & JHAYCO – Dakiti | 2020 | 2026-12-10 |
+| AJ Tracey & MoStack – Dinner Guest | 2020 | 2026-12-10 |
+| SpotemGottem – Beat Box 4 | 2020 | 2026-12-10 |
 | Elton John & Dua Lipa – Cold Heart | 2021 | 2026-11-29 |
 | James Blunt – Melody | 2018 | 2026-11-30 |
 | Khalid & Normani – Love Lies | 2018 | 2026-11-30 |
@@ -633,6 +637,11 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | INTERWORLD – METAMORPHOSIS | 2021 | 2026-12-03 |
 | DVRST – Close Eyes | 2021 | 2026-12-03 |
 | Hensonn – Sahara | 2021 | 2026-12-03 |
+| Lil Nas X & Jack Harlow – Industry Baby | 2021 | 2026-12-10 |
+| Daria – Love Blind | 2021 | 2026-12-10 |
+| Tiësto & KAROL G – Don't Be Shy | 2021 | 2026-12-10 |
+| Carolina Gaitán & Mauro Castillo – We Don't Talk About Bruno | 2021 | 2026-12-10 |
+| D-Block Europe & Central Cee – Overseas | 2021 | 2026-12-10 |
 | Bad Bunny – Tití Me Preguntó | 2022 | 2026-12-03 |
 | Bad Bunny & Chencho Corleone – Me Porto Bonito | 2022 | 2026-12-03 |
 | Daria & Kush Kush – Never Ending Story | 2022 | 2026-12-03 |
