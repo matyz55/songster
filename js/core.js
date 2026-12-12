@@ -1,7 +1,7 @@
 'use strict';
 
 // aktualna wersja gry – ta sama co ostatni wpis w CHANGELOG.md (pokazywana na dole ekranu startowego)
-const GAME_VERSION = '6.2.4';
+const GAME_VERSION = '6.2.5';
 
 /* ---------- narzędzia ---------- */
 const $ = (sel) => document.querySelector(sel);
