@@ -1,6 +1,6 @@
 # Piosenki bez fragmentu w iTunes
 
-Sprawdzono dotąd 7694 z 7884 piosenek (ostatnio 2026-12-11, w tym uruchomieniu: 150).
+Sprawdzono dotąd 7844 z 7884 piosenek (ostatnio 2026-12-12, w tym uruchomieniu: 150).
 Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – można je usunąć z bazy albo poprawić podpowiedzi dla wyszukiwarki (pola q / ia / m / al w songs.js).
 
 | Piosenka | Rok | Sprawdzono |
@@ -671,4 +671,13 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | Khaid – Kamikaze | 2025 | 2026-12-04 |
 | PinkPantheress & Zara Larsson – Stateside + Zara Larsson | 2025 | 2026-12-04 |
 | Playboi Carti – Evil J0rdan | 2025 | 2026-12-05 |
+| Bad Bunny – BAILE INoLVIDABLE | 2025 | 2026-12-12 |
+| EsDeeKid – 4 Raws | 2025 | 2026-12-12 |
+| Disco Lines & Tinashe – No Broke Boys | 2025 | 2026-12-12 |
+| Lady Gaga – How Bad Do U Want Me | 2025 | 2026-12-12 |
+| ROSALÍA – Berghain | 2025 | 2026-12-12 |
 | Madonna – Danceteria | 2026 | 2026-12-05 |
+| Bella Kay – iloveitiloveitiloveit | 2026 | 2026-12-12 |
+| Steve Lacy – oh yeah? | 2026 | 2026-12-12 |
+| DJ Goja & Jason Derulo – Mi Chico (Official - Jason Derulo x Melody) | 2026 | 2026-12-12 |
+| Aitch – RMB (Ring My Bell) | 2026 | 2026-12-12 |
