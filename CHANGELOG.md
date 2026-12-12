@@ -1313,7 +1313,7 @@ Wersja próbna wyglądu 6.0:
 - Na wyszukanie filmu czeka jeszcze 219 przebojów z wersji 6.2.0.
 - Chwilowo wypadła piosenka „Tańczę” (Męskie Granie Orkiestra & Igor Herbut) – YouTube zmienił nazwę kanału z jej filmem, więc film przestał pasować do wykonawcy. Piosenka czeka na ponowne wyszukanie filmu.
 
-## 6.2.5 – 12.12.2026
+## 6.2.5 – 12.12.2026 (`0134086`)
 
 - „Tak to leciało!”: 77 nowych piosenek z tekstem i filmem – wszystkie to zagraniczne przeboje dodane w wersji 6.2.0. W trybie jest teraz 1717 piosenek.
 - Na wyszukanie filmu czeka jeszcze 142 przeboje z wersji 6.2.0.
