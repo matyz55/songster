@@ -1,6 +1,6 @@
 # Piosenki bez fragmentu w iTunes
 
-Sprawdzono dotąd 7844 z 7884 piosenek (ostatnio 2026-12-12, w tym uruchomieniu: 150).
+Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2026-12-13, w tym uruchomieniu: 150).
 Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – można je usunąć z bazy albo poprawić podpowiedzi dla wyszukiwarki (pola q / ia / m / al w songs.js).
 
 | Piosenka | Rok | Sprawdzono |
@@ -67,18 +67,18 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | Voo Voo – Wizyta I / Faza II | 1985 | 2026-12-07 |
 | Wanda i Banda – Podróżni bez biletu (Mamy czas) / Kochaj mnie miły | 1985 | 2026-12-07 |
 | Irena Santor – Już nie ma dzikich plaż | 1985 | 2026-12-07 |
-| Edyta Geppert – Jaka Róża Taki Cierń | 1986 | 2026-10-19 |
-| Izrael – Nie poddawaj | 1986 | 2026-10-19 |
-| Kat – Metal and Hell / Oracle | 1986 | 2026-10-19 |
-| Kat – Time of Revenge / Czas zemsty | 1986 | 2026-10-19 |
-| Kult – Piloci / Do Ani | 1986 | 2026-10-19 |
-| Kayah – Córeczko chciałabym, żebyś była chłopcem | 1988 | 2026-10-20 |
-| Grażyna Łobaszewska – Brzydcy | 1989 | 2026-10-20 |
-| Jolanta Jaszkowska – Każdy swego pana ma | 1989 | 2026-10-20 |
-| Jolanta Jaszkowska – Mgiełka | 1989 | 2026-10-20 |
-| Jerzy Połomski – Moja młodość | 1990 | 2026-10-20 |
-| Krystyna Prońko & Halina Frąckowiak – Tam gdzie lekki wieje wiatr | 1990 | 2026-10-20 |
-| Renata Zarębska – Noc z Renatą | 1990 | 2026-10-20 |
+| Edyta Geppert – Jaka Róża Taki Cierń | 1986 | 2026-12-13 |
+| Izrael – Nie poddawaj | 1986 | 2026-12-13 |
+| Kat – Metal and Hell / Oracle | 1986 | 2026-12-13 |
+| Kat – Time of Revenge / Czas zemsty | 1986 | 2026-12-13 |
+| Kult – Piloci / Do Ani | 1986 | 2026-12-13 |
+| Kayah – Córeczko chciałabym, żebyś była chłopcem | 1988 | 2026-12-13 |
+| Grażyna Łobaszewska – Brzydcy | 1989 | 2026-12-13 |
+| Jolanta Jaszkowska – Każdy swego pana ma | 1989 | 2026-12-13 |
+| Jolanta Jaszkowska – Mgiełka | 1989 | 2026-12-13 |
+| Jerzy Połomski – Moja młodość | 1990 | 2026-12-13 |
+| Krystyna Prońko & Halina Frąckowiak – Tam gdzie lekki wieje wiatr | 1990 | 2026-12-13 |
+| Renata Zarębska – Noc z Renatą | 1990 | 2026-12-13 |
 | Kazik – Bagdad | 1991 | 2026-10-20 |
 | Republika – Biała Flaga | 1991 | 2026-10-20 |
 | Republika – Sexy Doll | 1991 | 2026-10-20 |
@@ -681,3 +681,4 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | Steve Lacy – oh yeah? | 2026 | 2026-12-12 |
 | DJ Goja & Jason Derulo – Mi Chico (Official - Jason Derulo x Melody) | 2026 | 2026-12-12 |
 | Aitch – RMB (Ring My Bell) | 2026 | 2026-12-12 |
+| Bruce Springsteen – Streets of Minneapolis | 2026 | 2026-12-13 |
