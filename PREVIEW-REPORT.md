@@ -1,6 +1,6 @@
 # Piosenki bez fragmentu w iTunes
 
-Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2026-12-13, w tym uruchomieniu: 150).
+Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2026-12-14, w tym uruchomieniu: 150).
 Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – można je usunąć z bazy albo poprawić podpowiedzi dla wyszukiwarki (pola q / ia / m / al w songs.js).
 
 | Piosenka | Rok | Sprawdzono |
@@ -79,31 +79,30 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | Jerzy Połomski – Moja młodość | 1990 | 2026-12-13 |
 | Krystyna Prońko & Halina Frąckowiak – Tam gdzie lekki wieje wiatr | 1990 | 2026-12-13 |
 | Renata Zarębska – Noc z Renatą | 1990 | 2026-12-13 |
-| Kazik – Bagdad | 1991 | 2026-10-20 |
-| Republika – Biała Flaga | 1991 | 2026-10-20 |
-| Republika – Sexy Doll | 1991 | 2026-10-20 |
-| Republika – Telefony | 1991 | 2026-10-20 |
-| Universe – Mr. Lennon | 1991 | 2026-10-20 |
-| Maryla Rodowicz – Ale to już było | 1991 | 2026-10-20 |
-| Piersi – ZCHN zbliża się | 1992 | 2026-10-20 |
-| Stare Dobre Małżeństwo – Czarny blues o czwartej nad ranem | 1992 | 2026-10-20 |
-| Elektryczne Gitary – Koniec | 1992 | 2026-10-20 |
-| Chłopcy z Placu Broni – O Ela! | 1993 | 2026-10-20 |
-| Closterkeller – W moim kraju | 1993 | 2026-10-20 |
-| Hey – Moja i twoja nadzieja | 1993 | 2026-10-20 |
-| Kazik – 100 000 000 | 1993 | 2026-10-20 |
-| Republika – Tak Długo Czekam (Ciało) | 1993 | 2026-10-20 |
-| Lady Pank – Na na | 1994 | 2026-10-21 |
-| Marek Jackowski – Oprócz Błękitnego Nieba | 1994 | 2026-10-21 |
-| Varius Manx & Kasia Stankiewicz – Piosenka księżycowa | 1994 | 2026-10-21 |
-| Voo Voo – Czajnik/Posypałka | 1994 | 2026-10-21 |
-| Acid Drinkers – 3 Version 4 Yonash / Acid on the Dance Floor | 1995 | 2026-10-21 |
-| Andrzej Piaseczny & Robert Chojnacki – Niecierpliwi | 1995 | 2026-10-21 |
-| Basia – Dzień Się Budzi | 1995 | 2026-10-21 |
-| Edyta Górniak – Dotknij... | 1995 | 2026-10-21 |
-| Justyna Steczkowska – Moja intymność | 1995 | 2026-10-21 |
-| Justyna Steczkowska – Sama | 1995 | 2026-10-21 |
-| Magda Umer – Oczy Tej Małej | 1995 | 2026-10-21 |
+| Kazik – Bagdad | 1991 | 2026-12-14 |
+| Republika – Biała Flaga | 1991 | 2026-12-14 |
+| Republika – Sexy Doll | 1991 | 2026-12-14 |
+| Republika – Telefony | 1991 | 2026-12-14 |
+| Universe – Mr. Lennon | 1991 | 2026-12-14 |
+| Maryla Rodowicz – Ale to już było | 1991 | 2026-12-14 |
+| Piersi – ZCHN zbliża się | 1992 | 2026-12-14 |
+| Stare Dobre Małżeństwo – Czarny blues o czwartej nad ranem | 1992 | 2026-12-14 |
+| Elektryczne Gitary – Koniec | 1992 | 2026-12-14 |
+| Closterkeller – W moim kraju | 1993 | 2026-12-14 |
+| Hey – Moja i twoja nadzieja | 1993 | 2026-12-14 |
+| Kazik – 100 000 000 | 1993 | 2026-12-14 |
+| Republika – Tak Długo Czekam (Ciało) | 1993 | 2026-12-14 |
+| Lady Pank – Na na | 1994 | 2026-12-14 |
+| Marek Jackowski – Oprócz Błękitnego Nieba | 1994 | 2026-12-14 |
+| Varius Manx & Kasia Stankiewicz – Piosenka księżycowa | 1994 | 2026-12-14 |
+| Voo Voo – Czajnik/Posypałka | 1994 | 2026-12-14 |
+| Acid Drinkers – 3 Version 4 Yonash / Acid on the Dance Floor | 1995 | 2026-12-14 |
+| Andrzej Piaseczny & Robert Chojnacki – Niecierpliwi | 1995 | 2026-12-14 |
+| Basia – Dzień Się Budzi | 1995 | 2026-12-14 |
+| Edyta Górniak – Dotknij... | 1995 | 2026-12-14 |
+| Justyna Steczkowska – Moja intymność | 1995 | 2026-12-14 |
+| Justyna Steczkowska – Sama | 1995 | 2026-12-14 |
+| Magda Umer – Oczy Tej Małej | 1995 | 2026-12-14 |
 | Nagły Atak Spawacza – Anty | 1995 | 2026-10-21 |
 | Varius Manx – Pocałuj noc (Do ciebie) | 1995 | 2026-10-21 |
 | Varius Manx – Zabij mnie / Do ciebie | 1995 | 2026-10-21 |
