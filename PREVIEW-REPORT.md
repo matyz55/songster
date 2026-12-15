@@ -1,6 +1,6 @@
 # Piosenki bez fragmentu w iTunes
 
-Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2026-12-14, w tym uruchomieniu: 150).
+Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2026-12-15, w tym uruchomieniu: 150).
 Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – można je usunąć z bazy albo poprawić podpowiedzi dla wyszukiwarki (pola q / ia / m / al w songs.js).
 
 | Piosenka | Rok | Sprawdzono |
@@ -103,38 +103,38 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | Justyna Steczkowska – Moja intymność | 1995 | 2026-12-14 |
 | Justyna Steczkowska – Sama | 1995 | 2026-12-14 |
 | Magda Umer – Oczy Tej Małej | 1995 | 2026-12-14 |
-| Nagły Atak Spawacza – Anty | 1995 | 2026-10-21 |
-| Varius Manx – Pocałuj noc (Do ciebie) | 1995 | 2026-10-21 |
-| Varius Manx – Zabij mnie / Do ciebie | 1995 | 2026-10-21 |
-| Varius Manx & Kasia Stankiewicz – Zamigotał świat | 1995 | 2026-10-21 |
-| Voo Voo – Nie spać / Bisz bosz | 1995 | 2026-10-21 |
-| Voo Voo – Rapatapa-to-ja | 1995 | 2026-10-21 |
-| Liroy & Wzgórze Ya-Pa 3 – Scyzoryk | 1995 | 2026-10-21 |
-| Liroy – Scoobiedoo Ya | 1995 | 2026-10-21 |
-| Grzegorz z Ciechowa – Piejo kury piejo | 1996 | 2026-10-21 |
-| Jonasz Kofta – Pamiętajcie o ogrodach | 1996 | 2026-10-21 |
-| Kaliber 44 – Magia i miecz | 1996 | 2026-10-21 |
-| Maanam – Maanam świątecznokarnawałowy | 1996 | 2026-10-21 |
-| Rotary – Na jednej z dzikich plaż | 1996 | 2026-10-21 |
-| Urszula – Coraz mniej | 1996 | 2026-10-21 |
-| Varius Manx – Ten sen | 1996 | 2026-10-21 |
-| Varius Manx & Kasia Stankiewicz – Orła cień | 1996 | 2026-10-21 |
-| Anna Maria Jopek – Ale Jestem | 1997 | 2026-10-21 |
-| Anna Maria Jopek – Joszko Broda | 1997 | 2026-10-21 |
-| Kaliber 44 – Film | 1997 | 2026-10-21 |
-| Kasia Kowalska – Jeśli chcesz kochanym być | 1997 | 2026-10-21 |
-| Michał Lorenc – Taniec Eleny | 1997 | 2026-10-21 |
-| Robert Kasprzycki – Niebo Do Wynajêcia | 1997 | 2026-10-22 |
-| Peja & Slums Attack – Czas Przemija | 1997 | 2026-10-22 |
-| Kukiz & Piersi – Całuj mnie | 1997 | 2026-10-22 |
-| Artur Gadowski – Na kredyt | 1998 | 2026-10-22 |
-| Artur Gadowski – Ona i on | 1998 | 2026-10-22 |
-| Artur Gadowski – Szczęśliwego Nowego Jorku | 1998 | 2026-10-22 |
-| Beata Kozidrak – Siedzę i myślę | 1998 | 2026-10-22 |
-| Beata Kozidrak – Żal mi tamtych nocy i dni | 1998 | 2026-10-22 |
-| Budka Suflera – Martwe morze | 1998 | 2026-10-22 |
-| Kult – Panie Waldku, Pan się nie boi czyli lewy czerwcowy | 1998 | 2026-10-22 |
-| Warszafski Deszcz & Wzgórze Ya-Pa 3 – Ja Mam To Co Ty | 1998 | 2026-10-22 |
+| Nagły Atak Spawacza – Anty | 1995 | 2026-12-15 |
+| Varius Manx – Pocałuj noc (Do ciebie) | 1995 | 2026-12-15 |
+| Varius Manx – Zabij mnie / Do ciebie | 1995 | 2026-12-15 |
+| Varius Manx & Kasia Stankiewicz – Zamigotał świat | 1995 | 2026-12-15 |
+| Voo Voo – Nie spać / Bisz bosz | 1995 | 2026-12-15 |
+| Voo Voo – Rapatapa-to-ja | 1995 | 2026-12-15 |
+| Liroy & Wzgórze Ya-Pa 3 – Scyzoryk | 1995 | 2026-12-15 |
+| Liroy – Scoobiedoo Ya | 1995 | 2026-12-15 |
+| Grzegorz z Ciechowa – Piejo kury piejo | 1996 | 2026-12-15 |
+| Jonasz Kofta – Pamiętajcie o ogrodach | 1996 | 2026-12-15 |
+| Kaliber 44 – Magia i miecz | 1996 | 2026-12-15 |
+| Maanam – Maanam świątecznokarnawałowy | 1996 | 2026-12-15 |
+| Rotary – Na jednej z dzikich plaż | 1996 | 2026-12-15 |
+| Urszula – Coraz mniej | 1996 | 2026-12-15 |
+| Varius Manx – Ten sen | 1996 | 2026-12-15 |
+| Varius Manx & Kasia Stankiewicz – Orła cień | 1996 | 2026-12-15 |
+| Anna Maria Jopek – Ale Jestem | 1997 | 2026-12-15 |
+| Anna Maria Jopek – Joszko Broda | 1997 | 2026-12-15 |
+| Kaliber 44 – Film | 1997 | 2026-12-15 |
+| Kasia Kowalska – Jeśli chcesz kochanym być | 1997 | 2026-12-15 |
+| Michał Lorenc – Taniec Eleny | 1997 | 2026-12-15 |
+| Robert Kasprzycki – Niebo Do Wynajêcia | 1997 | 2026-12-15 |
+| Peja & Slums Attack – Czas Przemija | 1997 | 2026-12-15 |
+| Kukiz & Piersi – Całuj mnie | 1997 | 2026-12-15 |
+| Artur Gadowski – Na kredyt | 1998 | 2026-12-15 |
+| Artur Gadowski – Ona i on | 1998 | 2026-12-15 |
+| Artur Gadowski – Szczęśliwego Nowego Jorku | 1998 | 2026-12-15 |
+| Beata Kozidrak – Siedzę i myślę | 1998 | 2026-12-15 |
+| Beata Kozidrak – Żal mi tamtych nocy i dni | 1998 | 2026-12-15 |
+| Budka Suflera – Martwe morze | 1998 | 2026-12-15 |
+| Kult – Panie Waldku, Pan się nie boi czyli lewy czerwcowy | 1998 | 2026-12-15 |
+| Warszafski Deszcz & Wzgórze Ya-Pa 3 – Ja Mam To Co Ty | 1998 | 2026-12-15 |
 | Molesta – Wiedziałem, że tak będzie | 1998 | 2026-10-22 |
 | Stereofonia & DJ 600V – Dźwięki Stereo | 1998 | 2026-10-22 |
 | DJ 600V & Kaliber 44 – Ja Się Wcale Nie Chwalę | 1998 | 2026-10-22 |
