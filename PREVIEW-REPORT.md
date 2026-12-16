@@ -1,6 +1,6 @@
 # Piosenki bez fragmentu w iTunes
 
-Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2026-12-15, w tym uruchomieniu: 150).
+Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2026-12-16, w tym uruchomieniu: 150).
 Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – można je usunąć z bazy albo poprawić podpowiedzi dla wyszukiwarki (pola q / ia / m / al w songs.js).
 
 | Piosenka | Rok | Sprawdzono |
@@ -135,43 +135,44 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | Budka Suflera – Martwe morze | 1998 | 2026-12-15 |
 | Kult – Panie Waldku, Pan się nie boi czyli lewy czerwcowy | 1998 | 2026-12-15 |
 | Warszafski Deszcz & Wzgórze Ya-Pa 3 – Ja Mam To Co Ty | 1998 | 2026-12-15 |
-| Molesta – Wiedziałem, że tak będzie | 1998 | 2026-10-22 |
-| Stereofonia & DJ 600V – Dźwięki Stereo | 1998 | 2026-10-22 |
-| DJ 600V & Kaliber 44 – Ja Się Wcale Nie Chwalę | 1998 | 2026-10-22 |
-| Anna Szałapak – Grajmy Panu | 1999 | 2026-10-22 |
-| Budka Suflera – V bieg | 1999 | 2026-10-22 |
-| Closterkeller – Czas komety | 1999 | 2026-10-22 |
-| Closterkeller – Na krawędzi | 1999 | 2026-10-22 |
-| Kayah & Goran Bregović – Byłam Różą (A Rose Was I) (Ero Una Rosa) | 1999 | 2026-10-22 |
-| Kayah & Goran Bregović – Trudno Kochać (Hard To Love) (E Cosi Difficile Amare) | 1999 | 2026-10-22 |
-| Coma – Skaczemy / Pasażer | 2000 | 2026-10-22 |
-| Edyta Górniak – Pieśń Julii | 2000 | 2026-10-22 |
-| Kaliber 44 – Konfrontacje | 2000 | 2026-10-22 |
-| Kaliber 44 – Konfrontacje/Rutyny | 2000 | 2026-10-22 |
-| Lady Pank – Jak ruchomy cel | 2000 | 2026-10-22 |
-| Stare Dobre Małżeństwo – Bieszczadzkie anioły | 2000 | 2026-10-22 |
-| Urszula – Udar | 2000 | 2026-10-22 |
-| Varius Manx – Teraz i tu | 2000 | 2026-10-22 |
-| Wzgórze Ya-Pa 3 – Dobrze, że tak się stało/BF – Ludzie, o których nie zapomnicie | 2000 | 2026-10-22 |
-| Mor W.A. & Wigor Mor W.A. – Idź za ciosem | 2000 | 2026-10-23 |
-| Kaliber 44 – Wena | 2000 | 2026-10-23 |
-| WWO & Sokół – Jeszcze będzie czas | 2000 | 2026-10-23 |
-| Paktofonika – Rób Co Chcesz... | 2000 | 2026-10-23 |
-| Łzy – Narcyz się nazywam | 2000 | 2026-10-23 |
-| Andrzej Piaseczny – 2 Long | 2001 | 2026-10-23 |
-| Edyta Geppert – Życie, kocham cię nad życie | 1986 | 2026-10-23 |
-| Ewa Bem – Serce to jest muzyk | 2001 | 2026-10-23 |
-| Killaz Group – Zjednoczone Emiraty Poznańskie | 2001 | 2026-10-23 |
-| Kowalski – Irlandia Zielona | 2001 | 2026-10-23 |
-| Kowalski – Marian | 2001 | 2026-10-23 |
-| O.S.T.R. – Ile jestem w stanie dać | 2001 | 2026-10-23 |
-| Peja – Jest jedna rzecz | 2001 | 2026-10-23 |
-| Tede – Wyścig szczurów | 2001 | 2026-10-23 |
-| Urszula – Klub samotnych serc | 2001 | 2026-10-23 |
-| Urszula – Piesek twist | 2001 | 2026-10-23 |
-| Urszula – Progress | 2001 | 2026-10-23 |
-| Tede – Drin za Drinem | 2001 | 2026-10-23 |
-| Afro Kolektyw – Czytaj z ruchu moich ust | 2001 | 2026-10-23 |
+| Molesta – Wiedziałem, że tak będzie | 1998 | 2026-12-16 |
+| Stereofonia & DJ 600V – Dźwięki Stereo | 1998 | 2026-12-16 |
+| DJ 600V & Kaliber 44 – Ja Się Wcale Nie Chwalę | 1998 | 2026-12-16 |
+| Anna Szałapak – Grajmy Panu | 1999 | 2026-12-16 |
+| Budka Suflera – V bieg | 1999 | 2026-12-16 |
+| Closterkeller – Czas komety | 1999 | 2026-12-16 |
+| Closterkeller – Na krawędzi | 1999 | 2026-12-16 |
+| Kayah & Goran Bregović – Byłam Różą (A Rose Was I) (Ero Una Rosa) | 1999 | 2026-12-16 |
+| Kayah & Goran Bregović – Trudno Kochać (Hard To Love) (E Cosi Difficile Amare) | 1999 | 2026-12-16 |
+| Coma – Skaczemy / Pasażer | 2000 | 2026-12-16 |
+| Edyta Górniak – Pieśń Julii | 2000 | 2026-12-16 |
+| Kaliber 44 – Konfrontacje | 2000 | 2026-12-16 |
+| Kaliber 44 – Konfrontacje/Rutyny | 2000 | 2026-12-16 |
+| Lady Pank – Jak ruchomy cel | 2000 | 2026-12-16 |
+| Stare Dobre Małżeństwo – Bieszczadzkie anioły | 2000 | 2026-12-16 |
+| Urszula – Udar | 2000 | 2026-12-16 |
+| Varius Manx – Teraz i tu | 2000 | 2026-12-16 |
+| Wzgórze Ya-Pa 3 – Dobrze, że tak się stało/BF – Ludzie, o których nie zapomnicie | 2000 | 2026-12-16 |
+| Mor W.A. & Wigor Mor W.A. – Idź za ciosem | 2000 | 2026-12-16 |
+| Kaliber 44 – Wena | 2000 | 2026-12-16 |
+| WWO & Sokół – Jeszcze będzie czas | 2000 | 2026-12-16 |
+| Paktofonika – Rób Co Chcesz... | 2000 | 2026-12-16 |
+| Łzy – Narcyz się nazywam | 2000 | 2026-12-16 |
+| Andrzej Piaseczny – 2 Long | 2001 | 2026-12-16 |
+| Edyta Geppert – Życie, kocham cię nad życie | 1986 | 2026-12-16 |
+| Ewa Bem – Serce to jest muzyk | 2001 | 2026-12-16 |
+| Killaz Group – Zjednoczone Emiraty Poznańskie | 2001 | 2026-12-16 |
+| Kowalski – Irlandia Zielona | 2001 | 2026-12-16 |
+| Kowalski – Marian | 2001 | 2026-12-16 |
+| Myslovitz – The Iris Sleeps Under the Snow | 2001 | 2026-12-16 |
+| O.S.T.R. – Ile jestem w stanie dać | 2001 | 2026-12-16 |
+| Peja – Jest jedna rzecz | 2001 | 2026-12-16 |
+| Tede – Wyścig szczurów | 2001 | 2026-12-16 |
+| Urszula – Klub samotnych serc | 2001 | 2026-12-16 |
+| Urszula – Piesek twist | 2001 | 2026-12-16 |
+| Urszula – Progress | 2001 | 2026-12-16 |
+| Tede – Drin za Drinem | 2001 | 2026-12-16 |
+| Afro Kolektyw – Czytaj z ruchu moich ust | 2001 | 2026-12-16 |
 | Edyta Bartosiewicz – Niewinność | 2002 | 2026-10-23 |
 | Edyta Górniak – Perła | 2002 | 2026-10-23 |
 | Lady Pank – 7-me niebo nienawiści | 2002 | 2026-10-23 |
