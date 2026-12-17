@@ -1,6 +1,6 @@
 # Piosenki bez fragmentu w iTunes
 
-Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2026-12-16, w tym uruchomieniu: 150).
+Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2026-12-17, w tym uruchomieniu: 150).
 Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – można je usunąć z bazy albo poprawić podpowiedzi dla wyszukiwarki (pola q / ia / m / al w songs.js).
 
 | Piosenka | Rok | Sprawdzono |
@@ -173,36 +173,35 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | Urszula – Progress | 2001 | 2026-12-16 |
 | Tede – Drin za Drinem | 2001 | 2026-12-16 |
 | Afro Kolektyw – Czytaj z ruchu moich ust | 2001 | 2026-12-16 |
-| Edyta Bartosiewicz – Niewinność | 2002 | 2026-10-23 |
-| Edyta Górniak – Perła | 2002 | 2026-10-23 |
-| Lady Pank – 7-me niebo nienawiści | 2002 | 2026-10-23 |
-| Myslovitz – Acidland | 2002 | 2026-10-23 |
-| Myslovitz – Chciałbym umrzeć z miłości | 2002 | 2026-10-23 |
-| O.S.T.R. – Kochana Polsko | 2002 | 2026-10-23 |
-| Stanisław Soyka – Życie to krótki sen | 2002 | 2026-10-23 |
-| Urszula – To, co było raz | 2002 | 2026-10-23 |
-| Voo Voo & Tomasz „Oley” Olejnik – Omal nie pękła łepetyna | 2002 | 2026-10-23 |
-| WWO – Moda | 2002 | 2026-10-23 |
-| Łona – Hiphop non stop/Nie słuchać przed 2050 r. | 2002 | 2026-10-23 |
-| Łzy – Jestem dilerem | 2002 | 2026-10-23 |
-| O.S.T.R. – Tabasko | 2002 | 2026-10-23 |
-| Pezet & NOON – Ukryty w Mieście Krzyk | 2002 | 2026-10-23 |
-| Myslovitz – Bar Mleczny Korova | 2002 | 2026-10-23 |
-| WWO & Sokół – Damy radę | 2002 | 2026-10-23 |
-| WWO & Sokół – Sen | 2002 | 2026-10-23 |
-| Pezet & NOON – Re-Fleksje | 2002 | 2026-10-23 |
-| O.S.T.R. – 1 na 100 | 2002 | 2026-10-23 |
-| WWO & Sokół – W wyjątkowych okolicznościach | 2002 | 2026-10-23 |
-| Big Cyc – Dres | 2002 | 2026-10-23 |
-| Kasia Kowalska – Mniejsze zło | 2003 | 2026-10-23 |
-| Republika – Śmierć na pięć (New) | 2002 | 2026-10-25 |
-| Urszula – Kto by cię chciał pokochać | 2003 | 2026-10-25 |
-| Łzy – Oczy szeroko zamknięte | 2003 | 2026-10-25 |
-| Golden Life – 24.11.94 | 1995 | 2026-10-25 |
-| Lady Pank – Stacja Warszawa | 2004 | 2026-10-25 |
-| Maanam – Kraków – Ocean wolnego czasu | 2004 | 2026-10-25 |
-| Sidney Polak & Pezet – Otwieram wino | 2004 | 2026-10-25 |
-| Zipera & Pono – Bez ciśnień | 2004 | 2026-10-25 |
+| Edyta Bartosiewicz – Niewinność | 2002 | 2026-12-17 |
+| Edyta Górniak – Perła | 2002 | 2026-12-17 |
+| Lady Pank – 7-me niebo nienawiści | 2002 | 2026-12-17 |
+| Myslovitz – Acidland | 2002 | 2026-12-17 |
+| Myslovitz – Chciałbym umrzeć z miłości | 2002 | 2026-12-17 |
+| Stanisław Soyka – Życie to krótki sen | 2002 | 2026-12-17 |
+| Urszula – To, co było raz | 2002 | 2026-12-17 |
+| Voo Voo & Tomasz „Oley” Olejnik – Omal nie pękła łepetyna | 2002 | 2026-12-17 |
+| WWO – Moda | 2002 | 2026-12-17 |
+| Łona – Hiphop non stop/Nie słuchać przed 2050 r. | 2002 | 2026-12-17 |
+| Łzy – Jestem dilerem | 2002 | 2026-12-17 |
+| O.S.T.R. – Tabasko | 2002 | 2026-12-17 |
+| Pezet & NOON – Ukryty w Mieście Krzyk | 2002 | 2026-12-17 |
+| Myslovitz – Bar Mleczny Korova | 2002 | 2026-12-17 |
+| WWO & Sokół – Damy radę | 2002 | 2026-12-17 |
+| WWO & Sokół – Sen | 2002 | 2026-12-17 |
+| Pezet & NOON – Re-Fleksje | 2002 | 2026-12-17 |
+| O.S.T.R. – 1 na 100 | 2002 | 2026-12-17 |
+| WWO & Sokół – W wyjątkowych okolicznościach | 2002 | 2026-12-17 |
+| Big Cyc – Dres | 2002 | 2026-12-17 |
+| Kasia Kowalska – Mniejsze zło | 2003 | 2026-12-17 |
+| Republika – Śmierć na pięć (New) | 2002 | 2026-12-17 |
+| Urszula – Kto by cię chciał pokochać | 2003 | 2026-12-17 |
+| Łzy – Oczy szeroko zamknięte | 2003 | 2026-12-17 |
+| Golden Life – 24.11.94 | 1995 | 2026-12-17 |
+| Lady Pank – Stacja Warszawa | 2004 | 2026-12-17 |
+| Maanam – Kraków – Ocean wolnego czasu | 2004 | 2026-12-17 |
+| Sidney Polak & Pezet – Otwieram wino | 2004 | 2026-12-17 |
+| Zipera & Pono – Bez ciśnień | 2004 | 2026-12-17 |
 | Artur Rojek – Prosta rzecz | 2005 | 2026-10-25 |
 | Ewelina Flinta – Nie znasz mnie | 2005 | 2026-10-25 |
 | Ewelina Flinta – Nieskończona historia | 2005 | 2026-10-25 |
