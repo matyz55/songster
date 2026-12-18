@@ -1,6 +1,6 @@
 # Piosenki bez fragmentu w iTunes
 
-Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2026-12-17, w tym uruchomieniu: 150).
+Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2026-12-18, w tym uruchomieniu: 150).
 Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – można je usunąć z bazy albo poprawić podpowiedzi dla wyszukiwarki (pola q / ia / m / al w songs.js).
 
 | Piosenka | Rok | Sprawdzono |
@@ -202,34 +202,34 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | Maanam – Kraków – Ocean wolnego czasu | 2004 | 2026-12-17 |
 | Sidney Polak & Pezet – Otwieram wino | 2004 | 2026-12-17 |
 | Zipera & Pono – Bez ciśnień | 2004 | 2026-12-17 |
-| Artur Rojek – Prosta rzecz | 2005 | 2026-10-25 |
-| Ewelina Flinta – Nie znasz mnie | 2005 | 2026-10-25 |
-| Ewelina Flinta – Nieskończona historia | 2005 | 2026-10-25 |
-| IRA – Ona Jest Ze Snu | 2005 | 2026-10-25 |
-| Maria Peszek – Moje miasto | 2005 | 2026-10-25 |
-| Pokahontaz – Za szybcy się wściekli | 2005 | 2026-10-25 |
-| Blog 27 – Who I Am? | 2006 | 2026-10-25 |
-| Ewelina Flinta – Bliżej | 2006 | 2026-10-25 |
-| Ich Troje & Real McCoy – Follow My Heart | 2006 | 2026-10-25 |
-| Jacek Stachursky – Z Każdym Twym Oddechem | 2006 | 2026-10-25 |
-| Maria Sadowska – Kiedy Nie Ma Miłości | 2006 | 2026-10-25 |
-| The Jet Set – How Many People | 2006 | 2026-10-25 |
-| The Jet Set – Just Call Me | 2006 | 2026-10-25 |
-| Włodzimierz Korcz & Alicja Majewska – Być kobietą | 2006 | 2026-10-25 |
-| Molesta Ewenement & Jamal – Tak Miało Być | 2006 | 2026-10-25 |
-| Pono – Pierdolę to | 2006 | 2026-10-25 |
-| Agnieszka Włodarczyk – Jak oni śpiewają | 2007 | 2026-10-25 |
-| Grupa Operacyjna – Mordo ty moja | 2007 | 2026-10-26 |
-| Jerzy Połomski – Czas nas zmienia | 2007 | 2026-10-26 |
-| Kombii – Myśl o Tobie | 2007 | 2026-10-26 |
-| Natalia Lesz – Power Of Atracttion | 2007 | 2026-10-26 |
-| Trebunie-Tutki – Filozofia dramatu | 2007 | 2026-10-26 |
-| Pezet & Kociołek – Gdyby miało nie być jutra | 2007 | 2026-10-26 |
-| Sokół & Pono & Franek Kimono & Jędker – W aucie | 2007 | 2026-10-26 |
-| Ania Dąbrowska – W spodniach czy w sukience | 2008 | 2026-10-26 |
-| Blue Café – Czas nie będzie czekał | 2008 | 2026-10-26 |
-| Ewelina Flinta – Bądź światoczuły | 2008 | 2026-10-26 |
-| Jacek Stachursky – Na Falochronie | 2008 | 2026-10-26 |
+| Artur Rojek – Prosta rzecz | 2005 | 2026-12-18 |
+| Ewelina Flinta – Nie znasz mnie | 2005 | 2026-12-18 |
+| Ewelina Flinta – Nieskończona historia | 2005 | 2026-12-18 |
+| IRA – Ona Jest Ze Snu | 2005 | 2026-12-18 |
+| Maria Peszek – Moje miasto | 2005 | 2026-12-18 |
+| Pokahontaz – Za szybcy się wściekli | 2005 | 2026-12-18 |
+| Blog 27 – Who I Am? | 2006 | 2026-12-18 |
+| Ewelina Flinta – Bliżej | 2006 | 2026-12-18 |
+| Ich Troje & Real McCoy – Follow My Heart | 2006 | 2026-12-18 |
+| Jacek Stachursky – Z Każdym Twym Oddechem | 2006 | 2026-12-18 |
+| Maria Sadowska – Kiedy Nie Ma Miłości | 2006 | 2026-12-18 |
+| The Jet Set – How Many People | 2006 | 2026-12-18 |
+| The Jet Set – Just Call Me | 2006 | 2026-12-18 |
+| Włodzimierz Korcz & Alicja Majewska – Być kobietą | 2006 | 2026-12-18 |
+| Molesta Ewenement & Jamal – Tak Miało Być | 2006 | 2026-12-18 |
+| Pono – Pierdolę to | 2006 | 2026-12-18 |
+| Agnieszka Włodarczyk – Jak oni śpiewają | 2007 | 2026-12-18 |
+| Grupa Operacyjna – Mordo ty moja | 2007 | 2026-12-18 |
+| Jerzy Połomski – Czas nas zmienia | 2007 | 2026-12-18 |
+| Kombii – Myśl o Tobie | 2007 | 2026-12-18 |
+| Natalia Lesz – Power Of Atracttion | 2007 | 2026-12-18 |
+| Trebunie-Tutki – Filozofia dramatu | 2007 | 2026-12-18 |
+| Pezet & Kociołek – Gdyby miało nie być jutra | 2007 | 2026-12-18 |
+| Sokół & Pono & Franek Kimono & Jędker – W aucie | 2007 | 2026-12-18 |
+| Ania Dąbrowska – W spodniach czy w sukience | 2008 | 2026-12-18 |
+| Blue Café – Czas nie będzie czekał | 2008 | 2026-12-18 |
+| Ewelina Flinta – Bądź światoczuły | 2008 | 2026-12-18 |
+| Jacek Stachursky – Na Falochronie | 2008 | 2026-12-18 |
 | Magda Umer – Koncert Jesienny na Dwa Świerszcze | 1972 | 2026-10-26 |
 | O.S.T.R. – 1980 | 2008 | 2026-10-26 |
 | O.S.T.R. – Jak nie ty, to kto? | 2008 | 2026-10-26 |
