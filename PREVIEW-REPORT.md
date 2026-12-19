@@ -1,6 +1,6 @@
 # Piosenki bez fragmentu w iTunes
 
-Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2026-12-18, w tym uruchomieniu: 150).
+Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2026-12-19, w tym uruchomieniu: 150).
 Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – można je usunąć z bazy albo poprawić podpowiedzi dla wyszukiwarki (pola q / ia / m / al w songs.js).
 
 | Piosenka | Rok | Sprawdzono |
@@ -230,30 +230,30 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | Blue Café – Czas nie będzie czekał | 2008 | 2026-12-18 |
 | Ewelina Flinta – Bądź światoczuły | 2008 | 2026-12-18 |
 | Jacek Stachursky – Na Falochronie | 2008 | 2026-12-18 |
-| Magda Umer – Koncert Jesienny na Dwa Świerszcze | 1972 | 2026-10-26 |
-| O.S.T.R. – 1980 | 2008 | 2026-10-26 |
-| O.S.T.R. – Jak nie ty, to kto? | 2008 | 2026-10-26 |
-| The Jet Set – The Beat of Your Heart | 2008 | 2026-10-26 |
-| Andrzej Piaseczny – Rysowane tobie | 2009 | 2026-10-26 |
-| Anna Maria Jopek – Sypka Warszawa | 2009 | 2026-10-26 |
-| Bad Light District – Street of Frozen Phantoms | 2009 | 2026-10-26 |
-| Closterkeller – 12 dni | 2009 | 2026-10-26 |
-| Elżbieta Adamiak – Trwaj chwilo, trwaj | 2009 | 2026-10-26 |
-| Kuba Badach – Obecny | 2009 | 2026-10-26 |
-| Blenders – Astropunk | 2010 | 2026-10-26 |
-| Jacek Stachursky – Zostańmy Razem | 2010 | 2026-10-26 |
-| Kasia Kowalska – Twój czas | 2010 | 2026-10-27 |
-| Kult – Karinga – Hurra! Suplement | 2010 | 2026-10-27 |
-| Maciej Maleńczuk & Psychodancing – Dawna dziewczyno | 2010 | 2026-10-27 |
-| Sasha Strunin – Ucisz moje serce | 2010 | 2026-10-27 |
-| POE (Projekt Ostry Emade) & Marika – Nie Odejdę Stąd | 2010 | 2026-10-27 |
-| Rahim & Abradab & Grubson – Fejm | 2010 | 2026-10-27 |
-| Doda – Fuck It | 2011 | 2026-10-27 |
-| Edyta Górniak – On the Run | 2011 | 2026-10-27 |
-| Natasza Urbańska – All The Wrong Places | 2011 | 2026-10-27 |
-| Sasha Strunin – Game Over | 2011 | 2026-10-27 |
-| Wojciech Waglewski – Kobiety nam wybaczą | 2011 | 2026-10-27 |
-| Łzy – Bo każdej nocy | 2011 | 2026-10-27 |
+| Magda Umer – Koncert Jesienny na Dwa Świerszcze | 1972 | 2026-12-19 |
+| O.S.T.R. – 1980 | 2008 | 2026-12-19 |
+| O.S.T.R. – Jak nie ty, to kto? | 2008 | 2026-12-19 |
+| The Jet Set – The Beat of Your Heart | 2008 | 2026-12-19 |
+| Andrzej Piaseczny – Rysowane tobie | 2009 | 2026-12-19 |
+| Anna Maria Jopek – Sypka Warszawa | 2009 | 2026-12-19 |
+| Bad Light District – Street of Frozen Phantoms | 2009 | 2026-12-19 |
+| Closterkeller – 12 dni | 2009 | 2026-12-19 |
+| Elżbieta Adamiak – Trwaj chwilo, trwaj | 2009 | 2026-12-19 |
+| Kuba Badach – Obecny | 2009 | 2026-12-19 |
+| Blenders – Astropunk | 2010 | 2026-12-19 |
+| Jacek Stachursky – Zostańmy Razem | 2010 | 2026-12-19 |
+| Kasia Kowalska – Twój czas | 2010 | 2026-12-19 |
+| Kult – Karinga – Hurra! Suplement | 2010 | 2026-12-19 |
+| Maciej Maleńczuk & Psychodancing – Dawna dziewczyno | 2010 | 2026-12-19 |
+| Sasha Strunin – Ucisz moje serce | 2010 | 2026-12-19 |
+| POE (Projekt Ostry Emade) & Marika – Nie Odejdę Stąd | 2010 | 2026-12-19 |
+| Rahim & Abradab & Grubson – Fejm | 2010 | 2026-12-19 |
+| Doda – Fuck It | 2011 | 2026-12-19 |
+| Edyta Górniak – On the Run | 2011 | 2026-12-19 |
+| Natasza Urbańska – All The Wrong Places | 2011 | 2026-12-19 |
+| Sasha Strunin – Game Over | 2011 | 2026-12-19 |
+| Wojciech Waglewski – Kobiety nam wybaczą | 2011 | 2026-12-19 |
+| Łzy – Bo każdej nocy | 2011 | 2026-12-19 |
 | Sokół & Marysia Starosta – Myśl pozytywnie | 2011 | 2026-10-27 |
 | Buldog – Do prostego człowieka | 2012 | 2026-10-27 |
 | Edyta Górniak – Consequences | 2012 | 2026-10-27 |
