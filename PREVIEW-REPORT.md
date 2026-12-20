@@ -1,6 +1,6 @@
 # Piosenki bez fragmentu w iTunes
 
-Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2026-12-19, w tym uruchomieniu: 150).
+Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2026-12-20, w tym uruchomieniu: 150).
 Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – można je usunąć z bazy albo poprawić podpowiedzi dla wyszukiwarki (pola q / ia / m / al w songs.js).
 
 | Piosenka | Rok | Sprawdzono |
@@ -254,20 +254,20 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | Sasha Strunin – Game Over | 2011 | 2026-12-19 |
 | Wojciech Waglewski – Kobiety nam wybaczą | 2011 | 2026-12-19 |
 | Łzy – Bo każdej nocy | 2011 | 2026-12-19 |
-| Sokół & Marysia Starosta – Myśl pozytywnie | 2011 | 2026-10-27 |
-| Buldog – Do prostego człowieka | 2012 | 2026-10-27 |
-| Edyta Górniak – Consequences | 2012 | 2026-10-27 |
-| Edyta Górniak – Nie zapomnij | 2012 | 2026-10-27 |
-| Edyta Górniak – Sens-Is | 2012 | 2026-10-27 |
-| Donguralesko & Dj Cube – Chce Ci Dać | 2012 | 2026-10-27 |
-| Czarny HIFI & Pezet – Niedopowiedzenia | 2012 | 2026-10-27 |
-| Ania Rusowicz – To co było | 2013 | 2026-10-27 |
-| Big Cyc – Berlin Zachodni 2011 | 2013 | 2026-10-27 |
-| Czesław Śpiewa – Baczyński – Pieśń o szczęściu | 2013 | 2026-10-27 |
-| Mela Koteluk – Wielkie nieba / To trop | 2013 | 2026-10-27 |
-| Strachy na Lachy – I can’t get no gratisfaction | 2013 | 2026-10-28 |
-| Paluch – Bez Strachu | 2013 | 2026-10-28 |
-| Republika – Tak, Tak ... To Ja | 2014 | 2026-10-28 |
+| Sokół & Marysia Starosta – Myśl pozytywnie | 2011 | 2026-12-20 |
+| Buldog – Do prostego człowieka | 2012 | 2026-12-20 |
+| Edyta Górniak – Consequences | 2012 | 2026-12-20 |
+| Edyta Górniak – Nie zapomnij | 2012 | 2026-12-20 |
+| Edyta Górniak – Sens-Is | 2012 | 2026-12-20 |
+| Donguralesko & Dj Cube – Chce Ci Dać | 2012 | 2026-12-20 |
+| Czarny HIFI & Pezet – Niedopowiedzenia | 2012 | 2026-12-20 |
+| Ania Rusowicz – To co było | 2013 | 2026-12-20 |
+| Big Cyc – Berlin Zachodni 2011 | 2013 | 2026-12-20 |
+| Czesław Śpiewa – Baczyński – Pieśń o szczęściu | 2013 | 2026-12-20 |
+| Mela Koteluk – Wielkie nieba / To trop | 2013 | 2026-12-20 |
+| Strachy na Lachy – I can’t get no gratisfaction | 2013 | 2026-12-20 |
+| Paluch – Bez Strachu | 2013 | 2026-12-20 |
+| Republika – Tak, Tak ... To Ja | 2014 | 2026-12-20 |
 | Donatan – Pełnia | 2015 | 2026-10-28 |
 | Grzegorz Markowski – Ballada 07 | 2015 | 2026-10-28 |
 | Taco Hemingway – 6 zer | 2015 | 2026-10-28 |
