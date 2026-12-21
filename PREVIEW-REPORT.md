@@ -1,6 +1,6 @@
 # Piosenki bez fragmentu w iTunes
 
-Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2026-12-20, w tym uruchomieniu: 150).
+Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2026-12-21, w tym uruchomieniu: 150).
 Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – można je usunąć z bazy albo poprawić podpowiedzi dla wyszukiwarki (pola q / ia / m / al w songs.js).
 
 | Piosenka | Rok | Sprawdzono |
@@ -268,22 +268,22 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | Strachy na Lachy – I can’t get no gratisfaction | 2013 | 2026-12-20 |
 | Paluch – Bez Strachu | 2013 | 2026-12-20 |
 | Republika – Tak, Tak ... To Ja | 2014 | 2026-12-20 |
-| Donatan – Pełnia | 2015 | 2026-10-28 |
-| Grzegorz Markowski – Ballada 07 | 2015 | 2026-10-28 |
-| Taco Hemingway – 6 zer | 2015 | 2026-10-28 |
-| Taco Hemingway & Rumak – Następna stacja | 2015 | 2026-10-28 |
-| Cypis – Gdzie jest biały węgorz ? (Zejście) | 2015 | 2026-10-28 |
-| Ania Rusowicz & Adam Nowak – Trudne życzenia | 2016 | 2026-10-28 |
-| Stanisław Soyka – Czas nas uczy pogody | 2016 | 2026-10-28 |
-| Taco Hemingway & Rumak – Deszcz na betonie | 2016 | 2026-10-28 |
-| Bass Astral x Igo – It`s Only Emotion | 2016 | 2026-10-29 |
-| Paluch & PSR – Szaman | 2016 | 2026-10-29 |
-| Bedoes – 05:05 | 2017 | 2026-10-29 |
-| Maciek Czemplik & Aneta Szymczyk – Sen Na Pogodne Dni | 2017 | 2026-10-29 |
-| Męskie Granie Orkiestra & Obywatel G.C. 2.0 – Ciało | 2017 | 2026-10-29 |
-| Otsochodzi – Nowy kolor | 2017 | 2026-10-29 |
-| Young Multi – Plecak | 2017 | 2026-10-29 |
-| Paluch & Szpaku – Kontrola Jakości | 2017 | 2026-10-29 |
+| Donatan – Pełnia | 2015 | 2026-12-21 |
+| Grzegorz Markowski – Ballada 07 | 2015 | 2026-12-21 |
+| Taco Hemingway – 6 zer | 2015 | 2026-12-21 |
+| Taco Hemingway & Rumak – Następna stacja | 2015 | 2026-12-21 |
+| Cypis – Gdzie jest biały węgorz ? (Zejście) | 2015 | 2026-12-21 |
+| Ania Rusowicz & Adam Nowak – Trudne życzenia | 2016 | 2026-12-21 |
+| Stanisław Soyka – Czas nas uczy pogody | 2016 | 2026-12-21 |
+| Taco Hemingway & Rumak – Deszcz na betonie | 2016 | 2026-12-21 |
+| Bass Astral x Igo – It`s Only Emotion | 2016 | 2026-12-21 |
+| Paluch & PSR – Szaman | 2016 | 2026-12-21 |
+| Bedoes – 05:05 | 2017 | 2026-12-21 |
+| Maciek Czemplik & Aneta Szymczyk – Sen Na Pogodne Dni | 2017 | 2026-12-21 |
+| Męskie Granie Orkiestra & Obywatel G.C. 2.0 – Ciało | 2017 | 2026-12-21 |
+| Otsochodzi – Nowy kolor | 2017 | 2026-12-21 |
+| Young Multi – Plecak | 2017 | 2026-12-21 |
+| Paluch & Szpaku – Kontrola Jakości | 2017 | 2026-12-21 |
 | Artur Rojek – Chciałbym umrzeć z miłości (na żywo) | 2017 | 2026-10-29 |
 | Taco Hemingway – Tlen | 2017 | 2026-10-29 |
 | Big Scythe & Tymek – Język Ciała | 2018 | 2026-10-29 |
