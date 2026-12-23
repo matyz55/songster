@@ -1,6 +1,6 @@
 # Piosenki bez fragmentu w iTunes
 
-Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2026-12-22, w tym uruchomieniu: 150).
+Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2026-12-23, w tym uruchomieniu: 150).
 Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – można je usunąć z bazy albo poprawić podpowiedzi dla wyszukiwarki (pola q / ia / m / al w songs.js).
 
 | Piosenka | Rok | Sprawdzono |
@@ -306,39 +306,39 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | Męskie Granie Orkiestra – Kocham wolność (na żywo) | 2019 | 2026-12-22 |
 | Cypis – JBĆ PIS | 2020 | 2026-12-22 |
 | Fryderyk Chopin & Natalia Kukulska – Czułe struny [Polonez As-dur] | 2020 | 2026-12-22 |
-| Maciek Czemplik & Natalia Podwin – Małe szczęścia | 2020 | 2026-10-30 |
-| Mata – Patointeligencja | 2019 | 2026-10-30 |
-| Małgorzata Kozłowska – Prosta Piosenka | 2020 | 2026-10-30 |
-| Taco Hemingway & Lanek – POLSKIE TANGO | 2020 | 2026-10-30 |
-| Vito Bambino – Rampage | 2020 | 2026-10-30 |
-| Wojciech Baranowski – Lubię być z nią | 2020 | 2026-10-30 |
-| Artur Rojek & Taco Hemingway – A miało być jak we śnie | 2020 | 2026-10-30 |
-| Lordofon – Opener | 2020 | 2026-10-30 |
-| Lordofon – Grawitacja | 2020 | 2026-10-30 |
-| chillwagon – jumper | 2020 | 2026-10-30 |
-| Guzior & Favst – BLUEBERRY | 2020 | 2026-10-30 |
-| Guzior – TRAPSTAR | 2020 | 2026-10-30 |
-| Guzior & Favst – KUSHKOMA | 2020 | 2026-10-30 |
-| Kukon & Quebonafide – Piję wódę i słucham Ich Troje | 2020 | 2026-10-30 |
-| OKI & Gedz – SIRI | 2020 | 2026-10-30 |
-| PRO8L3M & Andrzej Zaucha – Backstage | 2020 | 2026-10-30 |
-| SB Maffija & Jan-Rapowanie – Hotel Maffija | 2020 | 2026-10-30 |
-| SB Maffija & Mata – A nie pamiętasz jak? | 2020 | 2026-10-30 |
-| SB Maffija & Bedoes 2115 – Dla sióstr | 2020 | 2026-10-30 |
-| Słoń & Chris Carson – Clint Eastwood | 2020 | 2026-10-30 |
-| Guzior & Oskar83 – Fala | 2020 | 2026-10-30 |
+| Maciek Czemplik & Natalia Podwin – Małe szczęścia | 2020 | 2026-12-23 |
+| Mata – Patointeligencja | 2019 | 2026-12-23 |
+| Małgorzata Kozłowska – Prosta Piosenka | 2020 | 2026-12-23 |
+| Taco Hemingway & Lanek – POLSKIE TANGO | 2020 | 2026-12-23 |
+| Vito Bambino – Rampage | 2020 | 2026-12-23 |
+| Wojciech Baranowski – Lubię być z nią | 2020 | 2026-12-23 |
+| Artur Rojek & Taco Hemingway – A miało być jak we śnie | 2020 | 2026-12-23 |
+| Lordofon – Opener | 2020 | 2026-12-23 |
+| Lordofon – Grawitacja | 2020 | 2026-12-23 |
+| chillwagon – jumper | 2020 | 2026-12-23 |
+| Guzior & Favst – BLUEBERRY | 2020 | 2026-12-23 |
+| Guzior – TRAPSTAR | 2020 | 2026-12-23 |
+| Guzior & Favst – KUSHKOMA | 2020 | 2026-12-23 |
+| Kukon & Quebonafide – Piję wódę i słucham Ich Troje | 2020 | 2026-12-23 |
+| OKI & Gedz – SIRI | 2020 | 2026-12-23 |
+| PRO8L3M & Andrzej Zaucha – Backstage | 2020 | 2026-12-23 |
+| SB Maffija & Jan-Rapowanie – Hotel Maffija | 2020 | 2026-12-23 |
+| SB Maffija & Mata – A nie pamiętasz jak? | 2020 | 2026-12-23 |
+| SB Maffija & Bedoes 2115 – Dla sióstr | 2020 | 2026-12-23 |
+| Słoń & Chris Carson – Clint Eastwood | 2020 | 2026-12-23 |
+| Guzior & Oskar83 – Fala | 2020 | 2026-12-23 |
 | Beata Kozidrak – Bliżej | 2020 | 2026-12-08 |
-| Ewa Bem – Powrotna bossa nova | 2021 | 2026-10-30 |
-| Fisz Emade Tworzywo – Ok Boomer | 2021 | 2026-10-30 |
-| Jacek Bończyk & Zbigniew Krzywański – Tobie wybaczam | 2021 | 2026-10-30 |
-| Krzysztof Zalewski – Ptaki | 2021 | 2026-10-30 |
-| Mata – Patoreakcja | 2021 | 2026-10-30 |
-| Kacperczyk – Artysta z ASP | 2021 | 2026-10-31 |
-| Janusz Walczuk & Pedro – Sady Żoliborskie | 2021 | 2026-10-31 |
-| Kaz Bałagane & CatchUp – Włóczęga | 2021 | 2026-10-31 |
-| Mata & Trooh Hippi – Szafir | 2021 | 2026-10-31 |
-| OKI & Young Igi – Worki W Tłum | 2021 | 2026-10-31 |
-| PRO8L3M – V | 2021 | 2026-10-31 |
+| Ewa Bem – Powrotna bossa nova | 2021 | 2026-12-23 |
+| Fisz Emade Tworzywo – Ok Boomer | 2021 | 2026-12-23 |
+| Jacek Bończyk & Zbigniew Krzywański – Tobie wybaczam | 2021 | 2026-12-23 |
+| Krzysztof Zalewski – Ptaki | 2021 | 2026-12-23 |
+| Mata – Patoreakcja | 2021 | 2026-12-23 |
+| Kacperczyk – Artysta z ASP | 2021 | 2026-12-23 |
+| Janusz Walczuk & Pedro – Sady Żoliborskie | 2021 | 2026-12-23 |
+| Kaz Bałagane & CatchUp – Włóczęga | 2021 | 2026-12-23 |
+| Mata & Trooh Hippi – Szafir | 2021 | 2026-12-23 |
+| OKI & Young Igi – Worki W Tłum | 2021 | 2026-12-23 |
+| PRO8L3M – V | 2021 | 2026-12-23 |
 | Dawid Kwiatkowski – Nieważne | 2021 | 2026-12-08 |
 | Doda – Fake Love | 2021 | 2026-12-08 |
 | Beata Kozidrak – Gambit | 2021 | 2026-12-08 |
