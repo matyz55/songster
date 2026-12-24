@@ -1,6 +1,6 @@
 # Piosenki bez fragmentu w iTunes
 
-Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2026-12-23, w tym uruchomieniu: 150).
+Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2026-12-24, w tym uruchomieniu: 150).
 Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – można je usunąć z bazy albo poprawić podpowiedzi dla wyszukiwarki (pola q / ia / m / al w songs.js).
 
 | Piosenka | Rok | Sprawdzono |
@@ -342,34 +342,34 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | Dawid Kwiatkowski – Nieważne | 2021 | 2026-12-08 |
 | Doda – Fake Love | 2021 | 2026-12-08 |
 | Beata Kozidrak – Gambit | 2021 | 2026-12-08 |
-| Bryska – Odbicie (Mark Neve Remix) | 2021 | 2026-10-31 |
-| Cleo – Za krokiem krok | 2022 | 2026-10-31 |
-| Kabe – Rarara | 2022 | 2026-10-31 |
-| Kabe – Sheraton | 2022 | 2026-10-31 |
-| Mata – Jestem poj384ny | 2022 | 2026-10-31 |
-| Pezet & Auer – Dom Nad Wodą | 2022 | 2026-10-31 |
-| Sobel – Piękni ludzie | 2022 | 2026-10-31 |
-| Igo & Magiera – Nie może być inaczej | 2022 | 2026-10-31 |
-| Jakub Grabowski – Mój przykry lajf (Jakub On Stage) | 2022 | 2026-10-31 |
-| 2115 & Bedoes 2115 – BEDOESIARA | 2022 | 2026-11-01 |
-| 2115 & Bedoes 2115 – DRESSCODE | 2022 | 2026-11-01 |
-| club2020 & Taco Hemingway – club2020 | 2022 | 2026-11-01 |
-| Jakub Grabowski & Patryk MTS – Chrapka (Club Banger) | 2022 | 2026-11-01 |
-| OKI & Nolyrics Beats – Jakie To Uczucie? | 2022 | 2026-11-01 |
-| Quebonafide & Ka-Meal – Refren trochę jak Lana Del Rey | 2022 | 2026-11-01 |
-| Dawid Podsiadło – Bóg | 2022 | 2026-11-01 |
-| Cypis – Putin | 2022 | 2026-11-01 |
-| Brodka – Monika | 2022 | 2026-11-01 |
-| Mrozu & Donguralesko – Poligon | 2022 | 2026-11-01 |
+| Bryska – Odbicie (Mark Neve Remix) | 2021 | 2026-12-24 |
+| Cleo – Za krokiem krok | 2022 | 2026-12-24 |
+| Kabe – Rarara | 2022 | 2026-12-24 |
+| Kabe – Sheraton | 2022 | 2026-12-24 |
+| Mata – Jestem poj384ny | 2022 | 2026-12-24 |
+| Pezet & Auer – Dom Nad Wodą | 2022 | 2026-12-24 |
+| Sobel – Piękni ludzie | 2022 | 2026-12-24 |
+| Igo & Magiera – Nie może być inaczej | 2022 | 2026-12-24 |
+| Jakub Grabowski – Mój przykry lajf (Jakub On Stage) | 2022 | 2026-12-24 |
+| 2115 & Bedoes 2115 – BEDOESIARA | 2022 | 2026-12-24 |
+| 2115 & Bedoes 2115 – DRESSCODE | 2022 | 2026-12-24 |
+| club2020 & Taco Hemingway – club2020 | 2022 | 2026-12-24 |
+| Jakub Grabowski & Patryk MTS – Chrapka (Club Banger) | 2022 | 2026-12-24 |
+| OKI & Nolyrics Beats – Jakie To Uczucie? | 2022 | 2026-12-24 |
+| Quebonafide & Ka-Meal – Refren trochę jak Lana Del Rey | 2022 | 2026-12-24 |
+| Dawid Podsiadło – Bóg | 2022 | 2026-12-24 |
+| Cypis – Putin | 2022 | 2026-12-24 |
+| Brodka – Monika | 2022 | 2026-12-24 |
+| Mrozu & Donguralesko – Poligon | 2022 | 2026-12-24 |
 | Gromee & Antonia – Send Me Your Love | 2022 | 2026-12-08 |
-| L.U.C. – Koniec lata | 2023 | 2026-11-01 |
-| PRO8L3M – Nicea | 2023 | 2026-11-01 |
-| ReTo – Fluid | 2023 | 2026-11-01 |
-| Smolasty & Doda – Nim zajdzie słońce | 2023 | 2026-11-01 |
-| Taco Hemingway & Otsochodzi – Cichosza | 2023 | 2026-11-01 |
-| Vito Bambino – Widzimisie | 2023 | 2026-11-01 |
-| bambi & Young Leosia – BFF | 2023 | 2026-11-01 |
-| Wojciech Baranowski – Sierpień | 2023 | 2026-11-01 |
+| L.U.C. – Koniec lata | 2023 | 2026-12-24 |
+| PRO8L3M – Nicea | 2023 | 2026-12-24 |
+| ReTo – Fluid | 2023 | 2026-12-24 |
+| Smolasty & Doda – Nim zajdzie słońce | 2023 | 2026-12-24 |
+| Taco Hemingway & Otsochodzi – Cichosza | 2023 | 2026-12-24 |
+| Vito Bambino – Widzimisie | 2023 | 2026-12-24 |
+| bambi & Young Leosia – BFF | 2023 | 2026-12-24 |
+| Wojciech Baranowski – Sierpień | 2023 | 2026-12-24 |
 | Lordofon – Pętla | 2023 | 2026-11-01 |
 | BABIE LATO & Natalia Kukulska – Cudowne Lata (projekt BABIE LATO) | 2023 | 2026-11-01 |
 | Nosowska – Przytomna | 2023 | 2026-11-01 |
