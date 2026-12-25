@@ -1,6 +1,6 @@
 # Piosenki bez fragmentu w iTunes
 
-Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2026-12-24, w tym uruchomieniu: 150).
+Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2026-12-25, w tym uruchomieniu: 150).
 Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – można je usunąć z bazy albo poprawić podpowiedzi dla wyszukiwarki (pola q / ia / m / al w songs.js).
 
 | Piosenka | Rok | Sprawdzono |
@@ -370,29 +370,28 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | Vito Bambino – Widzimisie | 2023 | 2026-12-24 |
 | bambi & Young Leosia – BFF | 2023 | 2026-12-24 |
 | Wojciech Baranowski – Sierpień | 2023 | 2026-12-24 |
-| Lordofon – Pętla | 2023 | 2026-11-01 |
-| BABIE LATO & Natalia Kukulska – Cudowne Lata (projekt BABIE LATO) | 2023 | 2026-11-01 |
-| Nosowska – Przytomna | 2023 | 2026-11-01 |
-| Sarsa & Piotr Rogucki – jprdl feat. Piotr Rogucki | 2023 | 2026-11-01 |
-| Zdechły Osa & WaluśKraksaKryzys – JEZUS PO TYGODNIU WE WROCŁAWIU | 2023 | 2026-11-01 |
-| Łona & Andrzej Konieczny – BYM POSZEDŁ | 2023 | 2026-11-01 |
-| Taco Hemingway & Daria Zawiałow – Mix Sałat | 2023 | 2026-11-01 |
-| club2020 & PRO8L3M – Tak naprawdę | 2023 | 2026-11-01 |
-| Taco Hemingway & @atutowy – Może To Coś Zmieni? | 2023 | 2026-11-01 |
+| Lordofon – Pętla | 2023 | 2026-12-25 |
+| BABIE LATO & Natalia Kukulska – Cudowne Lata (projekt BABIE LATO) | 2023 | 2026-12-25 |
+| Nosowska – Przytomna | 2023 | 2026-12-25 |
+| Sarsa & Piotr Rogucki – jprdl feat. Piotr Rogucki | 2023 | 2026-12-25 |
+| Zdechły Osa & WaluśKraksaKryzys – JEZUS PO TYGODNIU WE WROCŁAWIU | 2023 | 2026-12-25 |
+| Łona & Andrzej Konieczny – BYM POSZEDŁ | 2023 | 2026-12-25 |
+| Taco Hemingway & Daria Zawiałow – Mix Sałat | 2023 | 2026-12-25 |
+| club2020 & PRO8L3M – Tak naprawdę | 2023 | 2026-12-25 |
+| Taco Hemingway & @atutowy – Może To Coś Zmieni? | 2023 | 2026-12-25 |
 | Białas & Sobel – Uzi | 2023 | 2026-12-08 |
 | Zeamsone – 5 influencerek | 2023 | 2026-12-08 |
 | Matylda/Łukasiewicz & Matylda – Matka | 2023 | 2026-12-08 |
 | Matylda/Łukasiewicz & Matylda – Nudny rok | 2023 | 2026-12-08 |
-| KOSKA – I Like the Way You Kiss Me | 2024 | 2026-11-01 |
-| Kubi Producent & bambi – Woda księżycowa | 2024 | 2026-11-01 |
-| Mata – Lloret de Mar | 2024 | 2026-11-02 |
-| OKI – Jeremy Sochan | 2024 | 2026-11-02 |
-| OKI & Sobel – Ile lat? | 2024 | 2026-11-02 |
-| Szpaku – Plaster | 2024 | 2026-11-02 |
-| White 2115 – 1 na 100 | 2024 | 2026-11-02 |
-| BABIE LATO & Brodka – Błyszczę (projekt BABIE LATO, Santander Letnie Brzmienia) | 2024 | 2026-11-02 |
-| The Dumplings – W naszym zabetonowanym mieście | 2024 | 2026-11-02 |
-| Łona I Webber & Teatr im. Juliusza Słowackiego w Krakowie – A co, jeśli się uda? | 2024 | 2026-11-02 |
+| KOSKA – I Like the Way You Kiss Me | 2024 | 2026-12-25 |
+| Kubi Producent & bambi – Woda księżycowa | 2024 | 2026-12-25 |
+| Mata – Lloret de Mar | 2024 | 2026-12-25 |
+| OKI – Jeremy Sochan | 2024 | 2026-12-25 |
+| OKI & Sobel – Ile lat? | 2024 | 2026-12-25 |
+| Szpaku – Plaster | 2024 | 2026-12-25 |
+| White 2115 – 1 na 100 | 2024 | 2026-12-25 |
+| BABIE LATO & Brodka – Błyszczę (projekt BABIE LATO, Santander Letnie Brzmienia) | 2024 | 2026-12-25 |
+| Łona I Webber & Teatr im. Juliusza Słowackiego w Krakowie – A co, jeśli się uda? | 2024 | 2026-12-25 |
 | PRO8L3M & Daria Zawiałow – Na ostatnią chwilę | 2024 | 2026-11-02 |
 | Sara James & Berre – BLUE ft. Berre | 2024 | 2026-11-02 |
 | Matylda/Łukasiewicz & Matylda – Trzymaj moją głowę nad wodą | 2024 | 2026-11-02 |
