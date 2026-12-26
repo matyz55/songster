@@ -1,6 +1,6 @@
 # Piosenki bez fragmentu w iTunes
 
-Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2026-12-25, w tym uruchomieniu: 150).
+Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2026-12-26, w tym uruchomieniu: 150).
 Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – można je usunąć z bazy albo poprawić podpowiedzi dla wyszukiwarki (pola q / ia / m / al w songs.js).
 
 | Piosenka | Rok | Sprawdzono |
@@ -392,33 +392,33 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | White 2115 – 1 na 100 | 2024 | 2026-12-25 |
 | BABIE LATO & Brodka – Błyszczę (projekt BABIE LATO, Santander Letnie Brzmienia) | 2024 | 2026-12-25 |
 | Łona I Webber & Teatr im. Juliusza Słowackiego w Krakowie – A co, jeśli się uda? | 2024 | 2026-12-25 |
-| PRO8L3M & Daria Zawiałow – Na ostatnią chwilę | 2024 | 2026-11-02 |
-| Sara James & Berre – BLUE ft. Berre | 2024 | 2026-11-02 |
-| Matylda/Łukasiewicz & Matylda – Trzymaj moją głowę nad wodą | 2024 | 2026-11-02 |
+| PRO8L3M & Daria Zawiałow – Na ostatnią chwilę | 2024 | 2026-12-26 |
+| Sara James & Berre – BLUE ft. Berre | 2024 | 2026-12-26 |
+| Matylda/Łukasiewicz & Matylda – Trzymaj moją głowę nad wodą | 2024 | 2026-12-26 |
 | Young Multi & Szpaku – Młody Manson | 2024 | 2026-12-08 |
 | bambi – Madonna | 2024 | 2026-12-08 |
 | Kizo & Bletka – Dolce vita | 2024 | 2026-12-08 |
-| Bedoes – Kamień z serca | 2025 | 2026-11-02 |
-| Fagata – Mama mówiła | 2025 | 2026-11-02 |
-| Fagata & Dajczman – Pow Pow | 2025 | 2026-11-02 |
-| Fagata & Sentino – Trójkąt | 2025 | 2026-11-02 |
-| Kuban & Zalia – Kyoto | 2025 | 2026-11-02 |
-| Mata – Up! Up! Up! | 2025 | 2026-11-02 |
-| Mata & Maryla Rodowicz – To tylko wiosna | 2025 | 2026-11-02 |
-| Mata & Skolim – Kamikaze | 2025 | 2026-11-02 |
-| Quebonafide – Futurama 3 (fanserwis) | 2024 | 2026-11-02 |
-| Young Leosia – Ej Agatka | 2025 | 2026-11-02 |
-| Igo – 12 zmysłów | 2025 | 2026-11-02 |
-| Lordofon – Cheesy | 2025 | 2026-11-02 |
-| Quebonafide & Sobel – NORADRENALINA | 2025 | 2026-11-03 |
-| Lordofon & Słoń – Samiec beta | 2025 | 2026-11-03 |
-| Daria ze Śląska – Aureola | 2025 | 2026-11-03 |
+| Bedoes – Kamień z serca | 2025 | 2026-12-26 |
+| Fagata – Mama mówiła | 2025 | 2026-12-26 |
+| Fagata & Dajczman – Pow Pow | 2025 | 2026-12-26 |
+| Fagata & Sentino – Trójkąt | 2025 | 2026-12-26 |
+| Kuban & Zalia – Kyoto | 2025 | 2026-12-26 |
+| Mata – Up! Up! Up! | 2025 | 2026-12-26 |
+| Mata & Maryla Rodowicz – To tylko wiosna | 2025 | 2026-12-26 |
+| Mata & Skolim – Kamikaze | 2025 | 2026-12-26 |
+| Quebonafide – Futurama 3 (fanserwis) | 2024 | 2026-12-26 |
+| Young Leosia – Ej Agatka | 2025 | 2026-12-26 |
+| Igo – 12 zmysłów | 2025 | 2026-12-26 |
+| Lordofon – Cheesy | 2025 | 2026-12-26 |
+| Quebonafide & Sobel – NORADRENALINA | 2025 | 2026-12-26 |
+| Lordofon & Słoń – Samiec beta | 2025 | 2026-12-26 |
+| Daria ze Śląska – Aureola | 2025 | 2026-12-26 |
 | Kizo – Kierownik | 2025 | 2026-12-08 |
 | Bungee – Fiku Miku | 2025 | 2026-12-08 |
 | Sobel – Za kogo mnie masz? | 2025 | 2026-12-08 |
 | pszona – ZŁY | 2025 | 2026-12-08 |
 | Kuba i Kuba & EMO – Więcej nas | 2025 | 2026-12-09 |
-| Bedoes & Maja Mecan – Ciągle tutaj jestem (diss na raka) | 2026 | 2026-11-03 |
+| Bedoes & Maja Mecan – Ciągle tutaj jestem (diss na raka) | 2026 | 2026-12-26 |
 | Gibbs & Kukon – Ty masz | 2026 | 2026-11-03 |
 | OKI – Więcej nieba | 2026 | 2026-11-03 |
 | Otsochodzi – Nienawidzę Warszawy | 2026 | 2026-11-03 |
