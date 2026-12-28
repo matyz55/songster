@@ -1,6 +1,6 @@
 # Piosenki bez fragmentu w iTunes
 
-Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2026-12-27, w tym uruchomieniu: 150).
+Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2026-12-28, w tym uruchomieniu: 150).
 Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – można je usunąć z bazy albo poprawić podpowiedzi dla wyszukiwarki (pola q / ia / m / al w songs.js).
 
 | Piosenka | Rok | Sprawdzono |
@@ -447,7 +447,8 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | Carl Orff – O Fortuna | 1936 | 2026-12-27 |
 | Kazimierz Wajda & Henryk Vogelfänger – Lwów jest jeden na świecie | 1939 | 2026-12-27 |
 | Maurice Chevalier – Arthur / Paris sera toujours Paris | 1939 | 2026-12-27 |
-| Vic Damone – On the Street Where You Live | 1956 | 2026-11-04 |
+| Vic Damone – On the Street Where You Live | 1956 | 2026-12-28 |
+| Tommy Dorsey Orchestra & Warren Covington – Tea for Two Cha Cha | 1958 | 2026-12-28 |
 | Martha and the Vandellas – Heat Wave | 1963 | 2026-11-06 |
 | Barry Sadler – The Ballad of the Green Berets | 1966 | 2026-11-07 |
 | Jimi Hendrix – Hey Joe | 1966 | 2026-11-07 |
