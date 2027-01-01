@@ -1,6 +1,6 @@
 # Piosenki bez fragmentu w iTunes
 
-Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2026-12-31, w tym uruchomieniu: 150).
+Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2027-01-01, w tym uruchomieniu: 150).
 Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – można je usunąć z bazy albo poprawić podpowiedzi dla wyszukiwarki (pola q / ia / m / al w songs.js).
 
 | Piosenka | Rok | Sprawdzono |
@@ -458,8 +458,8 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | Jimi Hendrix – Crosstown Traffic | 1968 | 2026-12-31 |
 | Tommy James & The Shondells – Crimson & Clover | 1968 | 2026-12-31 |
 | Tiny Tim – Tiptoe Through the Tulips | 1968 | 2026-12-31 |
-| John Lennon – Working Class Hero | 1970 | 2026-11-08 |
-| Yusuf / Cat Stevens – Wild World | 1970 | 2026-11-08 |
+| John Lennon – Working Class Hero | 1970 | 2027-01-01 |
+| Yusuf / Cat Stevens – Wild World | 1970 | 2027-01-01 |
 | Bob Marley & The Wailers – Get Up, Stand Up | 1973 | 2026-11-09 |
 | Gary Glitter – Rock 'n' Roll (Part 2) | 1973 | 2026-11-09 |
 | Genesis – Dancing With The Moonlit Knight | 1973 | 2026-11-09 |
