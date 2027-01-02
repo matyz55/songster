@@ -1,6 +1,6 @@
 # Piosenki bez fragmentu w iTunes
 
-Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2027-01-01, w tym uruchomieniu: 150).
+Sprawdzono dotąd 7884 z 7884 piosenek (ostatnio 2027-01-02, w tym uruchomieniu: 150).
 Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – można je usunąć z bazy albo poprawić podpowiedzi dla wyszukiwarki (pola q / ia / m / al w songs.js).
 
 | Piosenka | Rok | Sprawdzono |
@@ -460,12 +460,12 @@ Piosenki poniżej gra pomija (nie ma do nich 30-sekundowego fragmentu) – możn
 | Tiny Tim – Tiptoe Through the Tulips | 1968 | 2026-12-31 |
 | John Lennon – Working Class Hero | 1970 | 2027-01-01 |
 | Yusuf / Cat Stevens – Wild World | 1970 | 2027-01-01 |
-| Bob Marley & The Wailers – Get Up, Stand Up | 1973 | 2026-11-09 |
-| Gary Glitter – Rock 'n' Roll (Part 2) | 1973 | 2026-11-09 |
-| Genesis – Dancing With The Moonlit Knight | 1973 | 2026-11-09 |
-| Wings – Live And Let Die | 1973 | 2026-11-09 |
-| Bob Marley & The Wailers – I Shot The Sheriff | 1973 | 2026-11-09 |
-| Camel – Lady Fantasy - Medley | 1974 | 2026-11-09 |
+| Bob Marley & The Wailers – Get Up, Stand Up | 1973 | 2027-01-02 |
+| Gary Glitter – Rock 'n' Roll (Part 2) | 1973 | 2027-01-02 |
+| Genesis – Dancing With The Moonlit Knight | 1973 | 2027-01-02 |
+| Wings – Live And Let Die | 1973 | 2027-01-02 |
+| Bob Marley & The Wailers – I Shot The Sheriff | 1973 | 2027-01-02 |
+| Camel – Lady Fantasy - Medley | 1974 | 2027-01-02 |
 | Kraftwerk – Das Model | 1978 | 2026-11-11 |
 | The Who – Who Are You | 1978 | 2026-11-11 |
 | Dschinghis Khan – Moskau | 1979 | 2026-11-12 |
